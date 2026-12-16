@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import { Book, Chapter, SubjectCategory } from '../types/book';
 import { pdfEngine } from '../utils/pdfEngine';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface BookshelfViewProps {
   books: Book[];
@@ -342,6 +343,8 @@ export const BookshelfView: React.FC<BookshelfViewProps> = ({
           </div>
 
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            <PWAInstallButton compact />
+
             <button
               type="button"
               onClick={() => onOpenCropStudio(books[0]?.id)}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGradMask" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e40af" />
+      <stop offset="55%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="goldGradMask" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed background for Android adaptive maskable cropping -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#bgGradMask)" />
+
+  <!-- Artwork scaled into central 72% safe zone (15% padding on all sides) -->
+  <g transform="translate(256 256) scale(0.70) translate(-256 -256)">
+    <!-- Open Book Pages (Warm Paper) -->
+    <path d="M104 164 C104 146 118 134 136 134 L242 134 C250 134 256 140 256 148 L256 356 C256 346 244 338 230 338 L124 338 C113 338 104 329 104 318 Z" fill="#fbf9f5" />
+    <path d="M408 164 C408 146 394 134 376 134 L270 134 C262 134 256 140 256 148 L256 356 C256 346 268 338 282 338 L388 338 C399 338 408 329 408 318 Z" fill="#f1ede4" />
+
+    <!-- Book Spine Shadow -->
+    <rect x="252" y="138" width="8" height="214" rx="4" fill="#cbd5e1" />
+
+    <!-- Left Page Lines -->
+    <rect x="132" y="172" width="94" height="12" rx="6" fill="#1d4ed8" fill-opacity="0.85" />
+    <rect x="132" y="198" width="76" height="10" rx="5" fill="#64748b" fill-opacity="0.55" />
+    <rect x="132" y="220" width="88" height="10" rx="5" fill="#64748b" fill-opacity="0.55" />
+    <rect x="132" y="242" width="64" height="10" rx="5" fill="#64748b" fill-opacity="0.55" />
+    <rect x="132" y="272" width="94" height="38" rx="10" fill="#dbeafe" />
+    <rect x="144" y="286" width="70" height="10" rx="5" fill="#1e40af" />
+
+    <!-- Right Page Atom / Orbit Diagram -->
+    <circle cx="332" cy="232" r="14" fill="url(#goldGradMask)" />
+    <ellipse cx="332" cy="232" rx="46" ry="18" transform="rotate(-30 332 232)" fill="none" stroke="#1d4ed8" stroke-width="6" />
+    <ellipse cx="332" cy="232" rx="46" ry="18" transform="rotate(30 332 232)" fill="none" stroke="#0f766e" stroke-width="6" />
+    <ellipse cx="332" cy="232" rx="46" ry="18" transform="rotate(90 332 232)" fill="none" stroke="#1e293b" stroke-opacity="0.7" stroke-width="5" />
+
+    <!-- Bookmark Ribbon -->
+    <path d="M360 134 L388 134 L388 192 L374 178 L360 192 Z" fill="url(#goldGradMask)" />
+
+    <!-- Bottom JEE Studio Label -->
+    <rect x="166" y="382" width="180" height="52" rx="16" fill="#0f172a" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2" />
+    <text x="256" y="417" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="28" letter-spacing="3" fill="#fbf9f5">JEE BOOK</text>
+  </g>
+</svg>

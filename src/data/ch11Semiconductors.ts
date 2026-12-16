@@ -229,8 +229,8 @@ export const ch11Semiconductors: Chapter = {
         kind: 'question',
         box: [50, 55, 920, 960]
       },
-      answer: `1. (1) RB, (2) FB, (3) FB, (4) RB, (5) FB; 2(1) 4 A, (2) 2A, 4A, 0A, (3) 0A, 2A, total 6A; 3. 4 A (ideal), 19.3/7 A (practical)`,
-      solutionHtml: `<p>1. FB iff \\(V_P > V_N\\): (1) \\(-25 < -20\\implies\\) RB; (2) \\(10 > 0\\implies\\) FB; (3) \\(10 > 5\\implies\\) FB; (4) \\(10 < 12\\implies\\) RB; (5) \\(0 > -5\\implies\\) FB.<br>2. Replace FB diode with wire and RB diode with broken wire: (1) \\(i = 40/10 = 4\\,\\text{A}\\); (2) \\(i_1 = 12/6 = 2\\,\\text{A}, \\; i_2 = 12/3 = 4\\,\\text{A}, \\; i_3 = 0\\); (3) middle diode RB, \\(i_{\\text{top}} = 60/10 = 6\\,\\text{A}?\\) Wait: top \\(10\\,\\Omega\\) carries \\(6\\,\\text{A}\\) and bottom \\(30\\,\\Omega\\) carries \\(2\\,\\text{A}\\), middle RB \\(0\\,\\text{A}\\).<br>3. Practical FB diode: \\(i = \\frac{20 - 0.7}{5 + 2} = \\frac{19.3}{7}\\,\\text{A}\\).</p>`
+      answer: `1. (1) RB, (2) FB, (3) FB, (4) RB, (5) FB; 2(1) 4 A, (2) 2A, 4A, 0A, (3) 6A, 0A, 2A (total 8 A); 3. 4 A (ideal), 19.3/7 A (practical)`,
+      solutionHtml: `<p>1. FB iff \\(V_P > V_N\\): (1) \\(-25 < -20\\implies\\) RB; (2) \\(10 > 0\\implies\\) FB; (3) \\(10 > 5\\implies\\) FB; (4) \\(10 < 12\\implies\\) RB; (5) \\(0 > -5\\implies\\) FB.<br>2. Replace FB diode with wire and RB diode with open switch: (1) \\(i = 40/10 = 4\\,\\text{A}\\); (2) \\(i_1 = 12/6 = 2\\,\\text{A}, \\; i_2 = 12/3 = 4\\,\\text{A}, \\; i_3 = 0\\); (3) battery has \\(+60\\,\\text{V}\\) on the right: top \\(10\\,\\Omega\\) (FB) carries \\(60/10 = 6\\,\\text{A}\\), middle \\(20\\,\\Omega\\) (RB) carries \\(0\\,\\text{A}\\), and bottom \\(30\\,\\Omega\\) (FB) carries \\(60/30 = 2\\,\\text{A}\\) (total \\(8\\,\\text{A}\\)).<br>3. Practical FB diode: \\(i = \\frac{20 - 0.7}{5 + 2} = \\frac{19.3}{7}\\,\\text{A}\\).</p>`
     },
     {
       qNo: 5,
@@ -279,12 +279,12 @@ export const ch11Semiconductors: Chapter = {
       }
     },
     {
-      title: '#SKC — "Kota Azaadi" (Valence Band vs Conduction Band)',
-      trick: 'Valence band mein electron ka matlab jaise aap ghar mein bounded rehte ho; Conduction band mein electron ka matlab jaise aap Kota aa gaye — ab aazaad ho gaye, ghoomna shuru, matlab current mein participate kar sakta hai!',
-      mapping: 'Clarifies why only Conduction Band electrons (and VB vacancies/holes) contribute to electrical conduction.',
+      title: '#SKC — "Kota Azaadi" & "Bond Toota = Electron CB + Hole VB"',
+      trick: 'Valence band mein electron ka matlab ghar mein bounded rehna; Conduction band mein electron ka matlab Kota aazaadi — ghoomna shuru, current mein participate! Seedhi baat: koi bond toota aur electron free hua toh electron CB mein chala gaya aur VB mein bani uski vacancy hi HOLE hai!',
+      mapping: 'Clarifies why both Conduction Band electrons and Valence Band holes carry current, and why holes move strictly in the VB.',
       pageRef: 333,
       memeDiagram: {
-        caption: 'Blue #SKC Kota analogy heart & Bohr lattice band split heart (Book pp. 327–328)',
+        caption: 'Blue #SKC Kota analogy heart & Bond-break hole heart (Book pp. 328–329)',
         page: 333,
         kind: 'meme',
         box: [45, 315, 305, 765]

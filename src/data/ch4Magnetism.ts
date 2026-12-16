@@ -288,7 +288,7 @@ export const ch4Magnetism: Chapter = {
       },
       answer: '(a) \\(40\\hat{i} + 120\\hat{k}\\); (b) Time in \\(60^\\circ\\) slab \\(= T/3\\), \\(\\Delta\\vec{p} = 2mv\\sin 60^\\circ(-\\hat{i})\\); (c) \\(\\sin\\theta = \\frac{d}{R}\\)',
       solutionHtml: `
-        <p>From circular arc geometry inside a slab of width \\(d < R\\), deviation angle \\(\\theta\\) satisfies \\(\\sin\\theta = \\frac{d}{R} = \\frac{qdB}{mv}\\), time spent is \\(t = \\frac{\\theta}{\\omega} = \\frac{m\\theta}{qB}\\), and momentum change magnitude is \\(2mv\\sin(\\theta/2)\\) (Wait: for normal entry, deviation is \\(\\theta\\), arc subtends \\(\\theta\\), so \\(\\Delta v = 2v\\sin(\\theta/2)\\)).</p>
+        <p>From circular arc geometry inside a slab of width \\(d < R\\) for normal entry, the arc subtends central angle \\(\\theta\\) and total deviation is \\(\\theta\\), satisfying \\(\\sin\\theta = \\frac{d}{R} = \\frac{qdB}{mv}\\); time spent inside is \\(t = \\frac{\\theta}{\\omega} = \\frac{m\\theta}{qB}\\), and momentum change magnitude is \\(|\\Delta\\vec{p}| = 2mv\\sin(\\theta/2)\\).</p>
       `
     },
     {
@@ -359,6 +359,146 @@ export const ch4Magnetism: Chapter = {
       answer: '(a) \\(\\frac{MB}{2},\\; \\frac{3MB}{2}\\); (b) Perp cut: \\(T_0/n\\), Along cut: \\(T_0\\); (d) \\(i = 2\\,\\text{A}\\); Retentivity \\(1.0\\,\\text{T}\\), Coercivity \\(50\\,\\text{A/m}\\), Saturation \\(1.5\\,\\text{T}\\)',
       solutionHtml: `
         <p>When cut perpendicularly into \\(n\\) pieces, \\(l\' = l/n, M\' = M/n, I\' = I/n^3 \\implies T\' = \\sqrt{\\frac{I/n^3}{(M/n)B}} = \\frac{T_0}{n}\\). When cut lengthwise into \\(n\\) strips, \\(I\' = I/n, M\' = M/n \\implies T\' = T_0\\)!</p>
+      `
+    },
+    {
+      qNo: 13,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Complete Straight Wire \\(\\vec{B}\\) Calculations Q. 1–19 (Book pp. 128–130):</strong> Compute magnitude and direction \\((\\otimes/\\odot/\\hat{i},\\hat{j},\\hat{k})\\) at \\(P\\) for:<br>• Q. 1–6: Single finite/semi-infinite/infinite wires \\((37^\\circ,53^\\circ)\\), \\((45^\\circ,45^\\circ)\\), \\((53^\\circ,0^\\circ)\\), \\((90^\\circ,0^\\circ)\\), \\((90^\\circ,37^\\circ)\\), \\((90^\\circ,90^\\circ)\\).<br>• Q. 7–8: Collinear \\(P, Q\\) on wire line; L-bend at \\((-a, 0)\\) observed at origin.<br>• Q. 9–14: Two parallel/U-shaped infinite wires (aiding, unequal \\(r_1,r_2\\), opposite currents, bent U-brackets).<br>• Q. 15–19: Square \\(L\\), Equilateral triangle \\(l\\), Crossed \\(12\\,\\text{A}, 4\\,\\text{A}\\) at \\((3,4)\\), 4-arm intersection, and acute wire triangle \\((\\sin 53^\\circ \\pm \\sin 37^\\circ)\\).</p>`,
+      diagram: {
+        caption: 'Book pp. 128–130 — Complete Q. 1–19 straight wire B set',
+        page: 135,
+        box: [65, 35, 735, 495]
+      },
+      answer: 'Q.1: 7Ki/(5r)⊗; Q.4: Ki/r⊗; Q.7: 0; Q.8: (Ki/a)(−k̂); Q.13/14: 0; Q.18: 2Ki/r(−k̂); Q.19: (Ki/r)(sin53°±sin37°)',
+      solutionHtml: `
+        <p>Evaluate \\(B = \\frac{Ki}{r}(\\sin\\theta_1 + \\sin\\theta_2)\\) with signed angles (negative when both wire ends lie on the same side of the perpendicular, as in Q. 19 right) and add unit vectors \\(\\pm\\hat{k}\\).</p>
+      `
+    },
+    {
+      qNo: 14,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Circular Arc & Symmetric Resistance Loop Q. 20–38 (Book pp. 130–133):</strong> Evaluate \\(\\vec{B}_O\\) for:<br>• Q. 20–21: Full circle, semicircle, quarter arc, \\(60^\\circ\\) arc.<br>• Q. 22–26: U-wire, concentric \\(60^\\circ\\) sectors \\((R_1, R_2)\\), straight+semicircle bump, \\(90^\\circ\\) L-arc, \\(180^\\circ\\) annulus \\((R, 2R)\\).<br>• Q. 27–31: V-wire \\(60^\\circ\\), \\(3\\pi/2\\) arcs with radial/tangent leads, square with diagonal leads \\(\\frac{3\\sqrt{2}Ki}{L/2}\\otimes\\).<br>• Q. 34–38: Resistance-split full ring, loop+tangent wire \\(\\left(\\frac{2Ki}{R}-\\frac{\\mu_0 i}{2R}\\right)\\hat{k}\\), zero-field \\(x/R = 1/(2\\pi)\\), and offset \\(45^\\circ\\) semi-infinite wires Q. 37–38.</p>`,
+      diagram: {
+        caption: 'Book p. 131 — Circular arcs Q. 22–30 with step-by-step vectors',
+        page: 136,
+        box: [65, 35, 920, 955]
+      },
+      answer: 'Q.22: (Ki/R)(π+2)⊙; Q.26: μ₀i/(8R)⊙; Q.30: (Ki/R)(3π/2 + 1)⊙; Q.37–38: (2Ki/L)(1 − 1/√2)',
+      solutionHtml: `
+        <p>Drop collinear straight wire extensions whose line passes through \\(O\\) (zero contribution), add \\(\\frac{Ki}{R}\\theta\\) for every circular arc, and sum symmetric current splits.</p>
+      `
+    },
+    {
+      qNo: 15,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Compass Direction, Symmetrical Split Ring & Intersecting Wires Q. 39–46 (Book pp. 133–134):</strong><br>• Q. 39–40: Compass point vertically below W→E wire and vertically above S→N wire.<br>• Q. 41: Two parallel outward wires at base \\(l\\) observed at apex \\(A\\) of equilateral triangle.<br>• Q. 42: Concentric loops \\((R, 2R)\\) with aiding and opposing currents.<br>• Q. 44: Loop formed by \\(3/4\\) circle of radius \\(R\\) joined to \\(1/4\\) circle of radius \\(2R\\).<br>• Q. 45: Two semi-infinite V-wires inclined at \\(2\\theta\\) observed at horizontal distance \\(r\\).</p>`,
+      diagram: {
+        caption: 'Book pp. 133–134 — Compass Q.39–41, split loop Q.44 & V-wires Q.45',
+        page: 140,
+        box: [425, 35, 920, 955]
+      },
+      answer: 'Q.39: North; Q.40: East; Q.41: (2Ki√3)/l; Q.44: Ki[3π/(2R) + π/(4R)]; Q.45: [2Ki/(r sinθ)][1 − cosθ]',
+      solutionHtml: `
+        <p>For Q. 45: perpendicular distance from \\(O\\) to either angled wire is \\(r_1 = r\\sin\\theta\\), with \\(\\theta_1 = 90^\\circ, \\theta_2 = -(90^\\circ - \\theta)\\), giving total field \\(\\frac{2Ki}{r\\sin\\theta}[1 - \\sin(90^\\circ - \\theta)]\\).</p>
+      `
+    },
+    {
+      qNo: 16,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Uniform Circular Motion Vectors & Velocity Selector Drill (Book pp. 140 & 143):</strong><br>(a) A charge \\((+q, m)\\) is projected from origin along \\(+x\\) with speed \\(v\\) into \\(\\vec{B} = B\\otimes\\). Find circle centre, \\(\\vec{r}(t)\\), \\(\\vec{v}(t)\\), and \\(\\vec{a}(t)\\).<br>(b) A particle \\((m, q)\\) projected at \\(v\\hat{j}\\) in \\(\\vec{B} = B_0\\hat{i}\\) moves undeviated; find required \\(\\vec{E}\\).<br>(c) Normal entry into \\(d > R\\) magnetic slab vs SSSQ reflecting wall at edge \\((e=1\\text{ and } e=1/2)\\).</p>`,
+      diagram: {
+        caption: 'Book p. 140 & 143 — UCM position/velocity vectors & reflecting wall SSSQ',
+        page: 145,
+        box: [55, 35, 920, 495]
+      },
+      answer: '(a) Centre (0, R); r⃗ = R sin(ωt)î + R(1 − cos ωt)ĵ; (b) E⃗ = v B₀ k̂; (c) Return time T/2 = πm/(qB)',
+      solutionHtml: `
+        <p>Differentiating \\(\\vec{r}(t) = R\\sin(\\omega t)\\hat{i} + (R - R\\cos\\omega t)\\hat{j}\\) gives \\(\\vec{v}(t) = v\\cos(\\omega t)\\hat{i} + v\\sin(\\omega t)\\hat{j}\\) and \\(\\vec{a}(t) = -\\omega v\\sin(\\omega t)\\hat{i} + \\omega v\\cos(\\omega t)\\hat{j}\\).</p>
+      `
+    },
+    {
+      qNo: 17,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Magnetic Slab Entry Angles \\(60^\\circ\\) & Obtuse Escape \\(300^\\circ\\) (Book pp. 143–144):</strong> A charge \\(+q\\) enters perpendicular uniform \\(B\\): (a) at \\(\\theta = 60^\\circ\\) to slab boundary — find time inside, arc length, average velocity \\(\\langle\\vec{v}\\rangle\\), and \\(\\Delta\\vec{p}\\); (b) at \\(\\theta = 30^\\circ\\) curving outward so it rotates by \\(300^\\circ = 5\\pi/3\\) inside \\(B\\) (Book p. 144 bottom-left) — find time, distance, and \\(\\Delta\\vec{p}\\).</p>`,
+      diagram: {
+        caption: 'Book p. 144 — 60° entry & 300° obtuse arc inside B-field',
+        page: 149,
+        box: [65, 35, 760, 495]
+      },
+      answer: '(a) t = T/3, arc = 2πR/3, <v⃗> = 6R sin60° ĵ / T, Δp⃗ = 2mv sin60°(−î); (b) t = 5T/6, Δp⃗ = 2mv sin30°(−î)',
+      solutionHtml: `
+        <p>In (b), check the turning sense from \\(q(\\vec{v}\\times\\vec{B})\\): here the centre lies inside the field region, so the particle completes the major arc \\(360^\\circ - 60^\\circ = 300^\\circ = \\frac{5\\pi}{3}\\,\\text{rad}\\).</p>
+      `
+    },
+    {
+      qNo: 18,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Magnetic Force on 8 Straight Wires, Vector Wire Segment & 6 Curved Wires (Book pp. 145–146 & 148):</strong> (a) Find direction & magnitude of force on straight wires 1–8 (p. 145) and curved/closed wires 1–6 (p. 146). (b) A wire carrying \\(5\\,\\text{A}\\) runs from \\((2, 3)\\) to \\((6, 8)\\) in \\(\\vec{B} = 10\\hat{k}\\) (p. 148 bottom-right); find \\(\\vec{F}\\). (c) Infinite wire \\(i_1\\) along tangent to \\(60^\\circ\\) radial arc \\(PQ\\) carrying \\(i_2\\) (p. 146 bottom-right).</p>`,
+      diagram: {
+        caption: 'Book p. 146 & 148 — Curved l_eff wires & (2,3)→(6,8) vector wire force',
+        page: 151,
+        box: [420, 35, 920, 955]
+      },
+      answer: '(b) l⃗ = 4î + 5ĵ ⇒ F⃗ = 5(4î + 5ĵ)×10k̂ = 50(5î − 4ĵ) N; (c) Force = 0 (since B⃗ ∥ d l⃗ everywhere)',
+      solutionHtml: `
+        <p>For (b): \\(\\vec{l}_{\\text{eff}} = (6-2)\\hat{i} + (8-3)\\hat{j} = 4\\hat{i} + 5\\hat{j}\\). Then \\(\\vec{F} = i(\\vec{l}\\times\\vec{B}) = 5(4\\hat{i}+5\\hat{j})\\times 10\\hat{k} = 50(-4\\hat{j} + 5\\hat{i})\\,\\text{N}\\).</p>
+      `
+    },
+    {
+      qNo: 19,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Dipole Moments (1–5), Split Opposite Rings, Torque Loops (a–c) & Released Dipole at 37° (Book pp. 151–152):</strong> (a) Find \\(\\vec{M}\\) for split ring with upper \\(R_2\\) CW and lower \\(R_1\\) ACW + chord wire (p. 151 bottom-left). (b) Find force and torque on loops (a) circle in \\(B\\odot\\), (b) square in \\(B\\odot\\), and (c) square in \\(B_0\\hat{i}\\) (p. 152). (c) Dipole \\(P\\) dropped from \\(37^\\circ\\) with \\(E\\) (p. 152 bottom-right): find angular speed \\(\\omega\\) at alignment.</p>`,
+      diagram: {
+        caption: 'Book p. 151–152 — Magnetic moments & torque/energy on dipole',
+        page: 156,
+        box: [65, 35, 920, 495]
+      },
+      answer: '(a) M⃗ = i(πR₂²/2 + πR₁²/2)(−k̂); (b) τ_a=0, τ_b=0, τ_c = iL²B₀(ĵ); (c) ω = √[2PE(1 − cos37°)/I] = √(2PE / 5I)',
+      solutionHtml: `
+        <p>Energy conservation on dipole alignment: \\(0 - PE\\cos 37^\\circ = \\frac{1}{2}I\\omega^2 - PE\\cos 0^\\circ \\implies \\frac{1}{2}I\\omega^2 = PE\\left(1 - \\frac{4}{5}\\right) = \\frac{PE}{5}\\).</p>
+      `
+    },
+    {
+      qNo: 20,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Revolving Point Charge & Rotating Uniformly Charged Shapes 1–5 (Book p. 154–155):</strong> (a) Charge \\((+q, m)\\) revolves in circle \\(R\\) at speed \\(v\\) (ACW): find \\(B_{\\text{centre}}\\), \\(M\\), \\(L\\), and ratio \\(|M|/|L|\\). (b) Find magnetic moment \\(\\vec{M}\\) of: (1) Ring, (2) Disc, (3) Rod about end, (4) Rod about centre, (5) Solid Sphere rotating at \\(\\omega\\).</p>`,
+      diagram: {
+        caption: 'Book p. 154 — Revolving charge & rotating charged rigid bodies',
+        page: 159,
+        box: [65, 35, 795, 955]
+      },
+      answer: '(a) B = μ₀qω/(4πR), M = ½qR²ω, ratio = q/(2m); (b) Ring qR²ω/2, Disc qR²ω/4, Rod-end qωl²/6, Rod-mid qωl²/24, Sphere qωR²/5',
+      solutionHtml: `
+        <p>Using \\(\\vec{M} = \\frac{q}{2m}\\vec{L} = \\frac{q}{2m}I\\omega\\): substitute moment of inertia \\(mR^2, \\frac{mR^2}{2}, \\frac{ml^2}{3}, \\frac{ml^2}{12}, \\frac{2mR^2}{5}\\) respectively.</p>
+      `
+    },
+    {
+      qNo: 21,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Short Bar Magnet Field, Dual-Magnet Oscillation & Dipole–Dipole Cases (Book pp. 156–158):</strong> (a) Two magnets \\((M_1, I_1)\\) & \\((M_2, I_2)\\) fixed together execute small oscillations in \\(B\\) with like vs unlike poles together (p. 156–157). (b) Magnet \\(M = 1.2\\,\\text{A}\\cdot\\text{m}^2\\) at \\(r = 1\\,\\text{m}, \\theta = 60^\\circ\\): find \\(B\\) and angle \\(\\alpha\\) (p. 157). (c) Two short magnets \\(2\\,\\text{A}\\cdot\\text{m}^2\\) & \\(5\\,\\text{A}\\cdot\\text{m}^2\\) at \\(0.3\\,\\text{m}, 0.4\\,\\text{m}\\) (p. 158): find \\(B_{\\text{net}}\\).</p>`,
+      diagram: {
+        caption: 'Book p. 156–158 — Bar magnet 60° field, dual oscillation & two-magnet B_net',
+        page: 162,
+        box: [65, 35, 580, 495]
+      },
+      answer: '(a) T = 2π√[(I₁+I₂)/((M₁±M₂)B)]; (b) B = 1.58×10⁻⁷ T (book: 1.6×10⁻⁷ T), tanα = √3/2; (c) B_net = √(B₁²+B₂²) with B₁=2Km₁/0.3³, B₂=Km₂/0.4³',
+      solutionHtml: `
+        <p>For (b): \\(B = 10^{-7}\\frac{1.2}{1^3}\\sqrt{1 + 3\\cos^2 60^\\circ} = 1.2\\times 10^{-7}\\frac{\\sqrt{7}}{2} \\approx 1.6\\times 10^{-7}\\,\\text{T}\\), making angle \\(\\tan\\alpha = \\frac{1}{2}\\tan 60^\\circ = \\frac{\\sqrt{3}}{2}\\) with radial vector.</p>
+      `
+    },
+    {
+      qNo: 22,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Finite Solenoid Magnetizing Field H Numerical (Book p. 162):</strong> A solenoid of \\(1200\\) turns is wound uniformly in a single layer on a glass tube \\(2\\,\\text{m}\\) long and \\(0.2\\,\\text{m}\\) in diameter. Find the magnetic intensity \\(H\\) at its centre when a current of \\(2\\,\\text{A}\\) flows through it.</p>`,
+      diagram: {
+        caption: 'Book p. 162 — 1200-turn solenoid H & JEE Main 08 Apr 2023 problem',
+        page: 167,
+        box: [65, 35, 920, 495]
+      },
+      answer: '1200 A/m',
+      solutionHtml: `
+        <p>Magnetic field at centre \\(B_0 = \\mu_0 n i\\), so magnetic intensity \\(H = \\frac{B_0}{\\mu_0} = n i = \\frac{1200}{2} \\times 2 = 1200\\,\\text{A/m}\\).</p>
       `
     }
   ],
@@ -469,6 +609,30 @@ export const ch4Magnetism: Chapter = {
         page: 159,
         kind: 'meme',
         box: [800, 45, 925, 495]
+      }
+    },
+    {
+      title: 'SKC: Ring Tension Trifecta & UCM Differentiation Note (Book pp. 140, 150)',
+      trick: '“Rotating horizontal ring tension T = λR²ω², charge +q₀ centre ring ΔT = Kq₀λ/R, aur magnetic field loop tension T = iRB — teeno ek hi style ke hain! Aur r⃗(t) ko differentiate karke v⃗(t) aur a⃗(t) turant nikal jaata hai!”',
+      mapping: 'Compare outward radial force per element against 2T sin(dθ/2) = T dθ to remember all three ring tension formulas together.',
+      pageRef: 150,
+      memeDiagram: {
+        caption: 'Book p. 150 — #SKC Ring Tension Trifecta (λR²ω², Kq₀λ/R, iRB)',
+        page: 155,
+        kind: 'meme',
+        box: [110, 505, 610, 995]
+      }
+    },
+    {
+      title: 'SKC: Dipole in Uniform MF = Dipole in Uniform EF + Loop Torque Box (Book pp. 151–152)',
+      trick: '“Ab is chiz ko bheje mein daal lo ki current carrying loop ko uniform B mein rakhenge toh τ⃗ = M⃗ × B⃗ aur U = −M⃗·B⃗ lagega — bilkul Electrostatics ke dipole ki tarah!”',
+      mapping: 'θ = 0° (P∥E or M∥B) is stable equilibrium; θ = 180° (antiparallel) is unstable equilibrium.',
+      pageRef: 151,
+      memeDiagram: {
+        caption: 'Book p. 151 — Loop torque "bheje mein daal lo" box & photo',
+        page: 156,
+        kind: 'meme',
+        box: [765, 510, 910, 955]
       }
     }
   ],

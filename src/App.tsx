@@ -9,6 +9,7 @@ import {
   StudioSavePayload,
   buildStudioChapterOrUpdate,
 } from './components/PdfCropStudioModal';
+import { OfflineIndicator } from './components/PWAInstallButton';
 
 const STORAGE_BOOKS_KEY = 'digital_book_studio_books_v1';
 const STORAGE_DONE_Q_KEY = 'digital_book_studio_done_q_v1';
@@ -244,6 +245,8 @@ export default function App() {
         onClose={() => setCropStudioOpen(false)}
         onSaveItem={handleSaveStudioCrop}
       />
+
+      <OfflineIndicator />
     </>
   );
 }

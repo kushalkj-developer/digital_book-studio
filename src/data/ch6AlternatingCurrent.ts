@@ -371,7 +371,20 @@ export const ch6AlternatingCurrent: Chapter = {
         box: [225, 135, 815, 960]
       },
       answer: `1. 0.729 A₀; 2. 6.9 s; 3. 20 s; 4. ln(3)/30; 5. Curve (a) with smaller r`,
-      solutionHtml: `<p>1. \\(e^{-5r} = 0.9 \\implies A(15) = A_0(e^{-5r})^3 = (0.9)^3 A_0 = 0.729 A_0\\).<br>2. \\(e^{-0.1t} = 0.5 \\implies t = \\frac{\\ln 2}{0.1} \\approx 6.9\\,\\text{s}\\).<br>3. \\(10\\) oscillations \\(= 2\\,\\text{s} \\implies r = \\frac{\\ln 2}{2}\\). For \\(A_0/1000\\), \\(t = \\frac{3\\ln 10}{(\\ln 2)/2} = 20\\,\\text{s}\\).<br>4. \\(15 = 45 e^{-2r(15)} \\implies r = \\frac{\\ln 3}{30}\\).<br>5. Slower decay (smaller \\(r_1 < r_2\\)) preserves energy longer and has higher \\(Q\\).</p>`
+      solutionHtml: `<p>1. \\(e^{-5r} = 0.9 \\implies A(15) = A_0(e^{-5r})^3 = (0.9)^3 A_0 = 0.729 A_0\\).<br>2. \\(e^{-0.1t} = 0.5 \\implies t = \\frac{\\ln 2}{0.1} \\approx 6.9\\,\\text{s}\\).<br>3. \\(10\\) oscillations \\(= 2\\,\\text{s} \\implies r = \\frac{\\ln 2}{2}\\). For \\(A_0/1000\\), \\(t = \\frac{3\\ln 10}{(\\ln 2)/2} = 20\\,\\text{s}\\).<br>4. \\(15 = 45 e^{-2r(15)} \\implies r = \\frac{\\ln 3}{30}\\).<br>5. Slower decay (smaller \\(r_1 < r_2\\), larger angle with vertical \\(\\theta_1 > \\theta_2\\)) preserves energy longer and has higher \\(Q\\).</p>`
+    },
+    {
+      qNo: 13,
+      tag: 'Q.',
+      questionHtml: `<p>Phase-shift practice drills for pure \\(L\\), series \\(RL\\), and series \\(RC\\) (Book pp. 201–203):<br>1. Across \\(X_L = 2\\,\\Omega\\) with \\(E = 10\\sin\\omega t\\): find \\(i(t)\\).<br>2. Across \\(X_L = 4\\,\\Omega\\) with \\(i = 10\\sin\\omega t\\): find \\(V_L(t)\\).<br>3. Across \\(X_L = 5\\,\\Omega\\) with \\(i = 10\\sin(\\omega t + 30^\\circ)\\): find \\(E(t)\\).<br>4. Series \\(R = 6\\,\\Omega, X_L = 8\\,\\Omega\\) with \\(i = 10\\sin\\omega t\\): find \\(V_R, V_L, V_R + V_L\\).<br>5. Series \\(R = 8\\,\\Omega, X_C = 6\\,\\Omega\\) with \\(i = 10\\sin\\omega t\\): find \\(V_R, V_C, V_{\\text{net}}\\).<br>6. Series \\(R = 8\\,\\Omega, X_L = 6\\,\\Omega\\) with \\(i = 10\\sin\\omega t\\): find \\(E_R, E_L, E_{\\text{net}}\\).</p>`,
+      diagram: {
+        caption: 'Pure inductor & 3-4-5 RL/RC phase-shift drills (Book pp. 202–203)',
+        page: 207,
+        kind: 'question',
+        box: [45, 15, 495, 495]
+      },
+      answer: `1. 5 sin(ωt−90°); 2. 40 sin(ωt+90°); 3. 50 sin(ωt+120°); 4. 100 sin(ωt+53°); 5. V_R=80sinωt, V_C=60sin(ωt−90°); 6. 100 sin(ωt+37°)` ,
+      solutionHtml: `<p>1. \\(i_{\\max} = 10/2 = 5\\,\\text{A}\\), current lags \\(V_L\\) by \\(90^\\circ \\implies i = 5\\sin(\\omega t - 90^\\circ)\\).<br>2. \\(V_L\\) leads \\(i\\) by \\(90^\\circ \\implies V_L = 40\\sin(\\omega t + 90^\\circ)\\).<br>3. \\(E = 50\\sin(\\omega t + 30^\\circ + 90^\\circ) = 50\\sin(\\omega t + 120^\\circ)\\).<br>4. \\(V_R = 60\\sin\\omega t\\), \\(V_L = 80\\sin(\\omega t + 90^\\circ) \\implies V_{\\text{net}} = 100\\sin(\\omega t + 53^\\circ)\\).<br>5. \\(V_R = 80\\sin\\omega t\\), \\(V_C = 60\\sin(\\omega t - 90^\\circ) \\implies V_{\\text{net}} = 100\\sin(\\omega t - 37^\\circ)\\).<br>6. \\(E_R = 80\\sin\\omega t\\), \\(E_L = 60\\sin(\\omega t + 90^\\circ) \\implies E = 100\\sin(\\omega t + 37^\\circ)\\).</p>`
     }
   ],
   mnemonics: [
@@ -433,6 +446,18 @@ export const ch6AlternatingCurrent: Chapter = {
         page: 211,
         kind: 'meme',
         box: [560, 575, 690, 990]
+      }
+    },
+    {
+      title: '#SKC — Hot-Wire Ammeter/Voltmeter (DC Meter = 0 Trap)',
+      trick: 'In AC circuit agar main DC voltmeter ya DC ammeter use karoon to reading ZERO hogi! RMS measure karne ke liye Hot-Wire Ammeter / Voltmeter use hota hai (thermal expansion & heat transfer: H ∝ I_rms²).',
+      mapping: 'Moving-coil DC meters measure average (\\(\\langle i\\rangle = 0\\) over full AC cycle), whereas hot-wire meters measure RMS.',
+      pageRef: 202,
+      memeDiagram: {
+        caption: '#SKC Hot-Wire Meter blue heart + Saleem Sir (Book p. 197)',
+        page: 202,
+        kind: 'meme',
+        box: [670, 20, 925, 455]
       }
     }
   ],

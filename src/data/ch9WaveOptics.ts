@@ -130,28 +130,28 @@ export const ch9WaveOptics: Chapter = {
     {
       qNo: 1,
       tag: 'Q.',
-      questionHtml: `<p>1. Given \\(I_1 = 4I_0, I_2 = I_0\\), find \\(I_{\\max}/I_{\\min}\\).<br>2. Sound wave splits between straight path \\(2R\\) and semicircle \\(\\pi R\\): find radii \\(R\\) for maxima.<br>3. Two coherent sources \\(S_1, S_2\\) on \\(x\\)-axis separated by (a) \\(2\\lambda\\), (b) \\(3\\lambda\\), (c) \\(2.7\\lambda\\): find total number of maxima and minima on a large circle enclosing them!<br>4. Sources on \\(x\\)-axis separated by \\(d\\) in front of a perpendicular \\(y\\)-axis screen: find number of maxima & minima on the screen for \\(d = 3\\lambda, 3.2\\lambda, 3.5\\lambda, 3.73\\lambda\\).</p>`,
+      questionHtml: `<p>1. Given \\(I_1 = 4I_0, I_2 = I_0\\), find \\(I_{\\max}/I_{\\min}\\).<br>2. Sound wave splits between straight path \\(2R\\) and semicircle \\(\\pi R\\): find radii \\(R\\) for maxima.<br>3. Two coherent sources \\(S_1, S_2\\) on \\(x\\)-axis separated by \\(3\\lambda\\): find intensity at screen origin \\(P\\) (\\(I_1 = I_2 = I_0\\)). Also find total number of maxima and minima on a large enclosing circle when separation is (a) \\(2\\lambda\\), (b) \\(3\\lambda\\), (c) \\(2.7\\lambda\\).<br>4. Sources on \\(x\\)-axis separated by \\(d\\) in front of a perpendicular \\(y\\)-axis screen: find number of maxima & minima on the screen for \\(d = 3\\lambda,\\; 3.2\\lambda,\\; 3.5\\lambda,\\; 3.73\\lambda\\).</p>`,
       diagram: {
         caption: 'Circular maxima/minima counting & perpendicular screen interference (Book p. 283)',
         page: 288,
         kind: 'question',
         box: [50, 35, 920, 965]
       },
-      answer: `1. 9:1; 2. R = nλ/(π−2); 3(a) 8, 8; 3(b) 12, 12; 3(c) 10, 12; 4. 5 & 6 (for 3λ)`,
-      solutionHtml: `<p>1. \\(\\left(\\frac{2+1}{2-1}\\right)^2 = 9\\).<br>2. \\(\\Delta x = (\\pi - 2)R = n\\lambda \\implies R = \\frac{n\\lambda}{\\pi - 2}\\).<br>3. On a circle centered at midpoint: \\(\\Delta x = d\\) at ends along \\(x\\)-axis and \\(0\\) along \\(y\\)-axis. For \\(d=2\\lambda\\): 4 points with \\(0, 2\\lambda\\) + 4 quadrant points with \\(\\lambda\\) = 8 maxima; 8 half-odd points = 8 minima. For \\(d=2.7\\lambda\\): axis ends give \\(2.7\\lambda\\) (neither max nor min), leaving 10 maxima & 12 minima.<br>4. Along \\(y\\)-axis from \\(-\\infty\\) to \\(+\\infty\\), \\(\\Delta x\\) goes from \\(0\\) to \\(d\\) (center) back to \\(0\\). For \\(d=3\\lambda\\): maxima at \\(0, \\lambda, 2\\lambda, 3\\lambda \\implies 5\\); minima at \\(0.5\\lambda, 1.5\\lambda, 2.5\\lambda \\implies 6\\).</p>`
+      answer: `1. 9:1; 2. R = nλ/(π−2); 3. I_P = 4I₀; (8,8), (12,12), (10,12); 4. (5,6), (6,6), (6,7), (6,8)`,
+      solutionHtml: `<p>1. \\(\\left(\\frac{2+1}{2-1}\\right)^2 = 9\\).<br>2. \\(\\Delta x = (\\pi - 2)R = n\\lambda \\implies R = \\frac{n\\lambda}{\\pi - 2}\\).<br>3. At origin \\(P\\) along line \\(S_1 S_2\\), \\(\\Delta x = 3\\lambda\\) (maxima) \\(\\implies I_P = 4I_0\\). On a circle centered at midpoint: \\(\\Delta x = d\\) at ends along \\(x\\)-axis and \\(0\\) along \\(y\\)-axis. For \\(d=2\\lambda\\): 4 points with \\(0, 2\\lambda\\) + 4 quadrant points with \\(\\lambda\\) = 8 maxima; 8 half-odd points = 8 minima. For \\(d=3\\lambda\\): 12 maxima & 12 minima. For \\(d=2.7\\lambda\\): axis ends give \\(2.7\\lambda\\) (neither max nor min), leaving 10 maxima & 12 minima.<br>4. Along \\(y\\)-axis from \\(-\\infty\\) to \\(+\\infty\\), \\(\\Delta x\\) goes from \\(0\\) at ends to \\(d\\) at center: \\(d=3\\lambda \\to (5\\text{ max}, 6\\text{ min})\\); \\(3.2\\lambda \\to (6, 6)\\); \\(3.5\\lambda \\to (6, 7)\\); \\(3.73\\lambda \\to (6, 8)\\).</p>`
     },
     {
       qNo: 2,
       tag: 'SSSQ',
-      questionHtml: `<p><strong>Complete YDSE Master Revision Problem (Book pp. 285–287):</strong><br>In YDSE, \\(d = 0.1\\,\\text{mm}, D = 1\\,\\text{m}, \\lambda = 400\\,\\text{nm}\\). Find:<br>(a) Fringe width \\(\\beta\\).<br>(b) Positions of 5th bright, 7th bright, 5th dark, and 10th dark above CM.<br>(c) Gap between 7th bright above CM and (i) 3rd bright above CM, (ii) 3rd bright below CM.<br>(d) Total maxima & minima on a \\(1\\,\\text{m}\\) wide screen in air, and if whole setup is dipped in water (\\(\\mu=2\\)).<br>(e) Intensity at \\(y = 16\\,\\text{mm}\\) (or \\(16\\,\\text{cm}\\) typo in book note = \\(4\\beta\\)) and \\(22\\,\\text{mm}\\) (\\(5.5\\beta\\)).<br>(f) Shortest distances \\(y\\) from CM where \\(I = 0.5 I_{\\max}\\) and \\(I = 0.75 I_{\\max}\\).</p>`,
+      questionHtml: `<p><strong>Complete YDSE Master Revision Problem (Book pp. 285–287):</strong><br>In YDSE, \\(d = 0.1\\,\\text{mm}, D = 1\\,\\text{m}, \\lambda = 400\\,\\text{nm}\\). Find:<br>(a) Fringe width \\(\\beta\\).<br>(b) Positions of 5th bright, 7th bright, 5th dark, and 10th dark above CM.<br>(c) Gap between 7th bright above CM and (i) 3rd bright above CM, (ii) 3rd bright below CM.<br>(d) Total maxima & minima on a \\(1\\,\\text{m}\\) wide screen in air, and if whole setup is dipped in water (\\(\\mu=2\\)).<br>(e) Intensity at \\(y = 16\\,\\text{mm}\\) (or \\(16\\,\\text{cm}\\) typo in book note = \\(4\\beta\\)) and \\(22\\,\\text{mm}\\) (\\(5.5\\beta\\)).<br>(f) Distances \\(y\\) from CM where \\(I = 0.5 I_{\\max}\\) and \\(I = 0.75 I_{\\max}\\).</p>`,
       diagram: {
         caption: 'YDSE all-in-one master drill (Book pp. 285–286)',
         page: 291,
         kind: 'question',
         box: [45, 35, 920, 965]
       },
-      answer: `(a) 4 mm; (b) 20, 28, 18, 38 mm; (c) 16 mm, 40 mm; (d) 251 max / 250 min (air), 501 max (water); (f) β/4 = 1 mm, β/6 = 2/3 mm`,
-      solutionHtml: `<p>(a) \\(\\beta = \\frac{400\\times 10^{-9}\\times 1}{10^{-4}} = 4\\,\\text{mm}\\).<br>(b) \\(5\\beta = 20\\,\\text{mm}, 7\\beta = 28\\,\\text{mm}, 4.5\\beta = 18\\,\\text{mm}, 9.5\\beta = 38\\,\\text{mm}\\).<br>(c) Same side: \\(4\\beta = 16\\,\\text{mm}\\); opposite side: \\(10\\beta = 40\\,\\text{mm}\\).<br>(d) \\(500\\,\\text{mm}/4\\,\\text{mm} = 125\\) orders on each side \\(\\implies 125+125+1 = 251\\) maxima. In \\(\\mu=2\\), \\(\\beta' = 2\\,\\text{mm} \\implies 250+250+1 = 501\\) maxima.<br>(f) \\(\\cos^2(\\phi/2)=1/2 \\implies \\phi=\\pi/2 \\implies y=\\beta/4 = 1\\,\\text{mm}\\). \\(\\cos^2(\\phi/2)=3/4 \\implies \\phi=\\pi/3 \\implies y=\\beta/6 = 2/3\\,\\text{mm}\\).</p>`
+      answer: `(a) 4 mm; (b) 20, 28, 18, 38 mm; (c) 16 mm, 40 mm; (d) 251 max / 250 min (air), 501 max (water); (f) 1 mm, 3 mm & 2/3 mm, 10/3 mm`,
+      solutionHtml: `<p>(a) \\(\\beta = \\frac{400\\times 10^{-9}\\times 1}{10^{-4}} = 4\\,\\text{mm}\\).<br>(b) \\(5\\beta = 20\\,\\text{mm}, 7\\beta = 28\\,\\text{mm}, 4.5\\beta = 18\\,\\text{mm}, 9.5\\beta = 38\\,\\text{mm}\\).<br>(c) Same side: \\(4\\beta = 16\\,\\text{mm}\\); opposite side: \\(10\\beta = 40\\,\\text{mm}\\).<br>(d) \\(500\\,\\text{mm}/4\\,\\text{mm} = 125\\) orders on each side \\(\\implies 125+125+1 = 251\\) maxima. In \\(\\mu=2\\), \\(\\beta' = 2\\,\\text{mm} \\implies 250+250+1 = 501\\) maxima.<br>(f) \\(\\cos^2(\\phi/2)=1/2 \\implies \\phi=\\pi/2, 3\\pi/2 \\implies y=\\beta/4 = 1\\,\\text{mm},\\; 3\\beta/4 = 3\\,\\text{mm}\\). \\(\\cos^2(\\phi/2)=3/4 \\implies \\phi=\\pi/3, 5\\pi/3 \\implies y=\\beta/6 = 2/3\\,\\text{mm},\\; 5\\beta/6 = 10/3\\,\\text{mm}\\).</p>`
     },
     {
       qNo: 3,
@@ -163,8 +163,8 @@ export const ch9WaveOptics: Chapter = {
         kind: 'question',
         box: [185, 15, 920, 965]
       },
-      answer: `1. 12 mm; 2. 601 maxima; 3. y_CM = ±D tanθ (or −D cosθ as drawn); 4. t = 5λ/(μ−1); 5. 112.8 nm`,
-      solutionHtml: `<p>1. \\(n_1(400) = n_2(600) \\implies 2n_1 = 3n_2\\). Smallest integer pair: \\(n_1=3, n_2=2 \\implies y = 3\\beta_1 = 3(4\\,\\text{mm}) = 12\\,\\text{mm}\\).<br>2. \\(-\\frac{1}{2} \\le \\frac{n\\lambda}{d} \\le +\\frac{1}{2} \\implies -300 \\le n \\le +300 \\implies 601\\) maxima.<br>4. CM shifts down by \\((\\mu-1)t\\frac{D}{d} = 5\\beta = 5\\frac{\\lambda D}{d} \\implies t = \\frac{5\\lambda}{\\mu-1}\\).<br>5. \\(2\\mu t = \\lambda/2 \\implies t_{\\min} = \\frac{600\\times 10^{-9}}{4\\times 1.33} \\approx 112.8\\,\\text{nm}\\).</p>`
+      answer: `1. 12 mm; 2. 601 maxima; 3. y_CM = +D sinθ (from below) or −D cosθ (tilted from above); 4. t = 5λ/(μ−1); 5. 112.8 nm`,
+      solutionHtml: `<p>1. \\(n_1(400) = n_2(600) \\implies 2n_1 = 3n_2\\). Smallest integer pair: \\(n_1=3, n_2=2 \\implies y = 3\\beta_1 = 3(4\\,\\text{mm}) = 12\\,\\text{mm}\\).<br>2. \\(-\\frac{1}{2} \\le \\frac{n\\lambda}{d} \\le +\\frac{1}{2} \\implies -300 \\le n \\le +300 \\implies 601\\) maxima.<br>3. Ray from below: \\(\\Delta x = -d\\sin\\theta + \\frac{d}{D}y = 0 \\implies y_{\\text{CM}} = +D\\sin\\theta\\). Ray tilted from above with extra path \\(d\\cos\\theta\\): \\(\\Delta x = d\\cos\\theta + \\frac{d}{D}y = 0 \\implies y_{\\text{CM}} = -D\\cos\\theta\\).<br>4. CM shifts down by \\((\\mu-1)t\\frac{D}{d} = 5\\beta = 5\\frac{\\lambda D}{d} \\implies t = \\frac{5\\lambda}{\\mu-1}\\).<br>5. \\(2\\mu t = \\lambda/2 \\implies t_{\\min} = \\frac{600\\times 10^{-9}}{4\\times 1.33} \\approx 112.8\\,\\text{nm}\\).</p>`
     },
     {
       qNo: 4,
@@ -177,8 +177,8 @@ export const ch9WaveOptics: Chapter = {
         kind: 'question',
         box: [50, 35, 595, 495]
       },
-      answer: `1. β = 0.5 mm, 40 fringes; 2(a) (I₀/2)cos⁴30° = 9I₀/32; 3. y₀=12.25 mm, y₁₀=14.55 mm; 4. (2πt/λ₁)(μ₂/μ₁ − 1); 5. 8 maxima`,
-      solutionHtml: `<p>1. Effective \\(d = 2\\,\\text{mm}\\), \\(D = 200\\,\\text{cm} \\implies \\beta = \\frac{5\\times 10^{-7}\\times 2}{2\\times 10^{-3}} = 0.5\\,\\text{mm}\\). Overlap bounds by reflection: \\(OQ = 3.9\\,\\text{cm}\\), \\(OP = 1.9\\,\\text{cm} \\implies PQ = 2\\,\\text{cm} \\implies N = 20/0.5 = 40\\) fringes.<br>2(a). \\(I_A = I_0/2 \\to I_B = (I_0/2)\\cos^2 30^\\circ \\to I_C = (I_0/2)\\cos^4 30^\\circ = 9I_0/32\\).<br>5. \\(2\\lambda\\cos\\theta = n\\lambda \\implies \\cos\\theta = n/2\\) for \\(n\\in\\{-2,-1,0,1,2\\} \\implies 8\\) points on circle.</p>`
+      answer: `1. β = 0.5 mm, 40 fringes; 2(a) 9I₀/32, 2(b) 12.5% (I₀/8); 3. y₀=12.25 mm, y₁₀=14.55 mm; 4. (2πt/λ₁)(μ₂/μ₁ − 1); 5. 8 maxima`,
+      solutionHtml: `<p>1. Effective \\(d = 2\\,\\text{mm}\\), \\(D = 200\\,\\text{cm} \\implies \\beta = \\frac{5\\times 10^{-7}\\times 2}{2\\times 10^{-3}} = 0.5\\,\\text{mm}\\). Overlap bounds by reflection: \\(OQ = 3.9\\,\\text{cm}\\), \\(OP = 1.9\\,\\text{cm} \\implies PQ = 2\\,\\text{cm} \\implies N = 20/0.5 = 40\\) fringes.<br>2(a). \\(I_A = I_0/2 \\to I_B = (I_0/2)\\cos^2 30^\\circ \\to I_C = (I_0/2)\\cos^4 30^\\circ = 9I_0/32\\).<br>2(b). Rotating one crossed polaroid by \\(30^\\circ\\) sets the angle between pass axes to \\(60^\\circ\\): \\(I = (I_0/2)\\cos^2 60^\\circ = I_0/8 = 12.5\\%\\).<br>5. \\(2\\lambda\\cos\\theta = n\\lambda \\implies \\cos\\theta = n/2\\) for \\(n\\in\\{-2,-1,0,1,2\\} \\implies 8\\) points on circle.</p>`
     },
     {
       qNo: 5,
@@ -241,6 +241,18 @@ export const ch9WaveOptics: Chapter = {
         page: 294,
         kind: 'meme',
         box: [365, 535, 520, 910]
+      }
+    },
+    {
+      title: '#SKC — "Backlog Toh Nahi?" & 11th Sound Wave Superposition Check',
+      trick: '"Ye kaafi had tak Sound ke jaisa hi hai — ek baar 11th class ka Sound Wave constructive & destructive interference revise kar lena. Main tumhe ye kyon bata raha hoon, kahin tum backlog wale toh nahi ho?!"',
+      mapping: 'Every phasor addition, path-difference, and Δφ = (2π/λ)Δx formula in Wave Optics is identical to 11th Sound Waves.',
+      pageRef: 286,
+      memeDiagram: {
+        caption: 'Backlog alert & Saleem Sir sound wave comparison box (Book p. 281)',
+        page: 286,
+        kind: 'meme',
+        box: [85, 5, 225, 435]
       }
     }
   ],

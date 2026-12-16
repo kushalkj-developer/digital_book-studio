@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { Book } from '../types/book';
 import { pdfEngine, PdfLoadStatus } from '../utils/pdfEngine';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface BookOverviewViewProps {
   book: Book;
@@ -95,14 +96,17 @@ export const BookOverviewView: React.FC<BookOverviewViewProps> = ({
             </p>
           </div>
 
-          <button
-            type="button"
-            onClick={onToggleTheme}
-            className="p-2.5 rounded-xl border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-stone-700 dark:text-slate-200 hover:bg-stone-100 dark:hover:bg-slate-800 transition-colors cursor-pointer min-h-[44px] min-w-[44px] flex items-center justify-center"
-            aria-label="Toggle theme"
-          >
-            {theme === 'dark' ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4" />}
-          </button>
+          <div className="flex items-center gap-2 shrink-0">
+            <PWAInstallButton compact />
+            <button
+              type="button"
+              onClick={onToggleTheme}
+              className="p-2.5 rounded-xl border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-stone-700 dark:text-slate-200 hover:bg-stone-100 dark:hover:bg-slate-800 transition-colors cursor-pointer min-h-[44px] min-w-[44px] flex items-center justify-center"
+              aria-label="Toggle theme"
+            >
+              {theme === 'dark' ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4" />}
+            </button>
+          </div>
         </div>
       </header>
 

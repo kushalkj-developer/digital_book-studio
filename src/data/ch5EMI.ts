@@ -219,21 +219,21 @@ export const ch5EMI: Chapter = {
         kind: 'question',
         box: [50, 35, 920, 960]
       },
-      answer: `Always oppose the change in flux (see step-by-step)',`,
-      solutionHtml: `<p>Key outcomes: (1) \\(\\otimes B\\uparrow \\implies\\) ACW (\\(\\odot\\)); \\(\\otimes B\\downarrow \\implies\\) CW. (2) Loop moving toward \\(\\infty\\) wire \\(\\implies\\) repelled, flux into loop increases so induced \\(B\\) opposes it. (3) Keyhole & figure-8 unequal loops: the larger area loop dominates (<em>"bade bhai ka kehna manna hai"</em>). (4) Inside uniform \\(B\\) or moving parallel to \\(\\infty\\) wire: \\(\\phi = \\text{const.} \\implies i = 0\\). (5) Falling magnet through fixed ring experiences upward magnetic opposition while approaching and leaving \\(\\implies a < g\\).</p>`
+      answer: `Always oppose the change in flux (see breakdown for all cases)`,
+      solutionHtml: `<p>Key outcomes: (1) \\(\\otimes B\\uparrow \\implies\\) ACW (\\(\\odot\\)); \\(\\otimes B\\downarrow \\implies\\) CW; \\(\\odot B\\uparrow \\implies\\) CW. (2) Loop near \\(\\infty\\) wire with \\(i\\uparrow \\implies\\) opposes flux change; square moving toward \\(\\infty\\) wire \\(\\implies\\) repelled, moving away \\(\\implies\\) attracted. (3) Bar magnet N/S approaching \\(\\implies\\) loop face develops same pole (repels), receding \\(\\implies\\) opposite pole (attracts). (4) Keyhole & figure-8 unequal loops: larger area loop dominates (<em>"bade bhai ka kehna manna hai"</em>). (5) C-frame, expanding loop (\\(\\otimes B \\implies\\) ACW), and moving rod on rails oppose flux change. (6) Zero current (\\(i=0\\)): uniform \\(B\\), coaxial wire/ring (\\(\\phi=0\\)), in-plane \\(B\\) or \\(\\vec{B}=3t^2\\hat{j}\\) in \\(xy\\)-plane, split half-\\(\\odot\\)/half-\\(\\otimes\\) ring with diameter wire, and loop moving parallel to \\(\\infty\\) wire. (7) Magnet falling vertically through fixed ring experiences upward opposition both while entering and leaving (\\(a < g\\)).</p>`
     },
     {
       qNo: 4,
       tag: 'Q.',
-      questionHtml: `<p>A circular loop of radius \\(R\\) and resistance \\(R_{\\text{loop}}\\) sits perpendicular to \\(B = 2t + 3\\). Find the induced EMF and current. Also find induced EMF in a circular loop when its radius expands at \\(dr/dt = 2\\,\\text{m/s}\\) at instant \\(r = 4\\,\\text{m}\\) in uniform \\(B = 10\\pi\\,\\text{T}\\).</p>`,
+      questionHtml: `<p>A circular loop of radius \\(R\\) and resistance \\(R_{\\text{loop}}\\) sits perpendicular to \\(B = 2t + 3\\). Find the induced EMF and current. Also find induced EMF in a circular loop when its radius expands at \\(dr/dt = 2\\,\\text{m/s}\\) at instant \\(r = 4\\,\\text{m}\\) in uniform \\(B = 10\\,\\text{T}\\), and for a rectangle \\((l \\times b)\\) at distance \\(a\\) from an infinite wire carrying \\(i = 2t+3\\).</p>`,
       diagram: {
-        caption: 'Time-varying B & expanding loop radius problems (Book p. 169)',
+        caption: 'Time-varying B, expanding loop & time-varying wire-rect flux (Book p. 169)',
         page: 174,
         kind: 'question',
         box: [60, 45, 535, 945]
       },
-      answer: `emf = 2πR²; expanding loop: emf = 160π² V`,
-      solutionHtml: `<p>(1) \\(\\phi = (2t+3)\\pi R^2 \\implies |\\text{emf}| = 2\\pi R^2\\), \\(i = 2\\pi R^2 / R_{\\text{loop}}\\).<br>(2) \\(\\phi = B\\pi r^2 \\implies \\text{emf} = B\\pi (2r)\\frac{dr}{dt} = (10\\pi)\\pi(2\\times 4)(2) = 160\\pi^2\\,\\text{V}\\).</p>`
+      answer: `emf = 2πR²; expanding loop: emf = 160π V; wire-rect: emf = 4Kb ln((a+l)/a)`,
+      solutionHtml: `<p>(1) \\(\\phi = (2t+3)\\pi R^2 \\implies |\\text{emf}| = 2\\pi R^2\\), \\(i = 2\\pi R^2 / R_{\\text{loop}}\\).<br>(2) \\(\\phi = B\\pi r^2 \\implies \\text{emf} = B\\pi (2r)\\frac{dr}{dt} = 10\\pi(2\\times 4)(2) = 160\\pi\\,\\text{V}\\).<br>(3) \\(\\phi = 2K b (2t+3)\\ln\\left(\\frac{a+l}{a}\\right) \\implies \\text{emf} = \\frac{d\\phi}{dt} = 4Kb\\ln\\left(\\frac{a+l}{a}\\right) = \\frac{\\mu_0 b}{\\pi}\\ln\\left(\\frac{a+l}{a}\\right)\\).</p>`
     },
     {
       qNo: 5,
@@ -258,21 +258,21 @@ export const ch5EMI: Chapter = {
         kind: 'question',
         box: [425, 35, 675, 495]
       },
-      answer: `ϕ = μ₀ I a² / (16 R) · (per 2 turns: √2 μ₀ I a² / 16R; see book note)`,
-      solutionHtml: `<p>At \\(z = \\sqrt{3}R\\), \\(B_z = \\frac{\\mu_0 I R^2}{2(R^2 + 3R^2)^{3/2}} = \\frac{\\mu_0 I}{16 R}\\). Since normal makes \\(45^\\circ\\) with \\(z\\)-axis, \\(\\phi = N B_z a^2 \\cos 45^\\circ = 2\\left(\\frac{\\mu_0 I}{16R}\\right)a^2\\frac{1}{\\sqrt{2}} = \\frac{\\mu_0 I a^2}{8\\sqrt{2}R}\\).</p>`
+      answer: `ϕ = μ₀ I a² / (8√2 R) (2 turns); single turn: μ₀ I a² / (2^(9/2) R)`,
+      solutionHtml: `<p>At \\(z = \\sqrt{3}R\\), \\(B_z = \\frac{\\mu_0 I R^2}{2(R^2 + 3R^2)^{3/2}} = \\frac{\\mu_0 I}{16 R}\\). Since normal makes \\(45^\\circ\\) with \\(z\\)-axis, \\(\\phi = N B_z a^2 \\cos 45^\\circ = 2\\left(\\frac{\\mu_0 I}{16R}\\right)a^2\\frac{1}{\\sqrt{2}} = \\frac{\\mu_0 I a^2}{8\\sqrt{2}R}\\) (for 1 turn, \\(\\frac{\\mu_0 I a^2}{2^{9/2}R}\\)).</p>`
     },
     {
       qNo: 7,
       tag: 'SSSQ',
-      questionHtml: `<p>A square loop of side \\(L\\) and resistance \\(R\\) initially at \\(x = 0, t = 0\\) moves at constant velocity \\(v\\) across a uniform magnetic field region \\(B\\) of width \\(4L\\). Find and sketch \\(\\phi(t)\\), \\(|\\text{emf}|(t)\\), and \\(i(t)\\) (with CW/ACW polarity) across all time intervals.</p>`,
+      questionHtml: `<p>A square loop of side \\(L\\) and resistance \\(R\\) initially at \\(x = 0, t = 0\\) moves at constant velocity \\(v\\) across a uniform outward magnetic field region \\(B\\odot\\) of width \\(4L\\). Find and sketch \\(\\phi(t)\\), \\(|\\text{emf}|(t)\\), and \\(i(t)\\) (with CW/ACW polarity) across all time intervals.</p>`,
       diagram: {
-        caption: 'Square loop crossing B-field of width 4L: φ(t), emf(t), i(t) graphs (Book p. 171)',
+        caption: 'Square loop crossing outward B-field of width 4L: φ(t), emf(t), i(t) graphs (Book p. 171)',
         page: 176,
         kind: 'question',
         box: [55, 35, 920, 955]
       },
-      answer: `Non-zero emf = BLv during entry (L/v to 2L/v, ACW) and exit (5L/v to 6L/v, CW)`,
-      solutionHtml: `<p>1. \\(0 < t < L/v\\): outside field \\(\\implies \\phi=0, i=0\\).<br>2. \\(L/v < t < 2L/v\\): entering \\(\\implies \\phi = BLv t'\\) (linearly increasing), \\(\\text{emf} = BLv\\), current ACW.<br>3. \\(2L/v < t < 5L/v\\): completely inside \\(\\implies \\phi = BL^2\\) (constant), \\(\\text{emf} = 0, i = 0\\).<br>4. \\(5L/v < t < 6L/v\\): exiting \\(\\implies \\phi\\) decreases linearly, \\(\\text{emf} = BLv\\), current CW.<br>5. \\(t > 6L/v\\): \\(\\phi=0, i=0\\).</p>`
+      answer: `Non-zero emf = BLv during entry (L/v to 2L/v, CW) and exit (5L/v to 6L/v, ACW)`,
+      solutionHtml: `<p>1. \\(0 < t < L/v\\): outside field \\(\\implies \\phi=0, i=0\\).<br>2. \\(L/v < t < 2L/v\\): entering outward \\(B\\odot\\) \\(\\implies\\) outward flux increases, so induced field points inward (\\(\\otimes\\)) \\(\\implies\\) current is <strong>CW</strong>, \\(\\phi = BLv(t - L/v)\\), \\(\\text{emf} = BLv\\).<br>3. \\(2L/v < t < 5L/v\\): completely inside \\(\\implies \\phi = BL^2\\) (constant), \\(\\text{emf} = 0, i = 0\\).<br>4. \\(5L/v < t < 6L/v\\): exiting outward \\(B\\odot\\) \\(\\implies\\) outward flux decreases, so induced field points outward (\\(\\odot\\)) \\(\\implies\\) current is <strong>ACW</strong>, \\(\\text{emf} = BLv\\).<br>5. \\(t > 6L/v\\): \\(\\phi=0, i=0\\).</p>`
     },
     {
       qNo: 8,
@@ -388,8 +388,8 @@ export const ch5EMI: Chapter = {
         kind: 'question',
         box: [50, 45, 515, 945]
       },
-      answer: `1(a) +50 V, 1(b) −40 V; 2. 80 V; 3. +54 V (solve KVL term by term)`,
-      solutionHtml: `<p>1(a) Increasing current \\(\\implies\\) inductor opposes rise (+ on A): \\(V_A - V_B = +50\\,\\text{V}\\). (b) Decreasing current \\(\\implies\\) opposes drop (+ on B): \\(V_B - V_A = 40\\,\\text{V}\\).<br>2. KVL from \\(A\\) to \\(B\\): \\(V_A - 60 + 20 - 30 - 30 + 20 = V_B \\implies V_A - V_B = 80\\,\\text{V}\\).<br>3. KVL from \\(A\\) to \\(B\\): \\(V_A - 20 + 40 - 20 - \\frac{40}{10} - 50 - 20 = V_B \\implies V_A - V_B = 74\\,\\text{V}\\) (check polarity of 20V cell shown in diagram).</p>`
+      answer: `1(a) +50 V, 1(b) −40 V; 2. 80 V; 3. +74 V`,
+      solutionHtml: `<p>1(a) Increasing current \\(\\implies\\) inductor opposes rise (+ on A): \\(V_A - V_B = +50\\,\\text{V}\\). (b) Decreasing current \\(\\implies\\) opposes drop (+ on B): \\(V_B - V_A = 40\\,\\text{V}\\) (so \\(V_A - V_B = -40\\,\\text{V}\\)).<br>2. KVL from \\(A\\) to \\(B\\): \\(V_A - 60 + 20 - 30 - 30 + 20 = V_B \\implies V_A - V_B = 80\\,\\text{V}\\).<br>3. KVL from \\(A\\) to \\(B\\): \\(V_A - 10(2) + 40 - 10(2) - \\frac{40}{10} - 10(5) - 20 = V_B \\implies V_A - V_B = +74\\,\\text{V}\\).</p>`
     },
     {
       qNo: 17,
@@ -415,7 +415,7 @@ export const ch5EMI: Chapter = {
         box: [55, 510, 920, 965]
       },
       answer: `See truth tables for t=0+ (L open, C shorted) and t=∞ (L shorted, C open)`,
-      solutionHtml: `<p>At \\(t = 0^+\\), replace every uncharged capacitor with a closed wire and every inductor (with zero initial current) with an open wire. At \\(t = \\infty\\), replace inductors with closed wires and capacitors with open wires.<br>1. Parallel branches act independently across ideal battery: \\(i = 2 + 3(1-e^{-t/3}) + 6(1-e^{-t/2}) + 6e^{-t/20}\\).<br>2. Middle-right circuit (40V): at \\(t=0^+\\), \\(i_1=0, i_2=4, i_3=4\\); at \\(t=\\infty\\), \\(i_1=4, i_2=4, i_3=8\\).<br>3. Bottom-right circuit (60V, 10Ω series with parallel 20Ω+5H & 20Ω): at \\(t=0^+\\): \\((0, 2, 2)\\); at \\(t=\\infty\\): \\((1.5, 1.5, 3)\\).<br>4. Top-left p.191 (120V, 30Ω || 60Ω+10H || 60Ω+5F): at \\(t=0^+\\): \\((4, 0, 2, 6)\\); at \\(t=\\infty\\): \\((4, 2, 0, 6)\\).</p>`
+      solutionHtml: `<p>At \\(t = 0^+\\), replace every uncharged capacitor with a closed wire and every inductor (with zero initial current) with an open wire. At \\(t = \\infty\\), replace inductors with closed wires and capacitors with open wires.<br>0. For two independent branches \\((R_1, L_1)\\) and \\((R_2, L_2)\\) across battery \\(E\\): \\(i_1 = \\frac{E}{R_1}(1-e^{-t/\\tau_1})\\), \\(i_2 = \\frac{E}{R_2}(1-e^{-t/\\tau_2})\\) with \\(\\tau_1 = L_1/R_1, \\tau_2 = L_2/R_2\\).<br>1. Parallel branches act independently across ideal battery: \\(i = 2 + 3(1-e^{-t/3}) + 6(1-e^{-t/2}) + 6e^{-t/20}\\).<br>2. Middle-right circuit (40V): at \\(t=0^+\\), \\(i_1=0, i_2=4, i_3=4\\); at \\(t=\\infty\\), \\(i_1=4, i_2=4, i_3=8\\).<br>3. Bottom-right circuit (60V, 10Ω series with parallel 20Ω+5H & 20Ω): at \\(t=0^+\\): \\((0, 2, 2)\\); at \\(t=\\infty\\): \\((1.5, 1.5, 3)\\).<br>4. Top-left p.191 (120V, 30Ω || 60Ω+10H || 60Ω+5F): at \\(t=0^+\\): \\((4, 0, 2, 6)\\); at \\(t=\\infty\\): \\((4, 2, 0, 6)\\).</p>`
     },
     {
       qNo: 19,
@@ -442,6 +442,71 @@ export const ch5EMI: Chapter = {
       },
       answer: `1. 4L; 2. mg sinθ / (m + B²l²C); 3. (μ₀/2π)[1/4 + ln(b/a)]; 4. mgR sinα / (B²l²)`,
       solutionHtml: `<p>1. \\(M = L \\implies L_{\\text{eq}} = L + L + 2L = 4L\\).<br>2. \\(Q = CBlv \\implies I = CBl a\\). From Newton's law, \\(mg\\sin\\theta - BIl = ma \\implies a = \\frac{mg\\sin\\theta}{m + B^2l^2C}\\).<br>3. Integrate magnetic energy density \\(\\frac{B^2}{2\\mu_0}(2\\pi r\\,dr)\\) from \\(0\\to a\\) and \\(a\\to b\\) and equate to \\(\\frac{1}{2}LI^2 \\implies L = \\frac{\\mu_0}{2\\pi}\\left(\\frac{1}{4} + \\ln\\frac{b}{a}\\right)\\).<br>4. Terminal balance: \\(mg\\sin\\alpha = B i l = \\frac{B^2l^2v}{R} \\implies v = \\frac{mgR\\sin\\alpha}{B^2l^2}\\).</p>`
+    },
+    {
+      qNo: 21,
+      tag: 'Q.',
+      questionHtml: `<p>A rectangular loop of dimensions \\(l \\times b\\) moves with constant velocity \\(v\\) into a uniform perpendicular magnetic field \\(B\\otimes\\). Find the magnitude of the induced EMF while it is entering the field.</p>`,
+      diagram: {
+        caption: 'Rectangular loop entering uniform B-field (Book p. 170)',
+        page: 175,
+        kind: 'question',
+        box: [525, 515, 860, 960]
+      },
+      answer: `emf = B v b`,
+      solutionHtml: `<p>At time \\(t\\), let length \\(x = vt\\) be inside the magnetic field. Flux is \\(\\phi = B b x = B b v t\\), so \\(\\text{emf} = \\frac{d\\phi}{dt} = Bvb\\).</p>`
+    },
+    {
+      qNo: 22,
+      tag: 'Q.',
+      questionHtml: `<p>1. If magnetic flux is \\(\\phi = 2t^2 + 3\\) Wb, find the average induced EMF from \\(t = 2\\,\\text{s}\\) to \\(t = 3\\,\\text{s}\\).<br>2. A circular loop of area \\(A\\) rotates about its diameter with angular speed \\(\\omega\\) (period \\(T\\)) in uniform \\(B\\), so \\(\\phi = BA\\cos(\\omega t)\\). Find the average EMF over: (a) \\(t = 0\\) to \\(T/4\\), (b) \\(t = 0\\) to \\(T/2\\), (c) \\(t = 0\\) to \\(T\\).</p>`,
+      diagram: {
+        caption: 'Average EMF numerical & rotating circular loop intervals (Book p. 173)',
+        page: 178,
+        kind: 'question',
+        box: [55, 515, 575, 965]
+      },
+      answer: `1. 10 V; 2(a) 4BA/T, 2(b) 4BA/T, 2(c) 0`,
+      solutionHtml: `<p>1. \\(\\phi(2) = 11\\,\\text{Wb}\\), \\(\\phi(3) = 21\\,\\text{Wb}\\), so \\(\\langle \\text{emf}\\rangle = \\frac{21 - 11}{3 - 2} = 10\\,\\text{V}\\).<br>2(a) \\(\\phi(0) = BA\\), \\(\\phi(T/4) = 0 \\implies |\\langle \\text{emf}\\rangle| = \\frac{BA}{T/4} = \\frac{4BA}{T}\\).<br>2(b) \\(\\phi(T/2) = -BA \\implies |\\langle \\text{emf}\\rangle| = \\frac{2BA}{T/2} = \\frac{4BA}{T}\\).<br>2(c) \\(\\phi(T) = BA \\implies \\Delta\\phi = 0 \\implies \\langle \\text{emf}\\rangle = 0\\).</p>`
+    },
+    {
+      qNo: 23,
+      tag: 'Q.',
+      questionHtml: `<p>A conducting rod of mass \\(m\\), length \\(l\\), and resistance \\(R\\) slides down smooth inclined rails at angle \\(\\theta\\) to the horizontal in a <strong>vertically upward</strong> uniform magnetic field \\(B\\). Find its constant terminal velocity \\(v_0\\) (Book p. 175 top-right).</p>`,
+      diagram: {
+        caption: 'Sliding rod on inclined rails in vertical magnetic field B↑ (Book p. 175)',
+        page: 180,
+        kind: 'question',
+        box: [45, 510, 445, 960]
+      },
+      answer: `v₀ = mgR sinθ / (B² l² cos²θ)`,
+      solutionHtml: `<p>Horizontal magnetic force opposes motion: \\(\\vec{F}_m = ilB(-\\hat{i})\\). Along the incline, \\(mg\\sin\\theta = ilB\\cos\\theta\\). Since motional EMF uses velocity component perpendicular to \\(\\vec{B}\\), \\(\\text{emf} = Blv_0\\cos\\theta \\implies i = \\frac{Blv_0\\cos\\theta}{R}\\). Substituting gives \\(v_0 = \\frac{mgR\\sin\\theta}{B^2l^2\\cos^2\\theta}\\).</p>`
+    },
+    {
+      qNo: 24,
+      tag: 'Q.',
+      questionHtml: `<p>Motional EMF fundamental & circuit cases (Book pp. 176–178):<br>(a) Find EMF across moving rods in orientations: \\(\\perp\\), aligned \\(\\vec{B}\\parallel\\vec{v}\\), \\(\\vec{l}\\parallel\\vec{v}\\), velocity at angle \\(\\theta\\) to normal, and \\(\\vec{v} = v_1\\hat{i} + v_2\\hat{j}\\), \\(\\vec{B} = B_1\\hat{i} - B_2\\hat{k}\\).<br>(b) A rod of resistance \\(r\\) moves at speed \\(v\\) on zero-resistance rails connected to resistor \\(R\\) and also between two side resistors \\(R_1, R_2\\) (when rod resistance \\(= 0\\)). Find currents.<br>(c) Find motional EMF for curved/bent wires moving in uniform \\(B\\⊗\\): (i) semicircle of radius \\(R\\), (ii) sine wave of wavelength \\(\\lambda\\) moving with \\(\\vec{v} = v_1\\hat{i}+v_2\\hat{j}\\), (iii) V-shaped wire of arm \\(l\\) and half-angle \\(\\theta\\), (iv) straight rod of length \\(l\\) at distance \\(a\\) from infinite wire carrying \\(i\\).</p>`,
+      diagram: {
+        caption: 'Motional EMF orientations, parallel R1/R2 & random-shape wires (Book pp. 177–178)',
+        page: 182,
+        kind: 'question',
+        box: [45, 35, 920, 960]
+      },
+      answer: `(a) B₂lv₂; (b) Blv/(R+r); i₁=Blv/R₁, i₂=Blv/R₂; (c) 2BRv; Bλv₂; B(2l sinθ)v; (μ₀iv/2π)ln((a+l)/a)`,
+      solutionHtml: `<p>(a) Using \\(\\text{emf} = (\\vec{v}\\times\\vec{B})\\cdot\\vec{l}\\), parallel cases give \\(0\\), tilted velocity gives \\(Blv\\cos\\theta\\), and vector case gives \\(B_2 l v_2\\).<br>(b) Single resistor: \\(i = \\frac{Blv}{R+r}\\). Zero-resistance rod between \\(R_1\\) and \\(R_2\\): rod acts as ideal battery \\(Blv\\), so \\(i_1 = \\frac{Blv}{R_1}\\) and \\(i_2 = \\frac{Blv}{R_2}\\).<br>(c) Using \\(\\vec{l}_{\\text{eff}}\\): semicircle \\(2R \\implies 2BRv\\); sine wave \\(\\lambda\\hat{i} \\implies B\\lambda v_2\\); V-wire \\(2l\\sin\\theta \\implies B(2l\\sin\\theta)v\\); near infinite wire: \\(\\int_a^{a+l} \\frac{2Ki}{x}v\\,dx = \\frac{\\mu_0 i v}{2\\pi}\\ln\\left(\\frac{a+l}{a}\\right)\\).</p>`
+    },
+    {
+      qNo: 25,
+      tag: 'Q.',
+      questionHtml: `<p>Uniform cylindrical magnetic field \\(B = 3t^2 + 4\\) is confined inside a circle of radius \\(R\\). Find the magnitude of the induced electric field at:<br>(a) \\(r = 3R\\) (outside),<br>(b) \\(r = R/2\\) (inside).</p>`,
+      diagram: {
+        caption: 'Induced electric field inside and outside cylinder for B=3t²+4 (Book p. 182)',
+        page: 187,
+        kind: 'question',
+        box: [245, 515, 610, 960]
+      },
+      answer: `(a) E = Rt; (b) E = (3/2) Rt`,
+      solutionHtml: `<p>(a) Outside (\\(r = 3R\\)): flux area is \\(\\pi R^2\\), so \\(E = \\frac{\\pi R^2}{2\\pi(3R)}(6t) = Rt\\).<br>(b) Inside (\\(r = R/2\\)): flux area is \\(\\pi(R/2)^2\\), so \\(E = \\frac{R/2}{2}(6t) = \\frac{3}{2}Rt\\).</p>`
     }
   ],
   mnemonics: [
@@ -563,6 +628,42 @@ export const ch5EMI: Chapter = {
         page: 193,
         kind: 'meme',
         box: [45, 545, 290, 985]
+      }
+    },
+    {
+      title: '#SKC — AC Generator "नवाब = NBAω" (JEE Mains Favorite)',
+      trick: 'Ye JEE Mains ka favorite बाबू hai jo har saal exam mein aata hai! Peak EMF yaad rakhna: नवाब = NBAω, aur ϕ = NBA cos(ωt)!',
+      mapping: 'Instant flux \\(\\phi = NBA\\cos\\omega t\\) and induced EMF \\(\\text{emf} = NBA\\omega\\sin\\omega t\\).',
+      pageRef: 177,
+      memeDiagram: {
+        caption: '#SKC नवाब = NBAω JEE Mains favorite heart (Book p. 172)',
+        page: 177,
+        kind: 'meme',
+        box: [45, 550, 325, 975]
+      }
+    },
+    {
+      title: '#SKC — Radial Line OA Par Induced E Work Done = 0',
+      trick: 'Agar kisi point charge q ko radial line OA par chalao toh induced E.F ka work done = 0 hoga, kyunki field displacement ke perpendicular hai! Triangle OAB mein emf = Area(ΔOAB) × dB/dt.',
+      mapping: 'Zero radial EMF makes loop calculation around sectors/triangles equal to simply \\(\\text{Area}(\\Delta OAB)\\cdot \\frac{dB}{dt}\\).',
+      pageRef: 188,
+      memeDiagram: {
+        caption: '#SKC radial line zero EMF & ΔOAB area rule (Book p. 183)',
+        page: 188,
+        kind: 'meme',
+        box: [705, 555, 925, 935]
+      }
+    },
+    {
+      title: '#SKC — Battery Wire Banao & R_eq Across Inductor Nikalo',
+      trick: 'RL circuit ka time constant τ nikaalne ke liye saari ideal batteries ko wire banao aur inductor terminals ke across R_eq nikaalo: τ = L / R_eq!',
+      mapping: 'Thevenin resistance across \\(L\\) directly gives the exponential time constant \\(\\tau = L/R_{\\text{eq}}\\).',
+      pageRef: 197,
+      memeDiagram: {
+        caption: '#SKC battery shorting & τ = L/R_eq heart (Book p. 192)',
+        page: 197,
+        kind: 'meme',
+        box: [285, 220, 505, 455]
       }
     }
   ],

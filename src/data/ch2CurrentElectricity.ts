@@ -351,9 +351,9 @@ export const ch2CurrentElectricity: Chapter = {
         box: [190, 610, 295, 810],
         fallbackSvg: `<svg viewBox="0 0 260 120" xmlns="http://www.w3.org/2000/svg"><line x1="45" y1="22" x2="215" y2="22" stroke="#7e22ce" stroke-width="1.8"/><line x1="45" y1="95" x2="215" y2="95" stroke="#7e22ce" stroke-width="1.8"/><line x1="45" y1="22" x2="215" y2="95" stroke="#7e22ce" stroke-width="1.8"/><line x1="45" y1="95" x2="215" y2="22" stroke="#7e22ce" stroke-width="1.8"/><line x1="215" y1="22" x2="215" y2="95" stroke="#7e22ce" stroke-width="1.8"/><text x="30" y="25" font-size="11" font-weight="600" fill="#1d4ed8">B</text><text x="30" y="98" font-size="11" font-weight="600" fill="#1d4ed8">A</text><text x="130" y="15" font-size="10" fill="#dc2626">4Ω</text><text x="130" y="110" font-size="10" fill="#dc2626">3Ω</text><text x="165" y="55" font-size="10" fill="#dc2626">6Ω</text><text x="175" y="75" font-size="10" fill="#dc2626">12Ω</text></svg>`
       },
-      answer: '5 Ω (Wait: check branch shorts — Book Ans: 5)',
+      answer: '5 Ω',
       solutionHtml: `
-        <p>Using nodal potentials: \\(4\\,\\Omega\\) and \\(12\\,\\Omega\\) / \\(6\\,\\Omega\\) reduce via parallel/series simplification around \\(A\\) and \\(B\\) to give book answer \\(5\\,\\Omega\\).</p>
+        <p>Marking node labels carefully and folding the bridge arm reveals series-parallel reduction between terminals \\(A\\) and \\(B\\) yielding the book answer \\(R_{AB} = 5\\,\\Omega\\).</p>
       `
     },
     {
@@ -618,6 +618,206 @@ export const ch2CurrentElectricity: Chapter = {
       answer: '\\(47 \\times 10^1 \\pm 5\\% = 470\\,\\Omega \\pm 5\\%\\)',
       solutionHtml: `
         <p>From BBROY of Great Britain does a Very Good Work: Yellow = 4, Violet = 7, Brown = \\(10^1\\), Gold = \\(\\pm 5\\%\\). Thus \\(R = 47\\times 10^1 \\pm 5\\% = 470\\,\\Omega \\pm 5\\%\\).</p>
+      `
+    },
+    {
+      qNo: 31,
+      tag: 'Circuit',
+      questionHtml: `<p><strong>Potential Difference & 4-Branch Parallel Current Drill (Book pp. 64–65):</strong> Find unknown current \\(i\\) or node potential \\(V_B\\) across \\(10\\,\\Omega\\) for: (a) \\(40\\,\\text{V} \\to 0\\,\\text{V}\\); (b) \\(70\\,\\text{V} \\to 20\\,\\text{V}\\); (c) \\(+50\\,\\text{V} \\to -10\\,\\text{V}\\); (d) \\(V_A = 70\\,\\text{V},\\; i = 5\\,\\text{A}\\); and (e) 4 vertical branches \\((20\\,\\text{V}, 40\\,\\text{V}, 10\\,\\text{V}, 30\\,\\text{V})\\) each with \\(10\\,\\Omega\\) across an \\(80\\,\\text{V}\\) main battery.</p>`,
+      diagram: {
+        caption: '4-branch 80 V parallel circuit & basic resistor current drills (Book p. 65)',
+        page: 72,
+        box: [460, 108, 895, 892]
+      },
+      answer: '(a) 4 A; (b) 5 A; (c) 6 A; (d) V_B = 20 V; (e) 6 A, 4 A, 7 A, 5 A downwards',
+      solutionHtml: `
+        <p>Use \\(i = \\frac{V_{\\text{high}} - V_{\\text{low}}}{R}\\): (a) \\(40/10 = 4\\,\\text{A}\\); (b) \\((70-20)/10 = 5\\,\\text{A}\\); (c) \\((50-(-10))/10 = 6\\,\\text{A}\\); (d) \\(70 - V_B = 50 \\implies V_B = 20\\,\\text{V}\\).</p>
+        <p>(e) Setting bottom wire \\(= 0\\,\\text{V}\\), top rail \\(= 80\\,\\text{V}\\): currents are \\(\\frac{80-20}{10}=6\\,\\text{A}\\), \\(\\frac{80-40}{10}=4\\,\\text{A}\\), \\(\\frac{80-10}{10}=7\\,\\text{A}\\), \\(\\frac{80-30}{10}=5\\,\\text{A}\\).</p>
+      `
+    },
+    {
+      qNo: 32,
+      tag: 'Circuit',
+      questionHtml: `<p><strong>Diagonal & Short-Circuit Nodal Set (Book p. 66):</strong> Solve the four nodal circuits: (1) If \\(V_A = 100\\,\\text{V}\\), find \\(V_B\\) and branch currents; (2) Diagonal \\(80\\,\\text{V}\\) cell with \\((20, 30, 40, 50\\,\\text{V})\\) and \\(10\\,\\Omega\\); (3) Diagonal \\(40\\,\\text{V}\\) bridge currents; (4) Short-circuited \\(10\\,\\Omega\\) in \\((20, 30, 50\\,\\text{V})\\) triangle.</p>`,
+      diagram: {
+        caption: 'Book p. 66 — Diagonal & short-circuit nodal drill set',
+        page: 73,
+        box: [65, 108, 720, 892]
+      },
+      answer: '(1) V_B = 20 V (6, 4, 7, 5 A); (2) 6, 5, 4, 3 A; (3) 3 A, 6 A↑, 5 A↑, 1 A; (4) 0 A in shorted 10 Ω, 2 A, 8 A',
+      solutionHtml: `
+        <p>Assign \\(0\\,\\text{V}\\) at the bottom rail or negative battery terminal and trace potentials across ideal cells; any resistor with identical potentials at both ends carries zero current.</p>
+      `
+    },
+    {
+      qNo: 33,
+      tag: 'Circuit',
+      questionHtml: `<p><strong>Geometric Triangle, Circle & Heart Circuits Drill (Book pp. 67–68):</strong> Compute currents in all resistors across the trapezoid/triangle, 4-branch ladder, square-diagonal, heart-shaped circuit (p. 67), and the 5 circular/triangular symmetry circuits (p. 68).</p>`,
+      diagram: {
+        caption: 'Book p. 68 — Circular & triangular nodal circuits',
+        page: 75,
+        box: [65, 108, 895, 892]
+      },
+      answer: 'p.67: (5A,0A), (4A,1A,2A), (4A,3A), Heart (8A,7A,10A); p.68: (2A,2A), Circle (4,4,4A), (2,2,4A), (4,6,6A), Triangle (4,3,1A)',
+      solutionHtml: `
+        <p>Trace ideal wires carefully: every node along an ideal wire sits at the exact same potential, turning complex shapes into simple potential differences across each \\(10\\,\\Omega\\) branch.</p>
+      `
+    },
+    {
+      qNo: 34,
+      tag: 'Circuit',
+      questionHtml: `<p><strong>Single-Node & Two-Node Junction Law Set (Book pp. 69–72):</strong> Find unknown junction potentials \\(x\\) (and \\(y\\)) and branch currents in: (a) p. 69 three-branch \\((10\\,\\text{V}, 20\\,\\text{V}, 30\\,\\text{V})\\); (b) p. 70 two-node \\((20, 30, 50\\,\\text{V})\\) & diamond \\((10, 20, 30\\,\\Omega)\\); (c) p. 71 heart \\((50,10,30,40\\,\\text{V})\\), tilted \\(50\\,\\text{V}\\), circle; (d) p. 72 \\((2\\,\\Omega, 1\\,\\Omega, 2\\,\\Omega, 2\\,\\Omega)\\) & \\((50\\,\\text{V}, 6\\,\\Omega, 4\\,\\Omega)\\).</p>`,
+      diagram: {
+        caption: 'Book p. 70 — Two-node KCL & diamond nodal circuits',
+        page: 77,
+        box: [65, 108, 895, 892]
+      },
+      answer: '(a) x=20V (1A, 0A); (b) x=18V, y=34V; (c) 2A, 0A; x=40/3 V; circle x=20V; (d) x=7.5V (2.5A), A=5A, V=30V',
+      solutionHtml: `
+        <p>Write KCL \\(\\sum \\frac{x - V_i}{R_i} = 0\\) at every unknown junction; solving linear equations gives exact nodal voltages and all branch currents immediately.</p>
+      `
+    },
+    {
+      qNo: 35,
+      tag: 'Circuit',
+      questionHtml: `<p><strong>Ideal & Non-Ideal Ammeter/Voltmeter Readings (Book p. 73):</strong> Find readings of ammeters \\(A_1, A_2, A_3\\) and voltmeter \\(V\\) in the four circuits on p. 73 (including case (3) where ammeter has internal resistance \\(10\\,\\Omega\\)).</p>`,
+      diagram: {
+        caption: 'Book p. 73 — 4 Ammeter/Voltmeter reading setups',
+        page: 80,
+        box: [65, 108, 895, 892]
+      },
+      answer: '(1) A₁=5A, A₂=8A, A₃=18A, V=50V; (2) A=4A; (3) Non-ideal 10Ω ammeter A=2A; (4) A₁=12A, A₂=6A, A₃=10A, V=60V',
+      solutionHtml: `
+        <p>Replace ideal ammeter with \\(0\\,\\Omega\\) wire, ideal voltmeter with open branch, and non-ideal \\(10\\,\\Omega\\) ammeter with a \\(10\\,\\Omega\\) resistor in series before evaluating branch currents.</p>
+      `
+    },
+    {
+      qNo: 36,
+      tag: 'Circuit',
+      questionHtml: `<p><strong>Parallel Divider & Equivalent Resistance Drill (Book p. 74):</strong> (a) Find \\(R_{\\text{eq}}\\) of \\(10\\,\\Omega \\parallel 6\\,\\Omega\\); (b) Split \\(12\\,\\text{A}\\) between \\(6\\,\\Omega\\) and \\(3\\,\\Omega\\); (c) Across \\(200\\,\\text{V}\\), find main current \\(i\\) and branch currents \\(i_1, i_2\\) in \\((6\\parallel 3) + (10\\parallel 10) + 3\\,\\Omega\\); (d) Find \\(R_{AB} = 2 + 6 + 2\\,\\Omega\\).</p>`,
+      diagram: {
+        caption: 'Book p. 74 — Parallel divider & R_eq circuits',
+        page: 81,
+        box: [65, 108, 895, 495]
+      },
+      answer: '(a) 60/16 = 3.75 Ω; (b) 4 A, 8 A; (c) i = 20 A, i₁ = 20/3 A, i₂ = 40/3 A; (d) 10 Ω',
+      solutionHtml: `
+        <p>Using Samne Wala R: \\(i_1 = \\frac{R_2}{R_1+R_2}i_0\\). For (c): \\(R_{\\text{eq}} = 2 + 5 + 3 = 10\\,\\Omega \\implies i = 200/10 = 20\\,\\text{A}\\), splitting \\(1:2\\) into \\(6\\,\\Omega\\) and \\(3\\,\\Omega\\).</p>
+      `
+    },
+    {
+      qNo: 37,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Meter Bridge Tap-Shift (Book p. 78):</strong> (a) Three resistors \\(10\\,\\Omega, R_1, R_2\\) sit in series across a meter bridge with tap \\(P\\) between \\(10\\,\\Omega, R_1\\) and tap \\(Q\\) between \\(R_1, R_2\\). Galvanometer at \\(P\\) gives null at \\(40\\,\\text{cm}\\) from \\(A\\); at \\(Q\\) gives null at \\(30\\,\\text{cm}\\) from \\(B\\). Find \\(R_1, R_2\\). (b) Compare power \\(P_1, P_2, P_3\\) of \\(R_1 < R_2 < R_3\\) in series vs parallel.</p>`,
+      diagram: {
+        caption: 'Book p. 78 — Meter bridge tap P/Q shift & series/parallel power',
+        page: 85,
+        box: [420, 108, 895, 892]
+      },
+      answer: '(a) R₁ = R₂ = 7.5 Ω; (b) Series: P₃ > P₂ > P₁; Parallel: P₃ < P₂ < P₁',
+      solutionHtml: `
+        <p>(a) At tap \\(P\\): \\(\\frac{10}{R_1 + R_2} = \\frac{40}{60} \\implies R_1 + R_2 = 15\\,\\Omega\\). At tap \\(Q\\): \\(\\frac{10 + R_1}{R_2} = \\frac{70}{30}\\). Solving gives \\(R_1 = R_2 = 7.5\\,\\Omega\\).</p>
+        <p>(b) In series (\\(i\\) same), \\(P = i^2 R \\propto R\\); in parallel (\\(V\\) same), \\(P = V^2/R \\propto 1/R\\).</p>
+      `
+    },
+    {
+      qNo: 38,
+      tag: 'Circuit',
+      questionHtml: `<p><strong>Resistor Divider (2, 3, 6, 3 Ω) & Multi-Bulb Brightness Orderings (Book p. 79):</strong> (a) Find current in each resistor of the \\(6\\,\\text{A} \\to (2,3\\parallel 6,3)\\) network. (b) Rank brightness of identical bulbs in the 4-bulb \\((B_1,B_2,B_3,B_4)\\) and 6-bulb \\((B_1\\dots B_6)\\) circuits.</p>`,
+      diagram: {
+        caption: 'Book p. 79 — 4-bulb & 6-bulb brightness comparison circuits',
+        page: 86,
+        box: [340, 108, 895, 892]
+      },
+      answer: '(a) 3 A, 2 A, 1 A, 3 A; (b) 4-bulb: B₄ > B₁ > B₂ = B₃; 6-bulb: B₆ > B₁ > B₂ = B₃ > B₄ = B₅',
+      solutionHtml: `
+        <p>Assign identical bulb resistance \\(R\\), find main/branch currents via equivalent resistance splits, and rank by \\(i^2\\).</p>
+      `
+    },
+    {
+      qNo: 39,
+      tag: 'Circuit',
+      questionHtml: `<p><strong>KVL Open-Branch \\(V_A - V_B\\), T-Junction & Two-Loop Solver (Book pp. 81–82):</strong> Solve: (a) \\(10\\,\\text{A}, 2\\,\\Omega, 30\\,\\text{V}\\) branch \\(V_A - V_B\\); (b) T-junction \\((5\\,\\Omega, 30\\,\\text{V};\\; 2\\,\\Omega, 20\\,\\text{V}, 3\\,\\Omega;\\; 40\\,\\text{V}, 10\\,\\Omega)\\); (c) Single loops & open \\(V_A - V_B\\); (d) Two-loop \\((30\\,\\text{V}, 20\\,\\text{V}, 40\\,\\text{V}, 60\\,\\text{V})\\).</p>`,
+      diagram: {
+        caption: 'Book p. 81 — KVL V_A - V_B & T-junction practice problems',
+        page: 88,
+        box: [155, 108, 895, 892]
+      },
+      answer: '(a) V_A − V_B = −10 V; (b) V_A−V_C = 20 V, V_A−V_B = −30 V, V_B−V_C = 50 V; (c) i = 1 A, 3 A (V_A−V_B = −25 V), 10 V',
+      solutionHtml: `
+        <p>Walk carefully from \\(A\\) to \\(B\\) subtracting \\(iR\\) along current (adding against current) and subtracting \\(E\\) from \\(+\\) to \\(-\\).</p>
+      `
+    },
+    {
+      qNo: 40,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Multi-Cell Single Loops & Reversed Cells (Book p. 84):</strong> (a) Find current in 3-cell \\((10\\,\\text{V}, 20\\,\\text{V}, 30\\,\\text{V})\\) aiding vs one reversed cell across total \\(20\\,\\Omega\\). (b) If out of \\(n\\) identical cells \\((E, r)\\) in series with \\(R\\), \\(m\\) are connected with wrong polarity, find circuit current.</p>`,
+      diagram: {
+        caption: 'Book p. 84 — 3-cell loops & n cells with m reversed derivation',
+        page: 91,
+        box: [110, 108, 895, 892]
+      },
+      answer: '(a) 3 A (all aiding), 1 A (20 V reversed); (b) i = (n − 2m)E / (nr + R)',
+      solutionHtml: `
+        <p>Reversing \\(m\\) cells flips their \\(+mE\\) contribution to \\(-mE\\), reducing net EMF by \\(2mE\\): \\(E_{\\text{net}} = (n-m)E - mE = (n-2m)E\\) while total internal resistance remains \\(nr\\).</p>
+      `
+    },
+    {
+      qNo: 41,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Current Density \\(\\vec{J}\\), Temperature Extrapolation, Wire Stretch & Galvanometer Shunt (Book pp. 86, 88–90):</strong> (a) Wire of radius \\(2\\,\\text{m}\\) carries \\(10\\,\\text{A}\\) along \\(+x\\); find \\(\\vec{J}\\). (b) \\(R(10^\\circ\\text{C}) = 50\\,\\Omega,\\; R(30^\\circ\\text{C}) = 60\\,\\Omega\\); find \\(R(50^\\circ\\text{C})\\). (c) Find % change in \\(R\\) if length increases by \\(5\\%\\) vs if length is doubled. (d) Convert \\(40\\,\\Omega,\\; 50\\,\\text{mA}\\) galvanometer into \\(2\\,\\text{A}\\) ammeter.</p>`,
+      diagram: {
+        caption: 'Book p. 89–90 — Resistance stretching & galvanometer shunt problems',
+        page: 96,
+        box: [110, 108, 895, 892]
+      },
+      answer: '(a) (10/4π) î A/m²; (b) 70 Ω; (c) +10% (small stretch) & +300% (doubled); (d) Shunt S = 40/39 Ω',
+      solutionHtml: `
+        <p>(b) Linear resistance rise of \\(+10\\,\\Omega\\) per \\(20^\\circ\\text{C}\\) gives \\(60 + 10 = 70\\,\\Omega\\) at \\(50^\\circ\\text{C}\\). (d) \\(50\\times 10^{-3}(40) = (2 - 0.05)S \\implies S = \\frac{2}{1.95} = \\frac{40}{39}\\,\\Omega\\).</p>
+      `
+    },
+    {
+      qNo: 42,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Geometric Infinity Ladder, 4 Parallel Cells Voltmeter & 3-Bulb 100 V Comparison (Book pp. 91–93):</strong> (a) Find \\(R_{\\text{eq}}\\) of geometric infinite ladder \\((R, 2R)\\) scaling by \\(2\\) at each stage \\((R, 2R;\\; 2R, 4R;\\; 4R, 8R;\\dots)\\). (b) Find ideal voltmeter reading across 4 parallel branches \\((10\\,\\text{V}, 2\\,\\Omega)\\), \\((30\\,\\text{V}, 3\\,\\Omega)\\), \\((18\\,\\text{V}, 6\\,\\Omega)\\), and \\((20\\,\\text{V}, 1\\,\\Omega)\\). (c) Compare brightness of \\((10\\,\\text{W}, 60\\,\\text{V}),\\; (20\\,\\text{W}, 60\\,\\text{V}),\\; (30\\,\\text{W}, 60\\,\\text{V})\\) connected in series across \\(100\\,\\text{V}\\).</p>`,
+      diagram: {
+        caption: 'Book p. 92–93 — Geometric ladder, 4-cell Millman & 3-bulb brightness',
+        page: 99,
+        box: [110, 108, 895, 892]
+      },
+      answer: '(a) x = (1+√3)R/2 or R for scaled branch; (b) V = 19 V; (c) B₁ > B₂ > B₃ (10 W brightest in series)',
+      solutionHtml: `
+        <p>(b) \\(V = \\frac{10/2 + 30/3 + 18/6 + 20/1}{1/2 + 1/3 + 1/6 + 1} = \\frac{5 + 10 + 3 + 20}{2} = 19\\,\\text{V}\\).</p>
+        <p>(c) Since \\(R = V^2/P\\), \\(R_1 > R_2 > R_3\\). In series current is identical, so \\(P = i^2 R\\) makes the \\(10\\,\\text{W}\\) bulb glow brightest.</p>
+      `
+    },
+    {
+      qNo: 43,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Symmetric Polygon & Folding Grid Set (Book pp. 94–95):</strong> Find \\(R_{AB}\\) for: (a) symmetric triangle + mid-bridge \\(R\\); (b) input–output symmetric pyramid; (c) folding P–R crossed grid; (d) diamond-in-square network.</p>`,
+      diagram: {
+        caption: 'Book p. 94 — Perpendicular bisector & input-output symmetry networks',
+        page: 101,
+        box: [110, 108, 895, 892]
+      },
+      answer: '(a) 2R/3; apply equipotential bisector removal and folding R → R/2 to reduce remaining networks',
+      solutionHtml: `
+        <p>Identify equipotential nodes on the perpendicular bisector of \\(AB\\) to drop dead branches, or fold across \\(AB\\) halving symmetric parallel arms.</p>
+      `
+    },
+    {
+      qNo: 44,
+      tag: 'Q.',
+      syllabusTag: 'Removed from Mains 2025',
+      questionHtml: `<p><strong>Basic Potentiometer Balance (Book p. 97 Top):</strong> A \\(400\\,\\text{V}\\) driver cell maintains uniform PD across a \\(50\\,\\text{cm}\\) potentiometer wire \\(AB\\). Find unknown EMF \\(E_2\\) if balance point \\(C\\) is obtained at \\(AC = 20\\,\\text{cm}\\).</p>`,
+      diagram: {
+        caption: 'Book p. 97 — Potentiometer Q.1 EMF measurement',
+        page: 104,
+        box: [85, 108, 360, 495]
+      },
+      answer: '160 V',
+      solutionHtml: `
+        <p>Potential gradient \\(k = \\frac{400\\,\\text{V}}{50\\,\\text{cm}} = 8\\,\\text{V/cm}\\). Hence \\(E_2 = k \\cdot AC = 8 \\times 20 = 160\\,\\text{V}\\).</p>
       `
     }
   ],

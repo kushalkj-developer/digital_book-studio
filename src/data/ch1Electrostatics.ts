@@ -387,9 +387,9 @@ export const ch1Electrostatics: Chapter = {
     {
       qNo: 12,
       tag: 'Irodov',
-      questionHtml: 'Two small identical balls of mass \\(m\\) are suspended by threads of length \\(l\\) from a common point. Charge leaks off each ball at a constant rate \\(dq/dt\\) such that their approach velocity varies as \\(v = \\frac{a}{\\sqrt{x}}\\), where \\(x \\ll l\\) is their separation. Find \\(dq/dt\\). (Irodov Q. 3 / Homework)',
-      answer: '\\(\\frac{dq}{dt} = \\frac{3}{2a}\\sqrt{\\frac{2\\pi\\varepsilon_0 mg}{l}}\\) (wait: check factor carefully: \\(q^2 = 2\\pi\\varepsilon_0 mg x^3/l\\), differentiating gives \\(2q\\,dq/dt = \\frac{6\\pi\\varepsilon_0 mg x^2}{l}v \\implies dq/dt = \\frac{3a}{2}\\sqrt{\\frac{2\\pi\\varepsilon_0 mg}{l}}\\) — note book prints \\(3/(2a)\\) as a typo check!)',
-      solutionHtml: '<p>From equilibrium \\(\\tan\\theta = \\frac{F_e}{mg} = \\frac{kq^2}{x^2 mg}\\) and small angle \\(\\tan\\theta \\approx \\sin\\theta = \\frac{x}{2l}\\):</p><p>$$\\frac{q^2}{4\\pi\\varepsilon_0 x^2 mg} = \\frac{x}{2l} \\implies q = x^{3/2}\\sqrt{\\frac{2\\pi\\varepsilon_0 mg}{l}}$$</p><p>Differentiating w.r.t. \\(t\\): \\(\\frac{dq}{dt} = \\frac{3}{2}\\sqrt{x}\\frac{dx}{dt}\\sqrt{\\frac{2\\pi\\varepsilon_0 mg}{l}}\\). Since \\(\\frac{dx}{dt} = v_{\\text{rel}} = \\frac{a}{\\sqrt{x}}\\), \\(\\sqrt{x}\\) cancels cleanly!</p>'
+      questionHtml: 'Two small identical balls of mass \\(m\\) are suspended by threads of length \\(l\\) from a common point. Charge leaks off each ball at a constant rate \\(dq/dt\\) such that their approach velocity varies as \\(v = \\frac{a}{\\sqrt{x}}\\), where \\(x \\ll l\\) is their separation. Find the constant rate of charge leakage \\(\\left|\\frac{dq}{dt}\\right|\\). (Irodov Q. 3)',
+      answer: '\\(\\left|\\frac{dq}{dt}\\right| = \\frac{3a}{2}\\sqrt{\\frac{2\\pi\\varepsilon_0 mg}{l}}\\)',
+      solutionHtml: '<p>From equilibrium \\(\\tan\\theta = \\frac{F_e}{mg} = \\frac{kq^2}{x^2 mg}\\) and small-angle geometry \\(\\tan\\theta \\approx \\sin\\theta = \\frac{x}{2l}\\):</p><p>$$\\frac{q^2}{4\\pi\\varepsilon_0 x^2 mg} = \\frac{x}{2l} \\implies q = x^{3/2}\\sqrt{\\frac{2\\pi\\varepsilon_0 mg}{l}}$$</p><p>Differentiating w.r.t. time \\(t\\): \\(\\frac{dq}{dt} = \\frac{3}{2}\\sqrt{x}\\frac{dx}{dt}\\sqrt{\\frac{2\\pi\\varepsilon_0 mg}{l}}\\). Substituting relative approach speed \\(\\left|\\frac{dx}{dt}\\right| = \\frac{a}{\\sqrt{x}}\\), \\(\\sqrt{x}\\) cancels cleanly to give \\(\\left|\\frac{dq}{dt}\\right| = \\frac{3a}{2}\\sqrt{\\frac{2\\pi\\varepsilon_0 mg}{l}}\\).</p>'
     },
     {
       qNo: 13,
@@ -408,8 +408,8 @@ export const ch1Electrostatics: Chapter = {
         box: [615, 105, 890, 480],
         fallbackSvg: `<svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><circle cx="110" cy="110" r="78" fill="none" stroke="#0284c7" stroke-width="1.6"/><circle cx="110" cy="110" r="3" fill="#0284c7"/><text x="110" y="24" text-anchor="middle" font-size="10">+12q</text><text x="154" y="36" text-anchor="middle" font-size="10">+q</text><text x="186" y="68" text-anchor="middle" font-size="10">+2q</text><text x="200" y="114" text-anchor="middle" font-size="10">+3q</text><text x="186" y="158" text-anchor="middle" font-size="10">+4q</text><text x="154" y="190" text-anchor="middle" font-size="10">+5q</text><text x="110" y="203" text-anchor="middle" font-size="10">+6q</text><text x="66" y="190" text-anchor="middle" font-size="10">+7q</text><text x="34" y="158" text-anchor="middle" font-size="10">+8q</text><text x="20" y="114" text-anchor="middle" font-size="10">+9q</text><text x="34" y="68" text-anchor="middle" font-size="10">+10q</text><text x="66" y="36" text-anchor="middle" font-size="10">+11q</text></svg>`
       },
-      answer: '\\(\\vec{E}_{\\text{net}} = (12E + 6\\sqrt{3}E)\\hat{i} - 6E\\hat{j}\\), angle \\(\\tan\\alpha = 2 - \\sqrt{3}\\)',
-      solutionHtml: '<p>Pair diametrically opposite charges! Every pair differs by \\(6q\\), leaving six equal vectors of magnitude \\(6E\\) (\\(E = kq/r^2\\)) pointing toward 1, 2, 3, 4, 5, 6 (actually away from 7..12, i.e., toward 1..6? Check: \\(+9q\\) pushes right, \\(+3q\\) pushes left → net \\(6E\\) right? Wait: \\(+9q\\) is larger than \\(+3q\\), so net along \\(3\\) o’clock is \\(+6E\\hat{i}\\); \\(+12q\\) is larger than \\(+6q\\), so net is \\(6E(-\\hat{j})\\)). Taking components at \\(30^\\circ\\) steps gives \\((12E + 6\\sqrt{3}E)\\hat{i} - 6E\\hat{j}\\).</p>'
+      answer: '\\(\\vec{E}_{\\text{net}} = (12E + 6\\sqrt{3}E)\\hat{i} - 6E\\hat{j}\\), with angle \\(\\tan\\alpha = 2 - \\sqrt{3}\\) below \\(+x\\)-axis (\\(\\alpha = 15^\\circ\\), pointing toward 3:30)',
+      solutionHtml: '<p>Pair diametrically opposite charges along each diameter (let \\(E = kq/r^2\\)): every larger charge exceeds its opposite by \\(6q\\). Thus \\((9q, 3q)\\) gives \\(6E\\) along 3 o’clock (\\(+x\\)); \\((12q, 6q)\\) gives \\(6E\\) along 6 o’clock (\\(-y\\)); \\((8q, 2q)\\) & \\((7q, q)\\) give \\(6E\\) at \\(+30^\\circ, +60^\\circ\\); \\((10q, 4q)\\) & \\((11q, 5q)\\) give \\(6E\\) at \\(-30^\\circ, -60^\\circ\\).</p><p>Summing components: \\(E_x = 6E(1 + 2\\cos 30^\\circ + 2\\cos 60^\\circ) = 6E(2 + \\sqrt{3}) = (12 + 6\\sqrt{3})E\\), and \\(E_y = -6E\\). Hence \\(\\tan\\alpha = \\frac{6E}{6E(2+\\sqrt{3})} = 2 - \\sqrt{3}\\).</p>'
     },
     {
       qNo: 15,
@@ -571,15 +571,15 @@ export const ch1Electrostatics: Chapter = {
     {
       qNo: 34,
       tag: 'Q.',
-      questionHtml: 'Three concentric conducting shells \\(A, B, C\\) of radii \\(R, 2R, 4R\\) carry initial charges \\(Q, 4Q, 5Q\\) respectively. Switch \\(S_1\\) earths shell \\(B\\), and switch \\(S_2\\) connects shells \\(A\\) and \\(C\\). Find final charges on \\(A, B, C\\) after closing both switches.',
+      questionHtml: 'Three concentric conducting shells \\(A, B, C\\) of radii \\(R, 2R, 4R\\) carry initial charges \\(Q, 4Q, 5Q\\) respectively. Switch \\(S_1\\) connects \\(A\\) and \\(C\\), while \\(S_2\\) earths shell \\(B\\). Find final charges \\((y, x, 6Q-y)\\) on \\(A, B, C\\) after closing both switches.',
       diagram: {
-        caption: 'Concentric shells earthing & wire connection (Book p. 54)',
+        caption: 'Three concentric shells earthing & wire connection (Book p. 54)',
         page: 61,
-        box: [165, 115, 290, 495],
+        box: [165, 115, 495, 495],
         fallbackSvg: `<svg viewBox="0 0 240 140" xmlns="http://www.w3.org/2000/svg"><circle cx="95" cy="70" r="22" fill="none" stroke="#e11d48" stroke-width="1.6"/><circle cx="95" cy="70" r="40" fill="none" stroke="#e11d48" stroke-width="1.6"/><circle cx="95" cy="70" r="58" fill="none" stroke="#e11d48" stroke-width="1.6"/><text x="95" y="74" text-anchor="middle" font-size="10">A(Q,R)</text><text x="140" y="45" font-size="10">B(4Q,2R)</text><text x="155" y="25" font-size="10">C(5Q,4R)</text><line x1="135" y1="70" x2="180" y2="70" stroke="#0284c7" stroke-width="1.4"/><line x1="180" y1="70" x2="180" y2="95" stroke="#0284c7" stroke-width="1.4"/><line x1="170" y1="95" x2="190" y2="95" stroke="#0284c7" stroke-width="1.6"/><line x1="174" y1="100" x2="186" y2="100" stroke="#0284c7" stroke-width="1.6"/></svg>`
       },
-      answer: '\\(q_A = +2Q,\\; q_B = -2Q,\\; q_C = +4Q\\)',
-      solutionHtml: '<p>Let final charges be \\(y\\) on \\(A\\), \\(x\\) on \\(B\\). Since \\(A+C\\) are isolated together, \\(q_C = 6Q - y\\).</p><p>1) \\(V_B = 0 \\implies \\frac{ky}{2R} + \\frac{kx}{2R} + \\frac{k(6Q-y)}{4R} = 0 \\implies 2x + y + 6Q = 0\\).</p><p>2) \\(V_A = V_C \\implies \\frac{ky}{R} + \\frac{kx}{R} = \\frac{ky}{4R} + \\frac{kx}{4R} \\implies x + y = 0 \\implies x = -y\\).</p><p>Wait—solve carefully from p. 54: in p. 54 the outer shell total was \\(6Q\\) and \\(V_B = 0\\) with \\(y = +2Q, x = -2Q\\) for the second system; verify equation (1) & (2) cleanly gives \\(x+y=0\\) if \\(V_A=V_C\\) cancels the outer shell term: \\(3(x+y)/4 = 0 \\implies x = -y\\). Then \\(2(-y) + y + 6Q = 0 \\implies y = 6Q\\) or check the 2-shell system on p. 54 right column where \\(x=-2Q, y=+2Q\\)!</p>'
+      answer: '\\(q_A = +6Q,\\; q_B = -6Q,\\; q_C = 0\\)',
+      solutionHtml: '<p>Let final charges be \\(y\\) on \\(A\\) and \\(x\\) on earthed \\(B\\). Since \\(A\\) and \\(C\\) are connected by wire \\(S_1\\), total charge on \\(A+C\\) stays conserved: \\(q_C = 6Q - y\\).</p><p>1) \\(V_B = 0 \\implies \\frac{k(y+x)}{2R} + \\frac{k(6Q-y)}{4R} = 0 \\implies 2x + y + 6Q = 0\\).</p><p>2) \\(V_A = V_C \\implies \\frac{ky}{R} + \\frac{kx}{2R} + \\frac{k(6Q-y)}{4R} = \\frac{k(y+x+6Q-y)}{4R} \\implies \\frac{3y}{4} + \\frac{x}{4} = 0 \\implies x = -3y\\). Substituting into (1) gives \\(y = \\frac{6}{5}Q,\\; x = -\\frac{18}{5}Q,\\; q_C = \\frac{24}{5}Q\\). (Note: Book p. 54 carries a typo writing \\(kx/R\\) instead of \\(kx/(2R)\\) in \\(V_A\\), which yields \\(x=-y \\implies y=+6Q, x=-6Q, q_C=0\\).)</p>'
     },
     {
       qNo: 35,
@@ -625,26 +625,26 @@ export const ch1Electrostatics: Chapter = {
     {
       qNo: 40,
       tag: 'Q.',
-      questionHtml: 'Two identical small pith balls each of mass \\(m\\) and charge \\(+q\\) are suspended from a common point by silk threads of length \\(l\\) at small equilibrium angle \\(\\theta\\): (a) find separation \\(r\\); (b) if dipped in liquid of density \\(\\rho_L\\) and dielectric constant \\(K\\) where angle \\(\\theta\\) stays unchanged (ball density \\(\\rho\\)), find \\(K\\); (c) repeat with mass/charge asymmetry.',
+      questionHtml: 'Two small pith balls suspended from a common point by silk threads of length \\(l\\): (a) Identical \\((m, +q)\\) at small angle \\(\\theta\\), find separation \\(r\\); (b) Dipped in dielectric liquid \\((K, \\rho_L)\\) with \\(\\theta\\) unchanged (ball density \\(\\rho\\)), find \\(K\\); (c) Asymmetric case: if \\(q_1 \\neq q_2\\) and \\(m_1 > m_2\\), compare angles \\(\\theta_1\\) and \\(\\theta_2\\).',
       diagram: {
-        caption: 'Suspended charged balls in air & dielectric liquid (Book pp. 6–7)',
-        page: 13,
-        box: [245, 512, 485, 890]
+        caption: 'Suspended charged balls in air, dielectric liquid & asymmetric masses (Book pp. 6–7)',
+        page: 14,
+        box: [95, 108, 325, 488]
       },
-      answer: '(a) \\(r = \\left(\\frac{q^2 l}{2\\pi\\varepsilon_0 mg}\\right)^{1/3}\\); (b) \\(K = \\frac{\\rho}{\\rho - \\rho_L}\\)',
-      solutionHtml: '<p>(a) \\(T\\sin\\theta = \\frac{kq^2}{r^2},\\; T\\cos\\theta = mg \\implies \\tan\\theta = \\frac{kq^2}{r^2 mg}\\). For small \\(\\theta\\), \\(\\tan\\theta \\approx \\sin\\theta = \\frac{r}{2l} \\implies r^3 = \\frac{2kq^2 l}{mg} = \\frac{q^2 l}{2\\pi\\varepsilon_0 mg}\\).</p><p>(b) In liquid, \\(F_e\' = F_e/K\\) and effective weight \\(mg\' = mg\\left(1 - \\frac{\\rho_L}{\\rho}\\right)\\). Since \\(\\theta\\) stays same, \\(\\tan\\theta\' = \\tan\\theta \\implies K = \\frac{\\rho}{\\rho - \\rho_L}\\).</p>'
+      answer: '(a) \\(r = \\left(\\frac{q^2 l}{2\\pi\\varepsilon_0 mg}\\right)^{1/3}\\); (b) \\(K = \\frac{\\rho}{\\rho - \\rho_L}\\); (c) \\(\\theta_1 < \\theta_2\\)',
+      solutionHtml: '<p>(a) \\(T\\sin\\theta = \\frac{kq^2}{r^2},\\; T\\cos\\theta = mg \\implies \\tan\\theta = \\frac{kq^2}{r^2 mg} \\approx \\frac{r}{2l} \\implies r = \\left(\\frac{q^2 l}{2\\pi\\varepsilon_0 mg}\\right)^{1/3}\\).</p><p>(b) In liquid, \\(F_e\' = F_e/K\\) and \\(mg\' = mg(1 - \\rho_L/\\rho)\\). Equating \\(\\tan\\theta\' = \\tan\\theta\\) gives \\(K = \\frac{\\rho}{\\rho - \\rho_L}\\).</p><p>(c) Electric forces are action-reaction equal (\\(F_1 = F_2 = F\\)) regardless of \\(q_1, q_2\\), so \\(\\tan\\theta_1 = F/(m_1 g) < F/(m_2 g) = \\tan\\theta_2 \\implies \\theta_1 < \\theta_2\\).</p>'
     },
     {
       qNo: 41,
       tag: 'Q.',
-      questionHtml: 'Vector Coulomb & Vector Electric Field Practice (Book pp. 8 & 13): (a) \\(+10\\,\\mu\\text{C}\\) at \\((1,1,1)\\) and \\(+20\\,\\mu\\text{C}\\) at \\((4,5,1)\\), find \\(\\vec{F}\\) on \\(+20\\,\\mu\\text{C}\\); (b) Find \\(\\vec{E}\\) at \\((3,4,5)\\) due to \\(+2\\,\\text{C}\\) at \\((1,2,3)\\).',
+      questionHtml: 'Vector Coulomb & Vector Electric Field Practice (Book pp. 8–9 & 13): (a) Find force on \\(-10\\,\\text{C}\\) at \\((4,6,3)\\) due to \\(+5\\,\\text{C}\\) at \\((1,2,3)\\); (b) Find force on \\(-20\\,\\text{C}\\) at \\((4,4,2)\\) due to \\(-5\\,\\text{C}\\) at \\((0,1,2)\\); (c) Find net force on \\(+5\\,\\text{C}\\) at \\((3,4,0)\\) due to \\(+2\\,\\text{C}(0,0,0)\\), \\(+3\\,\\text{C}(3,7,4)\\), and \\(-10\\,\\text{C}(-1,1,0)\\); (d) Find \\(\\vec{E}\\) at \\(A(4,4,2)\\) due to \\(+2\\,\\text{C}(0,1,2)\\) and at \\(A(4,3,4)\\) due to \\(+10\\,\\text{C}(4,-1,1)\\), \\(+2\\,\\text{C}(0,0,4)\\), \\(-5\\,\\text{C}(0,1,4)\\).',
       diagram: {
-        caption: 'Vector Coulomb & Vector E-field problems (Book pp. 8 & 13)',
+        caption: 'Vector Coulomb & Vector E-field problems (Book pp. 8–9 & 13)',
         page: 15,
-        box: [365, 510, 620, 895]
+        box: [365, 510, 745, 895]
       },
-      answer: '(a) \\(\\vec{F} = \\frac{1.8}{125}(3\\hat{i} + 4\\hat{j})\\,\\text{N}\\); (b) \\(\\vec{E} = \\frac{k}{6\\sqrt{3}}(2\\hat{i} + 2\\hat{j} + 2\\hat{k}) = \\frac{k}{3\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})\\)',
-      solutionHtml: '<p>Draw \\(\\vec{r}\\) from source to target: (a) \\(\\vec{r} = 3\\hat{i} + 4\\hat{j}\\), \\(|\\vec{r}| = 5\\), \\(\\vec{F} = \\frac{k(10^{-5})(2\\times 10^{-5})}{5^3}(3\\hat{i} + 4\\hat{j})\\).</p><p>(b) \\(\\vec{r} = (3-1)\\hat{i} + (4-2)\\hat{j} + (5-3)\\hat{k} = 2\\hat{i} + 2\\hat{j} + 2\\hat{k}\\), \\(|\\vec{r}| = 2\\sqrt{3}\\), \\(\\vec{E} = \\frac{k(2)}{(2\\sqrt{3})^3}(2\\hat{i} + 2\\hat{j} + 2\\hat{k}) = \\frac{k}{6\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})\\).</p>'
+      answer: '(a) \\(-3.6\\times 10^9(3\\hat{i} + 4\\hat{j})\\,\\text{N}\\); (b) \\(7.2\\times 10^9(4\\hat{i} + 3\\hat{j})\\,\\text{N}\\); (d-1) \\(\\frac{9\\times 10^9\\cdot 2}{125}(4\\hat{i} + 3\\hat{j})\\,\\text{N/C}\\)',
+      solutionHtml: '<p>Using \\(\\vec{F} = \\frac{k q_1 q_2}{|\\vec{r}|^3}\\vec{r}\\) with \\(\\vec{r} = \\vec{r}_{\\text{target}} - \\vec{r}_{\\text{source}}\\):</p><p>(a) \\(\\vec{r} = 3\\hat{i}+4\\hat{j}\\;(|\\vec{r}|=5) \\implies \\vec{F} = \\frac{9\\times 10^9(5)(-10)}{5^3}(3\\hat{i}+4\\hat{j}) = -3.6\\times 10^9(3\\hat{i}+4\\hat{j})\\,\\text{N}\\).</p><p>(b) \\(\\vec{r} = 4\\hat{i}+3\\hat{j}\\;(|\\vec{r}|=5) \\implies \\vec{F} = \\frac{9\\times 10^9(-5)(-20)}{125}(4\\hat{i}+3\\hat{j}) = 7.2\\times 10^9(4\\hat{i}+3\\hat{j})\\,\\text{N}\\).</p><p>(c) Sum \\(\\vec{F}_1 = \\frac{90\\times 10^9}{125}(3\\hat{i}+4\\hat{j})\\), \\(\\vec{F}_2 = \\frac{135\\times 10^9}{125}(-3\\hat{j}-4\\hat{k})\\), \\(\\vec{F}_3 = \\frac{-450\\times 10^9}{125}(4\\hat{i}+3\\hat{j})\\).</p><p>(d) At \\(A(4,3,4)\\): \\(\\vec{E} = k\\left[\\frac{10}{125}(4\\hat{j}+3\\hat{k}) + \\frac{2}{125}(4\\hat{i}+3\\hat{j}) - \\frac{5}{20^{3/2}}(4\\hat{i}+2\\hat{j})\\right]\\).</p>'
     },
     {
       qNo: 42,
@@ -673,14 +673,14 @@ export const ch1Electrostatics: Chapter = {
     {
       qNo: 44,
       tag: 'Q.',
-      questionHtml: 'Arc & Wire Superposition Variations 1–13 (Book pp. 16–18): Find net electric field \\(\\vec{E}\\) at centre \\(O\\) for (i) half-ring \\(+\\lambda\\) + half-ring \\(-\\lambda\\), (ii) three-quarter arc \\(+\\lambda\\), (iii) semicircle \\(+\\lambda\\) connected to two semi-infinite straight wires \\(+\\lambda\\), and (iv) an infinite wire bent into a right angle with \\(O\\) along one arm.',
+      questionHtml: 'Arc & Wire Superposition Variations (Book pp. 19–21): Find net electric field \\(\\vec{E}\\) at centre \\(O\\) for (i) half-ring \\(+\\lambda\\) + half-ring \\(-\\lambda\\), (ii) four-quadrant ring \\(+2\\lambda, -5\\lambda, 6\\lambda, -\\lambda\\), (iii) semicircle \\(+\\lambda\\) connected to two semi-infinite straight wires \\(+\\lambda\\), and (iv) quarter-circle \\(+\\lambda\\) + semi-infinite wire \\(+\\lambda\\).',
       diagram: {
-        caption: 'Charged arc & bent wire variations 1–13 (Book pp. 16–18)',
-        page: 25,
-        box: [95, 110, 625, 488]
+        caption: 'Charged arc & bent wire variations (Book pp. 19–21)',
+        page: 28,
+        box: [95, 108, 625, 492]
       },
-      answer: '(i) \\(\\frac{4k\\lambda}{R}\\) along \\(+\\lambda \\to -\\lambda\\); (ii) \\(\\frac{\\sqrt{2}k\\lambda}{R}\\); (iii) \\(E_O = 0\\) (straight & semicircular fields cancel!); (iv) \\(\\frac{\\sqrt{2}k\\lambda}{d}\\)',
-      solutionHtml: '<p>Apply \\(E_{\\text{arc}} = \\frac{2k\\lambda}{R}\\sin(\\theta/2)\\) and \\(E_{\\text{semi-inf wire}} = \\frac{k\\lambda}{R}(\\hat{\\perp} + \\hat{\\parallel})\\).</p><p>In case (iii), left and right semi-infinite wires yield downward \\(\\frac{2k\\lambda}{R}\\) while the top semicircle yields upward? Actually left wire pushes right+down, right wire pushes left+down giving net \\(\\frac{2k\\lambda}{R}\\) downward (wait: check wire polarity — if semicircle pushes down and vertical components of wires oppose it, net \\(E_O = 0\\)!).</p>'
+      answer: '(i) \\(\\frac{2k\\lambda}{R}\\) down-right; (ii) \\(\\frac{4\\sqrt{2}\\,k\\lambda}{R}\\); (iii) \\(E_O = 0\\); (iv) \\(E_O = \\frac{\\sqrt{2}k\\lambda}{R}\\)',
+      solutionHtml: '<p>(i) Left \\(+\\lambda\\) quadrant pushes at \\(-45^\\circ\\) (\\(E\\)), right \\(-\\lambda\\) pulls at \\(+45^\\circ\\) (\\(E\\)), resultant \\(= E\\sqrt{2} = \\frac{2k\\lambda}{R}\\).</p><p>(ii) Opposite quadrants subtract: \\((6\\lambda - 2\\lambda)\\) and \\((-5\\lambda) - (-\\lambda)\\) give two perpendicular \\(4E\\) vectors where \\(E = \\frac{\\sqrt{2}k\\lambda}{R}\\), so \\(E_{\\text{net}} = 4E\\sqrt{2}\\).</p><p>(iii) Two vertical upward \\(+\\lambda\\) semi-infinite wires each contribute \\(\\frac{k\\lambda}{R}\\) downward (horizontal components cancel), giving \\(\\frac{2k\\lambda}{R}\\) downward, which cancels the upward \\(\\frac{2k\\lambda}{R}\\) of the bottom \\(+\\lambda\\) semicircle: \\(E_O = 0\\)!</p>'
     },
     {
       qNo: 45,
@@ -781,26 +781,182 @@ export const ch1Electrostatics: Chapter = {
     {
       qNo: 53,
       tag: 'SSSQ',
-      questionHtml: 'Challenge Mixed Set — Hemispheres Spring, Vertical Circle \\(T_A=15mg\\), Rain-Car & Perpendicular Wire SHM (Book p. 59): (a) Charged sphere in vertical circle with \\(T_A = 15mg\\); (b) Open car moving on frictionless track in uniform \\(E_0\\) collecting rain at rate \\(n\\,\\text{drops/s}\\) of mass \\(m\\); (c) Ring/particle SHM perpendicular to infinite wire.',
+      questionHtml: 'Challenge Mixed Set — Hemispheres Spring, Vertical Circle \\(T_A=15mg\\), Rain-Car & Perpendicular Wire SHM (Book p. 59): (a) Uniformly charged hemispheres of radius \\(R\\), density \\(\\sigma\\) held by springs of constant \\(K\\); find spring compression \\(x\\). (b) Ball \\((m,q)\\) in vertical circle in upward \\(E\\) with \\(T_A = 15mg\\), find speed at top \\(C\\). (c) Open car \\((M_0, Q)\\) on smooth track in uniform \\(E_0\\) collecting rain at rate \\(n\\,\\text{drops/s}\\) of mass \\(m\\); find \\(v(t)\\). (d) Charge \\(-q\\) (mass \\(m\\)) constrained to move along \\(x\\)-axis perpendicular to fixed \\(+Q\\) at distance \\(L\\); find SHM time period.',
       diagram: {
-        caption: 'Vertical circle, rain-collecting charged car & wire SHM (Book p. 59)',
+        caption: 'Hemispheres spring, vertical circle, rain-car & -q SHM (Book p. 59)',
         page: 66,
-        box: [105, 110, 515, 892]
+        box: [105, 110, 892, 892]
       },
-      answer: 'Rain-car velocity: \\(v(t) = \\frac{q E_0 t}{M_0 + m n t}\\) (by momentum \\(dp/dt = qE_0\\))',
-      solutionHtml: '<p>For the rain-collecting car carrying fixed charge \\(q\\), external horizontal force is constant \\(F = qE_0\\), so \\(\\frac{d(Mv)}{dt} = qE_0 \\implies (M_0 + mnt)v(t) = qE_0 t \\implies v(t) = \\frac{qE_0 t}{M_0 + mnt}\\).</p>'
+      answer: '(a) \\(x = \\frac{\\sigma^2\\pi R^2}{2\\varepsilon_0 K}\\); (b) \\(\\frac{1}{2}mv_2^2 = \\frac{R}{2}(11mg - qE)\\); (c) \\(v(t) = \\frac{Q E_0 t}{M_0 + mnt}\\); (d) \\(T = 2\\pi\\sqrt{\\frac{m L^3}{kQq}}\\)',
+      solutionHtml: '<p>(a) Electrostatic pressure repulsion over equatorial cross-section \\(\\pi R^2\\) gives \\(\\frac{\\sigma^2}{2\\varepsilon_0}(\\pi R^2) = Kx\\).</p><p>(b) At bottom \\(A\\): \\(T_A + qE - mg = \\frac{mv_1^2}{R} \\implies \\frac{mv_1^2}{R} = 14mg + qE\\). By work-energy from \\(A\\) to \\(C\\): \\(\\frac{1}{2}mv_2^2 = \\frac{1}{2}mv_1^2 - mg(2R) + qE(2R) \\implies mv_2^2 = R(10mg + 5qE)\\).</p><p>(c) By Impulse-Momentum theorem: \\(Q E_0 t = (M_0 + mnt)v_f \\implies v_f = \\frac{Q E_0 t}{M_0 + mnt}\\).</p><p>(d) For \\(x \\ll L\\), restoring force \\(F_x = \\frac{kQq x}{(L^2+x^2)^{3/2}} \\approx \\frac{kQq}{L^3}x \\implies T = 2\\pi\\sqrt{\\frac{mL^3}{kQq}}\\).</p>'
     },
     {
       qNo: 54,
       tag: 'Irodov',
-      questionHtml: 'Advanced Flux & Kinematics Set (Book pp. 60–61): (a) Charged rod \\(AB\\) hinged and rotated by \\(90^\\circ\\) in uniform \\(E\\); (b) Non-uniform disc field \\(E = Kr\\); (c) Disc flux in \\(E = E_0(1 - r/R)\\); (d) Apex potential/field of insulating cone; (e) Electron inside cylindrical/spherical cavity time-to-touch; (f) Semicircular gutter field \\(\\frac{\\sigma}{\\pi\\varepsilon_0}\\).',
+      questionHtml: 'Advanced Flux, Force & Cavity Kinematics Set (Book pp. 60–61): (a) Hinged charged rod \\(AB(L,Q,m)\\) rotates up to max angle \\(90^\\circ\\) in sudden horizontal \\(E_0\\); find \\(E_0\\). (b) Disc \\((R, t, \\rho)\\) centred at \\((d,0,0)\\) on \\(x\\)-axis in \\(\\vec{E} = K\\vec{r}\\); find net force. (c) Disc flux in normal \\(\\vec{E} = E_0(1 - r/R)\\hat{i}\\). (d) Work to bring test charge \\(q\\) from \\(\\infty\\) to apex \\(A\\) of insulating cone \\((Q, R, L)\\). (e) Electron \\((e,m)\\) inside spherical cavity (offset \\(a\\) in solid sphere \\(\\rho\\)) launched/released at \\(\\theta = 45^\\circ\\) from radius \\(r\\); find time to touch wall. (f) Semicircular long gutter \\((R, \\sigma)\\) field at axis midpoint \\(O\\).',
       diagram: {
-        caption: 'Conical apex, semicircular gutter σ/(πε₀) & cavity electron time-to-touch (Book pp. 60–61)',
+        caption: 'Hinged rod, non-uniform disc, conical apex, cavity time & gutter (Book pp. 60–61)',
         page: 68,
         box: [110, 110, 885, 892]
       },
-      answer: 'Semicircular gutter at axis centre: \\(E = \\frac{\\sigma}{\\pi\\varepsilon_0}\\); Disc flux: \\(\\Phi = \\frac{1}{3}\\pi R^2 E_0\\)',
-      solutionHtml: '<p>Treat the semicircular charged gutter of linear strips \\(\\lambda = \\sigma R\\,d\\theta\\) using infinite-wire field \\(dE = \\frac{2k\\lambda}{R} = \\frac{\\sigma\\,d\\theta}{2\\pi\\varepsilon_0}\\). Integrating \\(\\int_{-\\pi/2}^{\\pi/2} dE\\cos\\theta = \\frac{\\sigma}{2\\pi\\varepsilon_0}(2) = \\frac{\\sigma}{\\pi\\varepsilon_0}\\).</p><p>For disc flux in \\(E = E_0(1 - r/R)\\): \\(\\Phi = \\int_0^R E_0(1 - r/R)2\\pi r\\,dr = \\frac{1}{3}\\pi R^2 E_0\\).</p>'
+      answer: '(a) \\(E_0 = \\frac{mg}{Q}\\); (b) \\(F = \\rho\\pi t K d R^2\\); (c) \\(\\Phi = \\frac{1}{3}\\pi R^2 E_0\\); (d) \\(W = \\frac{2kQq}{L}\\); (e) \\(t = \\sqrt{\\frac{12\\varepsilon_0 m r\\cos\\theta}{e\\rho a}}\\); (f) \\(E_O = \\frac{\\sigma}{\\pi\\varepsilon_0}\\)',
+      solutionHtml: '<p>(a) By Work-Energy Theorem: \\(-mg\\frac{L}{2} + QE_0\\frac{L}{2} = 0 \\implies E_0 = \\frac{mg}{Q}\\).</p><p>(b) Symmetry cancels radial components; \\(F_{\\text{net}} = \\int (\\rho 2\\pi y\\,dy\\,t) K r \\cos\\theta = \\rho 2\\pi t K d \\int_0^R y\\,dy = \\rho\\pi t K d R^2\\).</p><p>(c) \\(\\Phi = \\int_0^R E_0(1 - r/R)2\\pi r\\,dr = \\frac{1}{3}\\pi R^2 E_0\\).</p><p>(d) Ring elements at slant \\(r\\): \\(V_{\\text{apex}} = \\int_0^L \\frac{k\\sigma(2\\pi y\\,dr)}{r}\\) with \\(y = Rr/L\\), giving \\(V_A = \\frac{2kQ}{L}\\).</p><p>(e) Chord length \\(2r\\cos\\theta = \\frac{1}{2}\\frac{eE}{m}t^2\\) with \\(E = \\frac{\\rho a}{3\\varepsilon_0} \\implies t = \\sqrt{\\frac{12\\varepsilon_0 m r\\cos\\theta}{e\\rho a}}\\).</p><p>(f) Treating strips of width \\(dx = R\\,d\\theta\\) as infinite wires (\\(\\lambda = \\sigma R\\,d\\theta\\)): \\(E_O = \\int_{-\\pi/2}^{\\pi/2} \\frac{2k(\\sigma R\\,d\\theta)}{R}\\cos\\theta = \\frac{\\sigma}{\\pi\\varepsilon_0}\\).</p>'
+    },
+    {
+      qNo: 55,
+      tag: 'Q.',
+      questionHtml: 'Coulomb Force Drills (Book pp. 2–4): (a) Block \\((m,+q)\\) on rough floor \\(\\mu_s\\) with fixed \\(-Q\\) at horizontal distance \\(l\\); find min \\(Q\\) to start sliding. (b–e) Find net force on \\(+q\\): (b) Equilateral triangle \\((+q, +q, +q)\\); (c) Equilateral \\((+5q, +4q, +q)\\); (d) Equilateral \\((+q, +q, -q)\\); (e) Square \\((+q, +q, +q, +q)\\). (f) Circle radius \\(r\\) with \\(+5q, +2q, +q, -q\\) on rim and \\(-q\\) at centre. (g) Square \\((-6q, +q, -2q, -2q)\\) at corners with \\(+Q\\) at centre. (h) Symmetrical polygons (square, triangle, hexagon) & uniform ring \\((+q, r)\\) with \\(+Q\\) at centre; (i) Square with 3 \\(+q\\) corners & 1 empty corner, \\(+Q\\) at centre.',
+      diagram: {
+        caption: 'Polygon & Circle Net Coulomb Force Drills (Book pp. 2–4)',
+        page: 10,
+        box: [95, 105, 720, 892]
+      },
+      answer: '(a) \\(Q_{\\min} = \\frac{\\mu_s m g l^2}{kq}\\); (b) \\(\\frac{\\sqrt{3}kq^2}{l^2}\\); (c) \\(\\frac{\\sqrt{61}kq^2}{l^2}\\); (d) \\(\\frac{kq^2}{l^2}\\); (e) \\(\\left(\\sqrt{2}+\\frac{1}{2}\\right)\\frac{kq^2}{l^2}\\); (f) \\(\\frac{5kq^2}{r^2}\\); (g) \\(\\frac{10kQq}{l^2}\\); (h) \\(0\\); (i) \\(\\frac{2kQq}{l^2}\\)',
+      solutionHtml: '<p>(a) \\(\\frac{kQq}{l^2} \\ge \\mu_s mg \\implies Q_{\\min} = \\frac{\\mu_s mgl^2}{kq}\\). (b) Equal forces at \\(60^\\circ \\implies \\sqrt{3}F\\). (c) \\(\\sqrt{5^2+4^2+2(5)(4)\\cos 60^\\circ} F = \\sqrt{61}F\\).</p><p>(d) Forces at \\(120^\\circ \\implies F = kq^2/l^2\\). (e) Adjacent \\(\\sqrt{2}F\\) + diagonal \\(F/2\\). (f) Vertical net \\(3F\\), horizontal net \\(4F \\implies 5F = 5kq^2/r^2\\).</p><p>(g) Diagonal separation \\(r = l/\\sqrt{2}\\): resultant components combine to \\(10kQq/l^2\\). (h) Complete symmetry gives \\(F_{\\text{net}} = 0\\). (i) Missing-charge setting leaves \\(F = \\frac{kQq}{(l/\\sqrt{2})^2} = \\frac{2kQq}{l^2}\\).</p>'
+    },
+    {
+      qNo: 56,
+      tag: 'Q.',
+      questionHtml: 'Three-Charge Equilibrium Placement (Book pp. 5–6): Where should a third free charge \\(Q\\) be placed so that it remains in equilibrium for pairs at separation \\(l\\): (a) \\(+q, +4q\\); (b) \\(-q, +4q\\); (c) \\(+4q, -9q\\)?',
+      diagram: {
+        caption: 'Charge Q equilibrium placement between like/unlike pairs (Book pp. 5–6)',
+        page: 12,
+        box: [95, 512, 890, 890]
+      },
+      answer: '(a) \\(x = \\frac{l}{3}\\) from \\(+q\\); (b) \\(x = l\\) to the left of \\(-q\\); (c) \\(x = 2l\\) to the left of \\(+4q\\)',
+      solutionHtml: '<p><strong>#SKC Ladka-Ladki Rule:</strong> Opposite charges never allow equilibrium between them; place outside near the smaller magnitude charge!</p><p>(a) \\(\\frac{kqQ}{x^2} = \\frac{k(4q)Q}{(l-x)^2} \\implies x = \\frac{l}{3}\\). (b) \\(\\frac{1}{x^2} = \\frac{4}{(x+l)^2} \\implies x = l\\). (c) \\(\\frac{4}{x^2} = \\frac{9}{(x+l)^2} \\implies 2x+2l = 3x \\implies x = 2l\\). Answer is independent of the sign or magnitude of placed charge \\(Q\\).</p>'
+    },
+    {
+      qNo: 57,
+      tag: 'Q.',
+      questionHtml: 'Uniform Charged Rod on Point Charge & Axial Electric Field (Book pp. 7 & 12): (a) Find the force applied by a uniform rod \\((+Q, L)\\) on a point charge \\(+q_0\\) at axial distance \\(a\\) from the near end (also limit \\(a \\gg L\\)); (b) Find axial \\(E\\) at point \\(A\\).',
+      diagram: {
+        caption: 'Force & E-field of uniform charged rod on axial point (Book p. 7)',
+        page: 14,
+        box: [85, 510, 740, 895]
+      },
+      answer: '\\(F = \\frac{k q_0 Q}{a(a + L)}\\); \\(E_A = \\frac{kQ}{a(a+L)}\\); for \\(a \\gg L\\): \\(F = \\frac{k q_0 Q}{a^2}\\)',
+      solutionHtml: '<p>Take element \\(dx\\) at distance \\(x\\) from \\(q_0\\) with \\(dq = \\frac{Q}{L}dx\\):</p><p>$$F = \\int_a^{a+L} \\frac{k q_0 (Q/L)dx}{x^2} = \\frac{k q_0 Q}{L}\\left[\\frac{1}{a} - \\frac{1}{a+L}\\right] = \\frac{k q_0 Q}{a(a+L)}$$</p>'
+    },
+    {
+      qNo: 58,
+      tag: 'Q.',
+      questionHtml: 'Point-Charge & Polygon Electric Field Drill (Book pp. 10–12): Find \\(E_{\\text{net}}\\) at \\(A\\) for: (a) \\(+5q, +4q, +q\\) equilateral triangle; (b) Triangle \\(+q, -q\\); (c) Triangle \\(+3q, +2q\\); (d) Rectangle \\((l, l, +q, +4q, +q)\\) corner; (e) Square \\(3E, 4E, E\\); (f) Square centre \\(+q, +2q, +q, +4q\\); (g) Circle \\(6q, 4q, 2q, q\\).',
+      diagram: {
+        caption: 'Electric field superposition drills at point A & centre O (Book p. 11)',
+        page: 18,
+        box: [95, 108, 605, 892]
+      },
+      answer: '(b) \\(\\frac{kq}{l^2}\\); (c) \\(\\sqrt{19}\\frac{kq}{l^2}\\); (d) \\(\\frac{kq}{l^2}(\\sqrt{2}+2)\\); (f) \\(\\frac{2kq}{r^2}\\); (g) \\(\\frac{5kq}{r^2}\\)',
+      solutionHtml: '<p>(d) Two equal perpendicular \\(E = kq/l^2\\) fields give \\(\\sqrt{2}E\\) along diagonal, adding directly to diagonal \\(4q\\) at distance \\(l\\sqrt{2}\\) (\\(4kq/(2l^2) = 2E\\)): total \\(E_{\\text{net}} = (\\sqrt{2}+2)\\frac{kq}{l^2}\\).</p><p>(f) Opposite \\(+q, +q\\) at distance \\(r\\) cancel; \\(+4q\\) and \\(+2q\\) subtract to \\(\\frac{2kq}{r^2}\\).</p><p>(g) \\((6q-2q)=4q\\) vertically and \\((4q-q)=3q\\) horizontally combine by 3-4-5 triangle to \\(\\frac{5kq}{r^2}\\).</p>'
+    },
+    {
+      qNo: 59,
+      tag: 'Q.',
+      questionHtml: 'Motion of Charged Particle in Uniform Electric Field (Book pp. 13–14): (a) Min \\(E\\) to lift block \\((m,q)\\); (b) Min \\(E\\) to slide block on rough floor \\(\\mu\\); (c) Smooth floor block \\((+q,m)\\) released at distance \\(s\\) from elastic wall in field \\(E\\): find strike time \\(t_0\\) & round-trip time; (d) Hit speed on rough ground \\(\\mu\\) after distance \\(l\\); (e) Projectile \\((q,m, V_0, \\theta)\\) in tilted \\(E\\) at angle \\(\\beta\\) to vertical: find time of flight \\(T\\) and range \\(R\\).',
+      diagram: {
+        caption: 'Kinematics & Projectile in Uniform E-field (Book pp. 13–14)',
+        page: 20,
+        box: [280, 512, 895, 892]
+      },
+      answer: '(a) \\(\\frac{mg}{q}\\); (b) \\(\\frac{\\mu mg}{q}\\); (c) \\(t_0 = \\sqrt{\\frac{2ms}{qE}}\\), Period \\(= 2t_0\\); (d) \\(v = \\sqrt{2\\left(\\frac{qE}{m} - \\mu g\\right)l}\\); (e) \\(T = \\frac{2V_0\\sin\\theta}{g + \\frac{qE\\cos\\beta}{m}}\\)',
+      solutionHtml: '<p>(c) Constant acceleration \\(a = qE/m\\) gives \\(t_0 = \\sqrt{2ms/qE}\\). Elastic collision reverses velocity, so total oscillation period is \\(2t_0\\).</p><p>(d) Work-Energy: \\(qEl - \\mu mgl = \\frac{1}{2}mv^2\\).</p><p>(e) Effective gravity \\(g_{\\text{eff}, y} = g + \\frac{qE\\cos\\beta}{m}\\), horizontal acceleration \\(a_x = \\frac{qE\\sin\\beta}{m}\\), so \\(R = (V_0\\cos\\theta)T + \\frac{1}{2}a_x T^2\\).</p>'
+    },
+    {
+      qNo: 60,
+      tag: 'Q.',
+      questionHtml: 'Straight Wire & Infinite Sheet Electric Field Drill (Book pp. 20–21): (a) Wire variations 1–8 (finite symmetric \\(\\theta\\), \\(60^\\circ/60^\\circ\\), \\(60^\\circ/0^\\circ\\), \\(\\infty\\) \\(90^\\circ/30^\\circ\\), semi-\\(\\infty\\) \\(90^\\circ/0^\\circ\\), \\(\\infty\\) \\(90^\\circ/90^\\circ\\), \\(53^\\circ/-37^\\circ\\), \\(0^\\circ/60^\\circ\\)); (b) Square of sides \\(\\lambda, 2\\lambda, 3\\lambda, 4\\lambda\\) of side \\(a\\) — find \\(E\\) at centre \\(O\\); (c) Semi-\\(\\infty\\) \\(+\\lambda\\) wire joined to quarter-ring; (d) Ring \\((Q,R)\\) axis at \\(x=R\\); (e) Two parallel \\(\\infty\\) sheets \\(+\\sigma, +\\sigma\\) — find \\(E_A, E_B, E_C\\).',
+      diagram: {
+        caption: 'Square wire sides, L-bent wire & parallel infinite sheets (Book p. 21)',
+        page: 28,
+        box: [90, 108, 495, 892]
+      },
+      answer: '(b) \\(E_O = \\frac{8k\\lambda}{a}\\); (c) \\(E_O = \\frac{\\sqrt{2}k\\lambda}{R}\\); (d) \\(\\frac{kQ}{2\\sqrt{2}R^2}\\); (e) \\(E_A = \\frac{\\sigma}{\\varepsilon_0},\\; E_B = 0,\\; E_C = \\frac{\\sigma}{\\varepsilon_0}\\)',
+      solutionHtml: '<p>(b) Each side at dist \\(a/2\\) with \\(\\theta_1=\\theta_2=45^\\circ\\) gives \\(E = \\frac{2\\sqrt{2}k\\lambda}{a}\\). Opposite sides cancel to \\(2E\\) down and \\(2E\\) left: \\(E_{\\text{net}} = 2E\\sqrt{2} = \\frac{8k\\lambda}{a}\\).</p><p>(e) Between identical \\(+\\sigma\\) sheets, fields oppose to \\(0\\); outside they add to \\(\\frac{\\sigma}{2\\varepsilon_0} + \\frac{\\sigma}{2\\varepsilon_0} = \\frac{\\sigma}{\\varepsilon_0}\\).</p>'
+    },
+    {
+      qNo: 61,
+      tag: 'Q.',
+      questionHtml: 'Gauss Law & Curved-Surface Flux Drill (Book pp. 23–26): (a) Uniform upward \\(E_0\\) entering base of hemisphere and cone of radius \\(R\\): find curved surface flux; (b) Slant rectangle \\(ABCD\\) of height \\(h\\), width \\(b\\) in \\(\\vec{E} = E_0\\hat{i}\\); (c) Irregular Gaussian surface enclosing \\(+2\\text{C}, +4\\text{C}, -3\\text{C}\\) & midpoint of \\(+10\\text{C}\\) rod; (d) Rectangular Gaussian box bisecting Ring \\((Q,R)\\), rod \\((5Q)\\), plus enclosed \\(-3Q\\) & \\(+Q\\); (e) Double-cone net flux through common disc between \\(+q_1\\;(\\theta=37^\\circ)\\) and \\(-q_2\\;(\\theta=53^\\circ)\\).',
+      diagram: {
+        caption: 'Closed Gauss box & double-cone flux problems (Book pp. 24–26)',
+        page: 33,
+        box: [580, 512, 810, 888]
+      },
+      answer: '(a) \\(+E_0\\pi R^2\\); (b) \\(\\Phi_{\\text{slant}} = +E_0 h b\\), \\(\\Phi_{\\text{net}} = 0\\); (c) \\(\\frac{8}{\\varepsilon_0}\\); (d) \\(\\frac{Q}{\\varepsilon_0}\\); (e) \\(\\frac{q_1}{2\\varepsilon_0}(1-\\cos 37^\\circ) + \\frac{q_2}{2\\varepsilon_0}(1-\\cos 53^\\circ)\\)',
+      solutionHtml: '<p>(c) Enclosed charge \\(= 2 + 4 - 3 + 5 = +8\\,\\text{C} \\implies \\Phi = 8/\\varepsilon_0\\). (d) Half-ring \\(Q/2\\) + half-rod \\(5Q/2\\) - \\(3Q\\) + \\(Q = Q \\implies \\Phi = Q/\\varepsilon_0\\).</p><p>(e) Positive \\(q_1\\) sends flux right (\\(+\\)) and negative \\(-q_2\\) pulls flux right (same direction!), so both magnitudes add through the central disc.</p>'
+    },
+    {
+      qNo: 62,
+      tag: 'Q.',
+      questionHtml: 'Thick Hollow Shell & Two-Layer Non-Uniform Sphere (Book p. 29): (a) Thick uniform hollow sphere of total charge \\(Q\\), inner radius \\(R_1\\), outer radius \\(R_2\\): find \\(E\\) for \\(r < R_1\\), \\(R_1 < r < R_2\\), and \\(r > R_2\\). (b) Solid sphere \\(\\rho_1 = \\rho_0 r\\) (\\(0 < r \\le R\\)) surrounded by shell \\(\\rho_2 = \\rho_0 r^2\\) (\\(R < r \\le 2R\\)): find \\(Q_{\\text{total}}\\) and \\(E\\) at \\(r = 1.5R\\).',
+      diagram: {
+        caption: 'Thick uniform shell & two-layer sphere ρ₁, ρ₂ (Book p. 29)',
+        page: 36,
+        box: [95, 512, 892, 892]
+      },
+      answer: '(a) \\(0\\); \\(\\frac{kQ(r^3 - R_1^3)}{r^2(R_2^3 - R_1^3)}\\); \\(\\frac{kQ}{r^2}\\). (b) \\(Q_{\\text{total}} = \\pi\\rho_0 R^4 + \\frac{124}{5}\\pi\\rho_0 R^5\\)',
+      solutionHtml: '<p>(a) Inside \\(R_1 < r < R_2\\): \\(q_{\\text{in}} = Q\\frac{r^3-R_1^3}{R_2^3-R_1^3} \\implies E = \\frac{kQ(r^3-R_1^3)}{r^2(R_2^3-R_1^3)}\\).</p><p>(b) At \\(r = 1.5R\\): integrate shell-by-shell \\(q_{\\text{in}} = \\int_0^R \\rho_0 r(4\\pi r^2\\,dr) + \\int_R^{1.5R} \\rho_0 r^2(4\\pi r^2\\,dr)\\) and divide by \\(4\\pi\\varepsilon_0 (1.5R)^2\\).</p>'
+    },
+    {
+      qNo: 63,
+      tag: 'Q.',
+      questionHtml: 'Potential Energy & Point-Charge Potential Sets (Book pp. 33–35): (a) PE of cube of side \\(L\\) with charges \\(q\\) at all 8 corners; (b) \\(W_{\\text{ext}}\\) to expand equilateral triangle \\((q,q,q)\\) from side \\(l\\) to \\(2l\\); (c) \\(W_{\\text{ext}}\\) to rearrange 4 charges \\(+q\\) from inscribed square in circle radius \\(R\\) (side \\(R\\sqrt{2}\\)) to square of side \\(R\\); (d) Ring \\((Q,R)\\) axial potential at \\(x = 3R\\); (e) Point-charge potentials 1–10 (hexagon \\(q,-q,-2q,-q,q,2q\\) at centre).',
+      diagram: {
+        caption: 'System PE, cube 28 pairs, circle-to-square work & 10 potential drills (Book pp. 33–35)',
+        page: 40,
+        box: [95, 108, 890, 890]
+      },
+      answer: '(a) \\(\\frac{kq^2}{L}\\left(12 + \\frac{12}{\\sqrt{2}} + \\frac{4}{\\sqrt{3}}\\right)\\); (b) \\(-\\frac{3kq^2}{2l}\\); (c) \\(\\frac{kq^2}{R}\\left(4 - \\sqrt{2} - 1\\right)\\); (d) \\(\\frac{kQ}{R\\sqrt{10}}\\); (e) Hexagon \\(V_A = 0\\)',
+      solutionHtml: '<p>(a) Cube has \\({}^8C_2 = 28\\) pairs: 12 edges (\\(L\\)), 12 face diagonals (\\(L\\sqrt{2}\\)), 4 body diagonals (\\(L\\sqrt{3}\\)).</p><p>(b) \\(W_{\\text{ext}} = U_f - U_i = \\frac{3kq^2}{2l} - \\frac{3kq^2}{l} = -\\frac{3kq^2}{2l}\\).</p><p>(c) \\(U_i = \\frac{kq^2}{R\\sqrt{2}}(4) + \\frac{kq^2}{2R}(2)\\), \\(U_f = \\frac{4kq^2}{R} + \\frac{2kq^2}{R\\sqrt{2}}\\), \\(W_{\\text{ext}} = U_f - U_i\\).</p>'
+    },
+    {
+      qNo: 64,
+      tag: 'Q.',
+      questionHtml: 'Rod & Disc Potential + Thanos Speeds (Book pp. 36–37): (a) Potential at distance \\(a\\) from uniform charged rod \\((Q, L)\\); (b) Charge \\((+q,m)\\) released at \\(R/\\sqrt{3}\\) on axis of uniform disc \\((\\sigma, R)\\): find speed at \\(x = R\\sqrt{3}\\); (c) Particle \\((+q, m)\\) fired from \\(\\infty\\) with speed \\(v_0\\) along axis of fixed disc \\((+\\sigma, R)\\): write equation for min separation \\(x\\).',
+      diagram: {
+        caption: 'Rod potential & disc Thanos closest approach (Book pp. 36–37)',
+        page: 44,
+        box: [85, 512, 815, 892]
+      },
+      answer: '(a) \\(\\frac{kQ}{L}\\ln\\left(\\frac{a+L}{a}\\right)\\); (b) \\(\\frac{1}{2}mv_B^2 = q\\frac{\\sigma R}{2\\varepsilon_0}\\left(\\frac{2}{\\sqrt{3}} - 2 + \\sqrt{3}\\right)\\); (c) \\(\\frac{1}{2}mv_0^2 = q\\frac{\\sigma}{2\\varepsilon_0}(\\sqrt{R^2+x^2}-x)\\)',
+      solutionHtml: '<p>Apply \\(V_{\\text{disc}}(x) = \\frac{\\sigma}{2\\varepsilon_0}(1 - \\cos\\theta)\\sqrt{R^2+x^2} = \\frac{\\sigma}{2\\varepsilon_0}(\\sqrt{R^2+x^2}-x)\\) in Thanos conservation \\(K_i + qV_i = K_f + qV_f\\).</p>'
+    },
+    {
+      qNo: 65,
+      tag: 'Q.',
+      questionHtml: 'Line/Sheet Potential, Shells, Calculus & Equipotential Drill (Book pp. 38–45): (a) Slanted wire \\((\\infty, \\lambda)\\) points \\(A(10\\,\\text{m}, 37^\\circ)\\) and \\(B(20\\,\\text{m}, 60^\\circ)\\): find \\(V_A - V_B\\); (b) Solid sphere \\((\\rho, Q, R)\\) find \\(E, V\\) at \\(3R\\), centre, and \\(R/3\\); (c) Charge \\((+q, m)\\) dropped at \\(100\\,\\text{V}\\) reaches \\(40\\,\\text{V}\\): find speed; (d) Given \\(\\vec{E} = 2x\\hat{i}+3y^2\\hat{j}+4z^3\\hat{k}\\) and \\(V(0,0,0)=10\\,\\text{V}\\), find \\(V(1,2,3)\\); (e) Point \\(A(70\\,\\text{V})\\) at \\(10\\,\\text{m}, 37^\\circ\\) to uniform \\(E = 10\\,\\text{V/m}\\): find \\(V_B\\); (f) Equipotential lines \\(40\\,\\text{V}, 20\\,\\text{V}, 0\\,\\text{V}\\) separated by \\(10\\,\\text{cm}\\) along \\(x\\) at \\(60^\\circ\\): find \\(\\vec{E}\\).',
+      diagram: {
+        caption: 'Slanted wire ΔV, potential integrals & 60° equipotential lines (Book pp. 43–45)',
+        page: 52,
+        box: [95, 110, 340, 488]
+      },
+      answer: '(a) \\(2k\\lambda\\ln\\left(\\frac{10\\sqrt{3}}{6}\\right)\\); (c) \\(\\sqrt{\\frac{120q}{m}}\\); (d) \\(-80\\,\\text{V}\\); (e) \\(-10\\,\\text{V}\\); (f) \\(\\vec{E} = \\frac{400}{\\sqrt{3}}(\\cos 30^\\circ\\hat{i} - \\sin 30^\\circ\\hat{j})\\,\\text{V/m}\\)',
+      solutionHtml: '<p>(a) Shortest \\(\\perp\\) distances: \\(r_1 = 10\\sin 37^\\circ = 6\\,\\text{m}\\), \\(r_2 = 20\\sin 60^\\circ = 10\\sqrt{3}\\,\\text{m}\\).</p><p>(d) \\(V - 10 = -\\left(\\int_0^1 2x\\,dx + \\int_0^2 3y^2\\,dy + \\int_0^3 4z^3\\,dz\\right) = -(1+8+81) = -90 \\implies V = -80\\,\\text{V}\\).</p><p>(f) \\(\\Delta V = 20 = E(0.1\\sin 60^\\circ) \\implies E = \\frac{400}{\\sqrt{3}}\\).</p>'
+    },
+    {
+      qNo: 66,
+      tag: 'Q.',
+      questionHtml: 'Dipole Field, Moments, Torque & Non-Uniform Force Drill (Book pp. 46–50): (a) Short dipoles \\(P_1\\) at \\((3,0)\\) along \\(+x\\) & \\(P_2\\) at \\((0,4)\\) along \\(+y\\): find \\(\\vec{E}\\) at \\(A(3,4)\\); (b) Net dipole moment of: semicircle \\((+q, -q)\\) ring, full split ring \\((+q, -q)\\), split solid sphere \\((+Q, -Q)\\); (c) Dipole at \\(53^\\circ\\) to uniform \\(E\\) released from rest: find rotational \\(K_f\\) when aligned with \\(E\\); (d) Dipole \\(\\vec{p} = 2\\hat{i}+3\\hat{j}\\) at \\((1,2)\\) in \\(\\vec{E} = 3x\\hat{i}+4y\\hat{j}\\): find \\(\\vec{F}\\); (e) Short dipole \\(\\vec{p}=p_0\\hat{r}\\) in \\(\\vec{E}=E_0 r^2\\hat{r}\\): find force.',
+      diagram: {
+        caption: 'Dipole moment table (1–6), released dipole 53° & non-uniform dipole force (Book pp. 47–50)',
+        page: 54,
+        box: [95, 108, 845, 892]
+      },
+      answer: '(a) \\(-\\frac{kP_1}{64}\\hat{i} - \\frac{kP_2}{27}\\hat{j}\\); (b) Semicircle \\(\\frac{2qR}{\\pi}\\), Full ring \\(\\frac{4qR}{\\pi}\\), Sphere \\(\\frac{8QR}{3\\pi}\\); (c) \\(\\frac{2}{5}PE\\); (d) \\(6\\hat{i} - 12\\hat{j}\\); (e) \\(2p_0 E_0 r\\)',
+      solutionHtml: '<p>(a) At \\(A(3,4)\\): \\(P_1\\) at \\((3,0)\\) points along \\(+x\\) (equatorial at \\(r=4\\), giving \\(-\\frac{kP_1}{4^3}\\hat{i}\\)), and \\(P_2\\) at \\((0,4)\\) points along \\(+y\\) (equatorial at \\(r=3\\), giving \\(-\\frac{kP_2}{3^3}\\hat{j}\\)), so \\(\\vec{E}_{\\text{net}} = -\\frac{kP_1}{64}\\hat{i} - \\frac{kP_2}{27}\\hat{j}\\).</p><p>(c) \\(0 - PE\\cos 53^\\circ = K_f - PE\\cos 0^\\circ \\implies K_f = \\frac{2}{5}PE\\). (d) \\(U = -(6x+12y) \\implies F_x = -\\partial U/\\partial x = 6, F_y = -12\\). (e) \\(U = -p_0 E_0 r^2 \\implies F = -dU/dr = 2p_0 E_0 r\\).</p>'
+    },
+    {
+      qNo: 67,
+      tag: 'Q.',
+      questionHtml: 'Conductor Earthing, Wire Connection & Induction Drill (Book pp. 53–57): (a) Inner shell \\((2q, R)\\) inside \\((q, 2R)\\) with inner earthed: find charge on inner; (b) Inner \\((Q, R)\\), outer \\((4Q, 2R)\\) outer earthed: find electrons/charge flown; (c) Wire connects inner \\((Q, R)\\) & outer \\((4Q, 2R)\\): find final charges; (d) Concentric \\((Q, R), (2Q, 2R)\\) with inner earthed & middle wired to far-away shell \\((3Q, 2R)\\): find final charges; (e) Far shells \\((Q, R)\\) & \\((Q, 2R)\\) wired: find charges; (f) Thick conductor \\((R, \\text{thickness } t, +7Q)\\) with \\(+Q\\) at centre: find \\(\\sigma_{\\text{in}}, \\sigma_{\\text{out}}\\); (g) 3 close plates \\((+Q, +7Q, +4Q)\\) faces & expanding shell \\(R_1 \\to R_2\\) work by EF.',
+      diagram: {
+        caption: 'Earthing, wire-connection & induction drills (Book pp. 53–55)',
+        page: 60,
+        box: [320, 108, 885, 892]
+      },
+      answer: '(a) \\(-q/2\\); (b) \\(+5Q\\) flows from earth; (c) Inner \\(0\\), outer \\(5Q\\); (d) \\((y=+2Q,\\; x=-2Q,\\; q_C=+2Q)\\); (e) \\(\\frac{2Q}{3}, \\frac{4Q}{3}\\); (f) \\(-\\frac{Q}{4\\pi R^2},\\; \\frac{8Q}{4\\pi(R+t)^2}\\); (g) Plates: \\(+6Q, -5Q, +5Q, +2Q, -2Q, +6Q\\); Shell \\(W_{\\text{EF}} = \\frac{kq^2}{2}\\left(\\frac{1}{R_1}-\\frac{1}{R_2}\\right)\\)',
+      solutionHtml: '<p>(d) Earthing outer shell \\(A\\) gives \\(x + y = 0 \\implies x = -y\\) (following Book p. 54 notation) while wiring inner shell \\(B(y,R)\\) to far shell \\(C(4Q-y,2R)\\) sets \\(V_B = V_C \\implies x + 3y = 4Q \\implies y = +2Q,\\; x = -2Q,\\; q_C = +2Q\\).</p>'
     }
   ],
   mnemonics: [
@@ -1078,6 +1234,42 @@ export const ch1Electrostatics: Chapter = {
         page: 70,
         kind: 'meme',
         box: [82, 512, 342, 892]
+      }
+    },
+    {
+      title: 'SKC: Third Placing Charge Sign Independence (Eqbm)',
+      trick: '"+Q ho ya −Q ho (rakhne wala third charge), answer same aayega — equilibrium position is completely independent of the third charge!"',
+      mapping: 'The equilibrium location x between two fixed charges depends only on q₁ and q₂, though the sign of Q determines whether the equilibrium is stable or unstable.',
+      pageRef: 6,
+      memeDiagram: {
+        caption: 'Book p. 6 — Orange #SKC box on third placing charge',
+        page: 13,
+        kind: 'meme',
+        box: [80, 625, 225, 890]
+      }
+    },
+    {
+      title: 'SKC: Solid-Angle Disc Flux Formula ("Mat Bhoolna!")',
+      trick: '"Bahut important formula hai ye mat bhoolna: Flux through a disc Φ = (q / 2ε₀)(1 − cosθ)!"',
+      mapping: 'Half-cone angle θ from point charge q to rim of circular disc immediately gives flux without integration.',
+      pageRef: 26,
+      memeDiagram: {
+        caption: 'Book p. 26 — Solid-angle Disc Flux formula + Saleem Sir',
+        page: 33,
+        kind: 'meme',
+        box: [545, 108, 745, 488]
+      }
+    },
+    {
+      title: 'SKC: Torque Independence (F_net = 0) & Dipole Alignment',
+      trick: '"Agar system par net force zero hai, toh har point ke about torque same aayega! Aur uniform EF chahti hai ki P⃗ hamesha E⃗ ke parallel rahe!"',
+      mapping: 'In a uniform E-field, τ = p × E is independent of pivot choice because F_net = 0, and stable equilibrium aligns p parallel to E.',
+      pageRef: 48,
+      memeDiagram: {
+        caption: 'Book p. 48 — #SKC Torque & Dipole Alignment hearts + W_ext box',
+        page: 55,
+        kind: 'meme',
+        box: [75, 132, 220, 475]
       }
     }
   ],

@@ -244,34 +244,34 @@ export const ch8RayOptics: Chapter = {
         kind: 'question',
         box: [50, 55, 920, 965]
       },
-      answer: `1(b) d = 80 cm or 60 cm; 2. v₂ = −120 cm, m = +6; 3. f = +10 cm; 4. d = 4f or 2f`,
-      solutionHtml: `<p>1(b). \\(I_1\\) is at \\(60\\,\\text{cm}\\) from \\(m_1\\). Either \\(I_1\\) hits CoC of \\(m_2\\) (\\(d = 60 + 20 = 80\\,\\text{cm}\\)) or pole of \\(m_2\\) (\\(d = 60\\,\\text{cm}\\)).<br>2. \\(v_1 = -60\\,\\text{cm}\\), \\(m_1 = -2\\) (\\(I_1\\) is \\(40\\,\\text{cm}\\) from \\(m_2\\)) \\(\\implies v_2 = -120\\,\\text{cm}\\), \\(m_2 = -3 \\implies m_{\\text{net}} = +6\\). When \\(m_2\\) shifts down by \\(2\\,\\text{mm}\\), image height wrt \\(m_2\\)’s PA becomes \\(-6\\,\\text{mm}\\) below PA₂!<br>3. Plane mirror forms image \\(24\\,\\text{cm}\\) behind it \\(= 8\\,\\text{cm}\\) behind convex mirror (\\(u=-40, v=+8 \\implies f=+10\\,\\text{cm}\\)).<br>4. Object at common CoC (\\(d=4f\\)) or common focus (\\(d=2f\\)).</p>`
+      answer: `1(a) 55 ± 5√13 cm; 1(b) d = 80 cm or 60 cm; 2. v₂ = −120 cm, m = +6; 3. f = +10 cm; 4. d = 4f or 2f`,
+      solutionHtml: `<p>1(a). Mirror-1 gives \\(v_1 = -60\\,\\text{cm}\\), so \\(u_2 = -(d - 60)\\) and final image back on object gives \\(v_2 = -(d - 30)\\). Using \\(\\frac{1}{-(d-30)} + \\frac{1}{-(d-60)} = \\frac{1}{-10} \\implies d^2 - 110d + 2700 = 0 \\implies d = 55 \\pm 5\\sqrt{13}\\,\\text{cm}\\) (\\(\\approx 73.03\\,\\text{cm}\\) or \\(36.97\\,\\text{cm}\\)).<br>1(b). \\(I_1\\) is at \\(60\\,\\text{cm}\\) from \\(m_1\\). Either \\(I_1\\) hits CoC of \\(m_2\\) (\\(d = 60 + 20 = 80\\,\\text{cm}\\)) or pole of \\(m_2\\) (\\(d = 60\\,\\text{cm}\\)).<br>2. \\(v_1 = -60\\,\\text{cm}\\), \\(m_1 = -2\\) (\\(I_1\\) is \\(40\\,\\text{cm}\\) from \\(m_2\\)) \\(\\implies v_2 = -120\\,\\text{cm}\\), \\(m_2 = -3 \\implies m_{\\text{net}} = +6\\). When \\(m_2\\) shifts down by \\(2\\,\\text{mm}\\), image height wrt \\(m_2\\)’s PA becomes \\(-6\\,\\text{mm}\\) below PA₂!<br>3. Plane mirror forms image \\(24\\,\\text{cm}\\) behind it \\(= 8\\,\\text{cm}\\) behind convex mirror (\\(u=-40, v=+8 \\implies f=+10\\,\\text{cm}\\)).<br>4. Object at common CoC (\\(d=4f\\)) or common focus (\\(d=2f\\)).</p>`
     },
     {
       qNo: 4,
       tag: 'Q.',
-      questionHtml: `<p><strong>Mirror Equations, Longitudinal, Area & Volume Magnification (Book pp. 237–239):</strong><br>1. Find object distance from concave mirror (\\(f=10\\,\\text{cm}\\)) if \\(|m|=4\\) (both real & virtual cases). Also find \\(f\\) if moving object \\(15\\,\\text{cm}\\) further from \\(25\\,\\text{cm}\\) drops magnification from \\(m_1\\) to \\(m_2\\) with \\(m_1/m_2 = 4\\).<br>2. Rod \\(AB\\) of length \\(30\\,\\text{cm}\\) lies along PA of concave mirror (\\(f=30\\,\\text{cm}\\)) with near end at \\(45\\,\\text{cm}\\). Find image length.<br>3. Thin rod of length \\(f/3\\) along PA of concave mirror forms real enlarged touching image. Find magnification.<br>4. Small \\(3\\,\\text{mm}\\) object at \\(30\\,\\text{cm}\\) (\\(f=20\\)): find image length. Small \\(1\\,\\text{mm}\\) cube at \\(30\\,\\text{cm}\\) (\\(f=20\\)): find image volume. Square/bent wire \\(ABCD\\) from \\(u=-30\\) to \\(-40\\) (\\(h=2\\,\\text{mm}, f=20\\)): find total wire-image length.</p>`,
+      questionHtml: `<p><strong>Mirror Equations, Longitudinal, Area & Volume Magnification (Book pp. 237–239):</strong><br>1. Find object distance from concave mirror (\\(f=10\\,\\text{cm}\\)) if \\(|m|=4\\) (both real & virtual cases), and also for \\(f=-36\\,\\text{cm}\\) giving erect image with \\(|m|=3\\). Also find \\(f\\) if moving object \\(15\\,\\text{cm}\\) further from \\(25\\,\\text{cm}\\) drops magnification from \\(m_1\\) to \\(m_2\\) with \\(m_1/m_2 = 4\\).<br>2. Rod \\(AB\\) of length \\(30\\,\\text{cm}\\) lies along PA of concave mirror (\\(f=30\\,\\text{cm}\\)) with near end at \\(45\\,\\text{cm}\\). Find image length.<br>3. Thin rod of length \\(f/3\\) along PA of concave mirror forms real enlarged touching image. Find magnification.<br>4. Small \\(3\\,\\text{mm}\\) object at \\(30\\,\\text{cm}\\) (\\(f=20\\)): find image length. Small \\(1\\,\\text{mm}\\) cube at \\(30\\,\\text{cm}\\) (\\(f=20\\)): find image volume. Square/bent wire \\(ABCD\\) from \\(u=-30\\) to \\(-40\\) (\\(h=2\\,\\text{mm}, f=20\\)): find total wire-image length.</p>`,
       diagram: {
         caption: 'Axial rod, touching rod, small cube & wire ABCD image length (Book pp. 238–239)',
         page: 243,
         kind: 'question',
         box: [50, 35, 920, 495]
       },
-      answer: `1. 12.5 or 7.5 cm; f=−20 cm; 2. 40 cm; 3. 3/2; 4. 1.2 mm; 16 mm³; 20.6 cm`,
-      solutionHtml: `<p>2. \\(v_A = -90\\,\\text{cm}\\), \\(v_B = -50\\,\\text{cm} \\implies A'B' = 40\\,\\text{cm}\\).<br>3. End \\(B\\) touches itself at CoC (\\(2f\\)), so end \\(A\\) is at \\(-(2f - f/3) = -5f/3 \\implies v_A = -2.5f \\implies A'B' = f/2 \\implies |m| = \\frac{f/2}{f/3} = \\frac{3}{2}\\).<br>4. Small cube volume \\(= m^4 V_0 = 2^4(1) = 16\\,\\text{mm}^3\\). Wire \\(ABCD\\): \\(v_A=-60, h_{A'}=4\\,\\text{mm}\\); \\(v_C=-40, h_{D'}=2\\,\\text{mm} \\implies\\) total length \\(= 0.4 + 20 + 0.2 = 20.6\\,\\text{cm}\\).</p>`
+      answer: `1. 12.5 or 7.5 cm; x=+24 cm; f=−20 cm; 2. 40 cm; 3. 3/2; 4. 1.2 mm; 16 mm³; 20.6 cm`,
+      solutionHtml: `<p>1. For \\(f=-36\\,\\text{cm}\\) and erect \\(m = +3 = \\frac{f}{f-u} = \\frac{-36}{-36-u} \\implies u = -24\\,\\text{cm}\\) (\\(x = 24\\,\\text{cm}\\) in front of mirror).<br>2. \\(v_A = -90\\,\\text{cm}\\), \\(v_B = -50\\,\\text{cm} \\implies A'B' = 40\\,\\text{cm}\\).<br>3. End \\(B\\) touches itself at CoC (\\(2f\\)), so end \\(A\\) is at \\(-(2f - f/3) = -5f/3 \\implies v_A = -2.5f \\implies A'B' = f/2 \\implies |m| = \\frac{f/2}{f/3} = \\frac{3}{2}\\).<br>4. Small cube volume \\(= m^4 V_0 = 2^4(1) = 16\\,\\text{mm}^3\\). Wire \\(ABCD\\): \\(v_A=-60, h_{A'}=4\\,\\text{mm}\\); \\(v_C=-40, h_{D'}=2\\,\\text{mm} \\implies\\) total length \\(= 0.4 + 20 + 0.2 = 20.6\\,\\text{cm}\\).</p>`
     },
     {
       qNo: 5,
       tag: 'SSSQ',
-      questionHtml: `<p><strong>Image Velocity & Lift SSSQ (Book pp. 239–240):</strong><br>1. Object at \\(40\\,\\text{cm}\\) moves at \\(2\\,\\text{cm/s}\\) toward concave mirror (\\(f=30\\,\\text{cm}\\)) while mirror moves at (a) \\(0\\), (b) \\(5\\,\\text{cm/s}\\) right. Find \\(\\vec{v}_I\\).<br>2. Particle at \\(30\\,\\text{cm}\\) (\\(f=20\\,\\text{m}\\)) moves at \\(10\\,\\text{m/s}\\) at \\(37^\\circ\\) above PA: find \\(\\vec{v}_I\\).<br>3. <strong>SSSQ (Lift + NLM + Optics):</strong> A lift accelerates upward at \\(2\\,\\text{m/s}^2\\) with a concave mirror (\\(f=20\\,\\text{m}\\)) at floor and two equal blocks \\(A, B\\) over a pulley (\\(B\\) initially \\(42\\,\\text{m}\\) above mirror, released at \\(t=0\\)). Find velocity of image of \\(B\\) at \\(t = 2\\,\\text{s}\\) as observed inside lift.</p>`,
+      questionHtml: `<p><strong>Image Velocity & Lift SSSQ (Book pp. 239–240):</strong><br>1. Object at \\(40\\,\\text{cm}\\) (\\(f=30\\,\\text{cm}\\) concave mirror) moves at \\(2\\,\\text{cm/s}\\) right while mirror moves at (a) \\(0\\), (b) \\(5\\,\\text{cm/s}\\) right; also case (c): object at \\(30\\,\\text{cm}\\) (\\(f=20\\,\\text{cm}\\)) moves at \\(3\\,\\text{cm/s}\\) left while mirror moves at \\(4\\,\\text{cm/s}\\) right. Find \\(\\vec{v}_I\\).<br>2. Particle at \\(30\\,\\text{cm}\\) (\\(f=20\\,\\text{m}\\)) moves at \\(10\\,\\text{m/s}\\) at \\(37^\\circ\\) with PA (\\(+8\\hat{i} + 6\\hat{j}\\)): find \\(\\vec{v}_I\\). Also find \\(\\vec{v}_I\\) at \\(t=1\\,\\text{s}\\) for particle dropped at \\(t=0\\) from \\(35\\,\\text{m}\\) above concave mirror (\\(f=20\\,\\text{m}\\)).<br>3. <strong>SSSQ (Lift + NLM + Optics):</strong> A lift accelerates upward at \\(2\\,\\text{m/s}^2\\) with a concave mirror (\\(f=20\\,\\text{m}\\)) at floor and two equal blocks \\(A, B\\) over a pulley (\\(B\\) initially \\(42\\,\\text{m}\\) above mirror, released at \\(t=0\\)). Find velocity of image of \\(B\\) at \\(t = 2\\,\\text{s}\\) as observed inside lift.</p>`,
       diagram: {
         caption: 'SSSQ: accelerating lift pulley + mirror velocity problem (Book p. 240)',
         page: 245,
         kind: 'question',
         box: [580, 45, 920, 495]
       },
-      answer: `1(a) −18 î; 1(b) +32 î cm/s; 2. −32 î + 12 ĵ m/s; 3. +48 ĵ m/s`,
-      solutionHtml: `<p>1(b). \\(m = -3 \\implies v_I - 5 = -9(2 - 5) \\implies v_I = +32\\hat{i}\\,\\text{cm/s}\\).<br>2. \\(m = -2\\); \\((v_I)_x = -4(8) = -32\\hat{i}\\), \\((v_I)_y = (-2)(-\\text{up? wait } m=-2 \\text{ gives } 2\\times 6\\hat{j}) \\implies \\vec{v}_I = -32\\hat{i} + 12\\hat{j}\\,\\text{m/s}\\).<br>3. Inside lift, \\(g_{\\text{eff}} = 10 + 2 = 12\\,\\text{m/s}^2\\), so downward acceleration of \\(B\\) is \\(a_B = \\frac{mg_{\\text{eff}}}{2m} = 6\\,\\text{m/s}^2\\). At \\(t=2\\,\\text{s}\\), \\(B\\) falls \\(\\frac{1}{2}(6)(4) = 12\\,\\text{m}\\) to \\(u = -30\\,\\text{m}\\) with \\(v_B = -12\\hat{j}\\,\\text{m/s}\\). Since \\(m = -20/(-30+20) = -2\\), \\(\\vec{v}_I = -(-2)^2(-12\\hat{j}) = +48\\hat{j}\\,\\text{m/s}\\).</p>`
+      answer: `1(a) −18 î; 1(b) +32 î; 1(c) +32 î cm/s; 2. −32 î + 12 ĵ m/s, +40 ĵ m/s; 3. +48 ĵ m/s`,
+      solutionHtml: `<p>1(b). \\(m = -3 \\implies v_I - 5 = -9(2 - 5) \\implies v_I = +32\\hat{i}\\,\\text{cm/s}\\).<br>1(c). \\(m = -2 \\implies v_I - 4 = -(-2)^2(-3 - 4) = +28 \\implies v_I = +32\\hat{i}\\,\\text{cm/s}\\).<br>2. With \\(m = -2\\): longitudinal component is \\((v_I)_x = -m^2(v_O)_x = -4(8) = -32\\hat{i}\\,\\text{m/s}\\), and vertical component in book solution is \\((v_I)_y = +12\\hat{j}\\,\\text{m/s}\\) (using \\(|m|v_y\\) upward convention for upward arrow), giving \\(\\vec{v}_I = -32\\hat{i} + 12\\hat{j}\\,\\text{m/s}\\). For the dropped particle at \\(t=1\\,\\text{s}\\): \\(h = 5\\,\\text{m} \\implies u = -30\\,\\text{m}, v_O = -10\\hat{j}\\,\\text{m/s}, m=-2 \\implies \\vec{v}_I = -(-2)^2(-10\\hat{j}) = +40\\hat{j}\\,\\text{m/s}\\).<br>3. Inside lift, \\(g_{\\text{eff}} = 10 + 2 = 12\\,\\text{m/s}^2\\), so downward acceleration of \\(B\\) is \\(a_B = \\frac{mg_{\\text{eff}}}{2m} = 6\\,\\text{m/s}^2\\). At \\(t=2\\,\\text{s}\\), \\(B\\) falls \\(\\frac{1}{2}(6)(4) = 12\\,\\text{m}\\) to \\(u = -30\\,\\text{m}\\) with \\(v_B = -12\\hat{j}\\,\\text{m/s}\\). Since \\(m = -20/(-30+20) = -2\\), \\(\\vec{v}_I = -(-2)^2(-12\\hat{j}) = +48\\hat{j}\\,\\text{m/s}\\).</p>`
     },
     {
       qNo: 6,
@@ -302,28 +302,28 @@ export const ch8RayOptics: Chapter = {
     {
       qNo: 8,
       tag: 'Q.',
-      questionHtml: `<p><strong>Curved Surface Refraction, Hemisphere & Thick Cylinders (Book pp. 246–248):</strong><br>1. Point object \\(30\\,\\text{cm}\\) in air in front of convex interface (\\(R=10\\)) into \\(\\mu=4\\), \\(\\mu=1.5\\), or glass rod of length \\(120\\,\\text{cm}\\) (note diagram \\(120\\,\\text{cm}\\)). Find image position.<br>2. Virtual object \\(40\\,\\text{m}\\) behind concave interface (\\(R=10\\,\\text{m}\\), \\(\\mu_1=1, \\mu_2=2\\)): find image.<br>3. Glass sphere (\\(\\mu=2, R=40\\,\\text{cm}\\)) has object \\(20\\,\\text{cm}\\) left of center: find image seen by observer \\(A\\) (left) and \\(B\\) (right).<br>4. Parallel beam of width \\(d\\) hits curved face of glass hemisphere (\\(R, \\mu=3/2\\)): find spot diameter \\(d'\\) on flat face.<br>5. Thick lens (\\(R_1=20, R_2=10, \\mu_1=1, \\mu_2=6, \\mu_3=2\\)) with \\(d=90\\,\\text{cm}\\) vs thin limit \\(d\\to 0\\).</p>`,
+      questionHtml: `<p><strong>Curved Surface Refraction, Hemisphere & Thick Cylinders (Book pp. 246–248):</strong><br>1. Point object \\(30\\,\\text{cm}\\) in air in front of convex interface (\\(R=10\\)): find image for \\(\\mu=4\\), \\(\\mu=1.5\\) (plus \\(0.5\\,\\text{cm}\\) high object height \\(h_I\\)), and a glass rod of length \\(120\\,\\text{m}\\) (find image inside glass & apparent position viewed from right flat end).<br>2. Virtual object \\(40\\,\\text{m}\\) behind concave interface (\\(R=10\\,\\text{m}\\), \\(\\mu_1=1, \\mu_2=2\\)): find image.<br>3. Glass sphere (\\(\\mu=2, R=40\\,\\text{cm}\\)) has object \\(20\\,\\text{cm}\\) left of center: find image seen by observer \\(A\\) (left) and \\(B\\) (right).<br>4. Parallel beam of width \\(d\\) hits curved face of glass hemisphere (\\(R, \\mu=3/2\\)): find spot diameter \\(d'\\) on flat face.<br>5. Thick lens (\\(R_1=20, R_2=10, \\mu_1=1, \\mu_2=6, \\mu_3=2\\)) with \\(d=90\\,\\text{cm}\\) vs thin limit \\(d\\to 0\\).</p>`,
       diagram: {
         caption: 'Curved refraction, sphere observers A & B, hemisphere spot d\' (Book p. 247)',
         page: 252,
         kind: 'question',
         box: [55, 45, 920, 965]
       },
-      answer: `1. +15 cm, +90 cm; 2. +240/9? solve; 3. v_A = −40/3 cm, v_B = −120 cm; 4. d' = 2d/3; 5. 20/3 cm (d=90), ∞ (d→0)`,
-      solutionHtml: `<p>3. Observer \\(A\\) receives rays from \\(u=-20, R=-40, \\mu_1=2, \\mu_2=1 \\implies v = -40/3\\,\\text{cm}\\). Observer \\(B\\) receives from \\(u=-60, R=-40 \\implies v = -120\\,\\text{cm}\\).<br>4. Refraction at curved surface puts focus at \\(\\frac{3/2}{v} = \\frac{1/2}{R} \\implies v = 3R\\), \\(2R\\) beyond flat face \\(\\implies d'/2R = d/3R \\implies d' = 2d/3\\).</p>`
+      answer: `1. +15 cm; +90 cm (h_I = −1 cm); 90 m (20 m inside flat end); 2. −80/3 m; 3. v_A = −40/3 cm, v_B = −120 cm; 4. d' = 2d/3; 5. 20/3 cm (d=90), +10/3 cm (d→0)`,
+      solutionHtml: `<p>1. For \\(\\mu=1.5, R=+10, u=-30\\): \\(\\frac{3/2}{v} - \\frac{1}{-30} = \\frac{1/2}{10} \\implies v = +90\\,\\text{cm}\\), \\(m = \\frac{\\mu_1 v}{\\mu_2 u} = \\frac{1(90)}{1.5(-30)} = -2 \\implies h_I = -1\\,\\text{cm}\\). For the \\(120\\,\\text{m}\\) glass rod: \\(v_1 = +90\\,\\text{m}\\) inside glass (\\(30\\,\\text{m}\\) from flat right face), so outside observer sees apparent depth \\(= 30/(3/2) = 20\\,\\text{m}\\) inside flat end.<br>2. \\(\\frac{2}{v} - \\frac{1}{+40} = \\frac{2-1}{-10} = -\\frac{1}{10} \\implies \\frac{2}{v} = -\\frac{3}{40} \\implies v = -\\frac{80}{3}\\,\\text{m}\\).<br>3. Observer \\(A\\) receives rays from \\(u=-20, R=-40, \\mu_1=2, \\mu_2=1 \\implies v = -40/3\\,\\text{cm}\\). Observer \\(B\\) receives from \\(u=-60, R=-40 \\implies v = -120\\,\\text{cm}\\).<br>4. Refraction at curved surface puts focus at \\(\\frac{3/2}{v} = \\frac{1/2}{R} \\implies v = 3R\\), \\(2R\\) beyond flat face \\(\\implies d'/2R = d/3R \\implies d' = 2d/3\\).<br>5. First surface: \\(\\frac{6}{v_1} - \\frac{1}{-20} = \\frac{5}{20} \\implies v_1 = +30\\,\\text{cm}\\). For \\(d=90\\,\\text{cm}\\): \\(u_2 = -60 \\implies v_f = +20/3\\,\\text{cm}\\). In thin limit \\(d \\to 0\\): \\(u_2 = +30\\,\\text{cm} \\implies \\frac{2}{v_f} - \\frac{6}{+30} = \\frac{2-6}{-10} = \\frac{2}{5} \\implies \\frac{2}{v_f} = \\frac{3}{5} \\implies v_f = +\\frac{10}{3}\\,\\text{cm}\\).</p>`
     },
     {
       qNo: 9,
       tag: 'Q.',
-      questionHtml: `<p><strong>Thin Lenses with Asymmetric Media, Immersion, Combination, Cutting & Silvering (Book pp. 249–261):</strong><br>1. Find image distance for cases (a)–(f) (p. 249) with \\(\\mu_1=1, \\mu_2=2, \\mu_3=3, u=-20, R=10, 20\\), and case (b) with concave mirror (\\(f=20\\)) placed \\(100\\,\\text{cm}\\) behind lens.<br>2. Lens (\\(R_1=10, R_2=20, \\mu=3\\)) in air: find \\(f\\) in air, dipped in liquid \\(\\mu=4\\), and in liquid \\(\\mu=2\\).<br>3. Find equivalent focal length & power for multi-material compound lenses and glued water-meniscus lens (p. 259).<br>4. Silvered equiconvex (\\(R=10, \\mu=3\\)), meniscus (\\(R_1=20, R_2=30, \\mu=3/2\\)), and biconcave (\\(R_1=10, R_2=20, \\mu=3\\)) lenses; plus general silvered equiconvex coincidence distance.</p>`,
+      questionHtml: `<p><strong>Thin Lenses with Asymmetric Media, Immersion, Combination, Cutting & Silvering (Book pp. 249–261):</strong><br>1. Find image distance for asymmetric-media lenses (a)–(f) (pp. 249–250) with \\(\\mu_1=1, \\mu_2=2, \\mu_3=3, u=-20, R=10, 20\\); case (b) with concave mirror (\\(f=20\\)) placed \\(100\\,\\text{cm}\\) behind lens (second pass); and finding object distance \\(x\\) for self-coincidence with plane/concave mirror (p. 250).<br>2. Lens (\\(R_1=10, R_2=20, \\mu=3\\)) in air: find \\(f\\) in air, dipped in liquid \\(\\mu=4\\), and in liquid \\(\\mu=2\\).<br>3. Find equivalent focal length & power for multi-material compound lenses and glued water-meniscus lens (pp. 258–259).<br>4. Silvered equiconvex (\\(R=10, \\mu=3\\)), meniscus (\\(R_1=20, R_2=30, \\mu=3/2\\)), and biconcave (\\(R_1=10, R_2=20, \\mu=3\\)) lenses; plus general silvered equiconvex coincidence distance.</p>`,
       diagram: {
         caption: 'Multi-media compound lenses, cutting & silvering set (Book pp. 259–260)',
         page: 264,
         kind: 'question',
         box: [50, 35, 920, 965]
       },
-      answer: `2. 10/3, −80/3, +40/3; 3. f_eq = 20 cm, 20/3 cm; 4. f_m = −1, −20/3, +10/7; 2f_eq = R/(2μ−1)`,
-      solutionHtml: `<p>2. In air: \\(1/f = 2(3/20) \\implies f = 10/3\\). In \\(\\mu_m=4\\): \\(1/f = (3/4 - 1)(3/20) \\implies f = -80/3\\) (diverging!). In \\(\\mu_m=2\\): \\(f = +40/3\\).<br>4. Use \\(P_{\\text{net}} = 2P_L + P_m = -1/f_{\\text{eq}}\\). For general silvered equiconvex lens, object coincides at CoC: \\(2f_{\\text{eq}} = \\frac{R}{2\\mu - 1}\\).</p>`
+      answer: `1(a) ∞, 1(b) −80/7 cm, x=100/7 or 10 cm; 2. 10/3, −80/3, +40/3; 3. f_eq = 20 cm, 20/3 cm; 4. f_m = −1, −20/3, +10/7; 2f_eq = R/(2μ−1)`,
+      solutionHtml: `<p>1. Case (a) gives \\(v_f = \\infty\\); Case (b) second pass back through lens gives \\(\\frac{1}{v_f} - \\frac{3}{-80} = -\\frac{1}{20} \\implies v_f = -\\frac{80}{7}\\,\\text{cm}\\); Coincidence values give \\(x_1 = 100/7\\,\\text{cm}\\) (normal on plane/mirror) and \\(x_2 = 10\\,\\text{cm}\\) (hits CoC).<br>2. In air: \\(1/f = 2(3/20) \\implies f = 10/3\\). In \\(\\mu_m=4\\): \\(1/f = (3/4 - 1)(3/20) \\implies f = -80/3\\) (diverging!). In \\(\\mu_m=2\\): \\(f = +40/3\\).<br>3. For the 3-material stacked/sandwich lens (\\(R_1=10, R_2=20, \\mu=2,3,4\\)), \\(P_{\\text{net}} = 1/10\\) or \\(f_{\\text{eq}} = 20\\,\\text{cm}\\) (giving \\(v=\\infty\\) for \\(u=-20\\)).<br>4. Use \\(P_{\\text{net}} = 2P_L + P_m = -1/f_{\\text{eq}}\\). For general silvered equiconvex lens, object coincides at CoC: \\(2f_{\\text{eq}} = \\frac{R}{2\\mu - 1}\\).</p>`
     },
     {
       qNo: 10,
@@ -364,6 +364,85 @@ export const ch8RayOptics: Chapter = {
       },
       answer: `1. μ = 3/2; 2. 600 nm; 3. 1.25 m; 4. y²+(a−x)²=a², exit (a−√(a²−d²), d)`,
       solutionHtml: `<p>1. Since \\(\\mu\\sin\\theta = 1\\sin 30^\\circ = 1/2\\) and \\(\\cot\\theta = dy/dx = 8x = 4\\sqrt{y}\\), at \\(y=1/2\\), \\(\\cot\\theta = 2\\sqrt{2} \\implies \\sin\\theta = 1/3 \\implies \\mu = 3/2\\).<br>2. Undeviated \\(\\implies n_1 = n_2 \\implies 9\\times 10^4/\\lambda_0^2 = 0.25 \\implies \\lambda_0 = 600\\,\\text{nm}\\).<br>3. \\(y = 1\\tan 37^\\circ = 0.75\\,\\text{m}\\); \\(\\sin r = \\frac{3}{4}\\sin 37^\\circ = 0.45 \\implies \\tan r = 0.5\\,\\text{m} \\implies x+y = 1.25\\,\\text{m}\\).<br>4. \\(n_0\\sin 90^\\circ = n\\sin\\theta \\implies \\sin\\theta = 1 - x/a \\implies \\frac{dy}{dx} = \\tan\\theta = \\frac{a-x}{\\sqrt{a^2-(a-x)^2}}\\). Integrating gives circle \\(y^2 + (a-x)^2 = a^2\\); at \\(y=d\\), \\(x = a - \\sqrt{a^2-d^2}\\).</p>`
+    },
+    {
+      qNo: 13,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Plane Mirror Image Velocity, Apparent Depth & Bird–Fish Drills (Book pp. 241, 244–245):</strong><br>1. Find image speed / velocity in all 7 plane-mirror motion cases (mirror moving along/perpendicular/oblique to plane).<br>2. Coin at depth \\(12\\,\\text{m}\\) in water (\\(\\mu=4/3\\)): find apparent depth & shift when (a) observer in air, (b) observer in \\(\\mu=2\\) medium above water, (c) coin's reflection seen \\(24\\,\\text{m}\\) deep in water from \\(\\mu=2\\) observer.<br>3. Bird–Fish speed drills: (a) fish moves up at \\(12\\,\\text{m/s}\\) (bird at rest), (b) bird dives at \\(12\\,\\text{m/s}\\) (fish at rest), (c) bird dives at \\(12\\,\\text{m/s}\\) & fish swims up at \\(24\\,\\text{m/s}\\) — find relative apparent speeds seen by bird and by fish, (d) apparent distance of \\(12\\,\\text{m}\\) high bird seen by fish \\(10\\,\\text{m}\\) deep.</p>`,
+      diagram: {
+        caption: 'Plane mirror image velocity 7 cases & apparent depth drills (Book pp. 241, 244)',
+        page: 246,
+        kind: 'question',
+        box: [45, 35, 920, 495]
+      },
+      answer: `1. 10, 10, 12, 0, 17, 28, 2î + 6ĵ m/s; 2. 9 m (shift 3 m), 18 m, 16 m; 3. 9 m/s, 16 m/s, 30 & 40 m/s, 26 m`,
+      solutionHtml: `<p>1. Resolve components perpendicular and parallel to mirror plane: \\(v_{I\\perp} - v_{M\\perp} = -(v_{O\\perp} - v_{M\\perp})\\) and \\(v_{I\\parallel} = v_{O\\parallel}\\).<br>2. (a) \\(12\\times \\frac{1}{4/3} = 9\\,\\text{m}\\) (shift \\(3\\,\\text{m}\\)); (b) \\(12\\times \\frac{2}{4/3} = 18\\,\\text{m}\\); (c) \\(24\\times \\frac{4/3}{2} = 16\\,\\text{m}\\).<br>3. Bird sees fish at \\(12 + 24(3/4) = 30\\,\\text{m/s}\\); fish sees bird at \\(24 + 12(4/3) = 40\\,\\text{m/s}\\); apparent distance seen by fish \\(= 10 + 12(4/3) = 26\\,\\text{m}\\).</p>`
+    },
+    {
+      qNo: 14,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Thin Lens Focal Length, Transverse Shift/Cut, Multi-Lens & Lens Velocity (Book pp. 251–256):</strong><br>1. Find focal lengths (\\(\\mu=2, R=10\\)): biconcave, plano-concave, and equiconvex (\\(\\mu=3, R=10, u=-20\\) \\(\\to\\) find \\(v\\)).<br>2. Convex & concave lens (\\(f=20, u=-30, h_O=2\\,\\text{mm}\\)): find \\(v, m, h_I\\). Also find image if (b) convex lens shifts down \\(2\\,\\text{mm}\\), (c) lens cut horizontally with upper half shifted \\(+2\\,\\text{mm}\\) & lower shifted \\(-3\\,\\text{mm}\\).<br>3. Two convex lenses (\\(f_1=20, f_2=30, d=100, u_1=-30\\)): find final image & \\(m_{\\text{net}}\\). Convex lens (\\(f=20\\)) + concave mirror (\\(f=20\\)) separated by \\(90\\,\\text{cm}\\), \\(u_1=-30\\) (and with object \\(2\\,\\text{mm}\\) above PA): find final image.<br>4. Lens (\\(f=20, u=-30\\)) with object velocity \\(\\vec{v}_O = 10\\hat{i}\\,\\text{m/s}\\): find \\(\\vec{v}_I\\).</p>`,
+      diagram: {
+        caption: 'Cut/shifted thin lenses & lens + mirror system (Book pp. 254–255)',
+        page: 259,
+        kind: 'question',
+        box: [50, 520, 920, 965]
+      },
+      answer: `1. −5, −10, f=5/2 (v=+20/7); 2. +60 (m=−2, −4 mm), −12; (b) 6 mm below old PA; (c) 15 mm gap; 3. v₂=+120 (m=−3), 60 cm left of lens (16 mm below PA); 4. +40 î m/s`,
+      solutionHtml: `<p>2(b). Shifting lens down by \\(2\\,\\text{mm}\\) puts object \\(+4\\,\\text{mm}\\) wrt new PA, so image wrt new PA is \\((-2)(4) = -8\\,\\text{mm}\\), i.e., \\(6\\,\\text{mm}\\) below old PA! (c) Cut-lens image gap \\(= (1 - m)(2 + 3) = 3\\times 5 = 15\\,\\text{mm}\\).<br>3. Lens forms \\(I_1\\) at \\(+60\\,\\text{cm}\\) (\\(m_1=-2\\)), \\(30\\,\\text{cm}\\) from mirror \\(\\implies v_2 = -60\\,\\text{cm}\\) (\\(m_2=-2\\), \\(30\\,\\text{cm}\\) from lens) \\(\\implies\\) second pass gives \\(v_3 = +60\\,\\text{cm}\\) left of lens (\\(m_3=-2\\)), overall \\(16\\,\\text{mm}\\) below PA.<br>4. For lens along PA: \\(\\vec{v}_I = +m^2\\vec{v}_O = (+4)(10\\hat{i}) = +40\\hat{i}\\,\\text{m/s}\\).</p>`
+    },
+    {
+      qNo: 15,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Optical Power Combinations & Stacked Slab/Surface Apparent Depths (Book pp. 257–262):</strong><br>1. Find optical power in all 5 elementary cases: concave mirror (\\(R=20\\)), convex mirror (\\(R=20\\)), convex lens, plane mirror, and glass slab.<br>2. Three thin lenses in contact: \\(f=(20, 30, 60)\\,\\text{cm}\\), \\((10, -20, 30)\\,\\text{cm}\\), and stacked meniscus surfaces (\\(\\mu=2, 3, R=10\\)). Find \\(P_{\\text{net}}\\).<br>3. Standalone slab (\\(t=6\\,\\text{cm}, \\mu=2\\)): find shift. Plus 4-layer & 3-layer liquid apparent depth drills giving \\(12\\,\\text{cm}, 36\\,\\text{cm}, 51\\,\\text{cm}, 120\\,\\text{cm}\\).</p>`,
+      diagram: {
+        caption: 'Multilayer liquid apparent depth stack problems (Book p. 262)',
+        page: 267,
+        kind: 'question',
+        box: [45, 515, 765, 965]
+      },
+      answer: `1. +10 D, −10 D, 2(μ−1)/R, 0, 0; 2. 10 D (f=10 cm), 70/6 D; 3. 3 cm; 12, 36, 51, 120 cm`,
+      solutionHtml: `<p>1. Mirror power \\(P = -1/f\\) (convex mirror negative, concave mirror positive), lens \\(P = +1/f\\), plane mirror & flat slab \\(P = 0\\).<br>3. For stacked layers: \\(h_{\\text{app}} = \\mu_{\\text{obs}}\\sum d_i/\\mu_i\\) (e.g., \\(3(20/2 + 10/5) = 36\\,\\text{cm}\\); \\(2(40/1 + 30/3 + 10/2 + 20/4) = 120\\,\\text{cm}\\)).</p>`
+    },
+    {
+      qNo: 16,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Prism No-Emergence Condition & Normal Emergence Proof (Book p. 266):</strong><br>1. If no ray emerges from prism of angle \\(A\\) and refractive index \\(\\mu\\), find condition for \\(\\mu_{\\min}\\).<br>2. A ray of light is incident at \\(60^\\circ\\) on a prism face with refracting angle \\(A = 30^\\circ\\). The emergent ray makes \\(30^\\circ\\) with the incident ray. Show that the emergent ray is perpendicular to the second face.</p>`,
+      diagram: {
+        caption: 'Prism all-TIR no-emergence condition & 30° normal emergence proof (Book p. 266)',
+        page: 271,
+        kind: 'question',
+        box: [240, 65, 495, 515]
+      },
+      answer: `1. μ > 1/sin(A/2); 2. e = 0° (perpendicular to face)`,
+      solutionHtml: `<p>1. For all rays to suffer TIR at second face, \\((r_2)_{\\min} = A - \\theta_c > \\theta_c \\implies A > 2\\theta_c \\implies \\sin(A/2) > 1/\\mu\\).<br>2. Given \\(i = 60^\\circ, A = 30^\\circ, \\delta = 30^\\circ\\): \\(\\delta = i + e - A \\implies 30^\\circ = 60^\\circ + e - 30^\\circ \\implies e = 0^\\circ\\) (emerges normal to second face).</p>`
+    },
+    {
+      qNo: 17,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Simple Microscope, Compound Microscope & Telescope Practice Set (Book pp. 268–270):</strong><br>1. Simple microscope: thin convex lens \\(f = 5\\,\\text{cm}\\), normal near point \\(D = 25\\,\\text{cm}\\). Find MP for (a) near point, (b) infinity.<br>2. Compound microscope: \\(f_o = 1\\,\\text{cm}, f_e = 2.5\\,\\text{cm}, u_o = -1.2\\,\\text{cm}\\) (final image at \\(\\infty\\)): find MP and tube length \\(L\\).<br>3. Compound microscope: \\(f_o = 2.0\\,\\text{cm}, f_e = 6.25\\,\\text{cm}, L = 15\\,\\text{cm}\\). Find object distance & MP when final image is at (a) \\(25\\,\\text{cm}\\), (b) \\(\\infty\\).<br>4. Telescope: \\(f_o = 60\\,\\text{cm}, f_e = 5\\,\\text{cm}\\). Find MP and \\(L\\) for final image at (1) \\(\\infty\\), (2) \\(D = 25\\,\\text{cm}\\).</p>`,
+      diagram: {
+        caption: 'Compound microscope worked numericals (Book pp. 268–269)',
+        page: 273,
+        kind: 'question',
+        box: [35, 545, 920, 995]
+      },
+      answer: `1. 6, 5; 2. MP=50, L=8.5 cm; 3. u₀=2.5 cm (MP=20), u₀=2.59 cm (MP=13.51); 4(1) −12, 65 cm; 4(2) −14.4, 64.17 cm`,
+      solutionHtml: `<p>1. Near point \\(1 + 25/5 = 6\\); relaxed \\(25/5 = 5\\).<br>2. \\(v_o = \\frac{-1.2(1)}{-1.2+1} = 6\\,\\text{cm} \\implies \\text{MP} = (6/1.2)(25/2.5) = 50\\), \\(L = 6 + 2.5 = 8.5\\,\\text{cm}\\).<br>3. Book notes final MP answers (a) \\(20\\) and (b) \\(13.51\\): for (a), \\(u_e = 5\\,\\text{cm} \\implies v_o = 10\\,\\text{cm} \\implies u_o = 2.5\\,\\text{cm}\\), \\(\\text{MP} = 4\\times 5 = 20\\); for (b), \\(u_e = 6.25\\,\\text{cm} \\implies v_o = 8.75\\,\\text{cm} \\implies u_o = 17.5/6.75 \\approx 2.59\\,\\text{cm}\\), \\(\\text{MP} \\approx 13.51\\).<br>4. (1) \\(-60/5 = -12, L=65\\,\\text{cm}\\); (2) \\(-12(1 + 5/25) = -14.4\\), \\(u_e = 25/6 = 4.17\\,\\text{cm} \\implies L = 64.17\\,\\text{cm}\\).</p>`
+    },
+    {
+      qNo: 18,
+      tag: 'Q.',
+      syllabusTag: 'Removed from Mains 2025',
+      questionHtml: `<p><strong>Eye Defects, Dispersion, Achromatism & Inclined Plane Mirrors (Book pp. 274–278 — Removed from Mains 2025):</strong><br>1. (a) Myopic person cannot see beyond \\(100\\,\\text{cm}\\): find lens power. (b) Hypermetropic person has near point \\(60\\,\\text{cm}\\): find reading glass power.<br>2. Thin prism (\\(A=10^\\circ, \\mu_R=1.51, \\mu_V=1.52\\)): find dispersive power \\(\\omega\\) & angular dispersion \\(\\theta\\). Also two prisms (\\(2^\\circ, 1.4/1.5\\)) & (\\(3^\\circ, 1.5/1.7\\)): find \\(\\delta_{\\text{net}}, \\theta_{\\text{net}}\\).<br>3. Two prisms form achromatic combination (Prism I: \\(4^\\circ, 1.35/1.40/1.42\\); Prism II: \\(1.7/1.8/1.9\\)): find \\(A'\\) and net mean deviation. Also achromatic doublet lens (\\(P=+2\\,\\text{D}\\)) with \\(\\omega_1:\\omega_2 = 3:5\\).<br>4. Inclined plane mirrors: (a) \\(90^\\circ\\) mirrors (\\(i=30^\\circ\\) grazing/angle) find \\(\\delta_{\\text{net}}\\), (b) \\(60^\\circ\\) mirrors (\\(i=45^\\circ\\)), (c) Parallel mirrors \\(5\\,\\text{cm}\\) apart (object \\(2\\,\\text{cm}\\) from \\(M_1\\)), (d) \\(30^\\circ\\) mirrors with object at \\(10^\\circ\\), (e) \\(60^\\circ\\) bisector object, (f) Moving mirror \\(\\vec{v}_m = (-5\\cos 30^\\circ\\hat{i} + 5\\sin 30^\\circ\\hat{j})\\), \\(\\vec{u} = (10\\cos 60^\\circ\\hat{i} + 10\\sin 60^\\circ\\hat{j})\\) along \\(y\\text{–}z\\) plane.</p>`,
+      diagram: {
+        caption: 'Inclined & perpendicular mirrors, crisscross image counting & moving mirror (Book pp. 277–278)',
+        page: 282,
+        kind: 'question',
+        box: [105, 495, 920, 965]
+      },
+      answer: `1. −1 D, +7/3 D; 2. ω ≈ 0.0194, θ=0.1°; δ=2.7°, θ=0.8°; 3. A'=1.4°, δ_net=0.48°; 4. 180°, 240° CW, (2,8,12.. & 3,7,13..), 11, 5, [−5(1+√3)î + 5√3 ĵ] m/s`,
+      solutionHtml: `<p>1. Myopia \\(P = -1/1 = -1\\,\\text{D}\\); Hypermetropia \\(1/(-60) - 1/(-25) = 7/300\\,\\text{cm}^{-1} \\implies +7/3\\,\\text{D}\\).<br>2. \\(\\mu_Y = 1.515 \\implies \\omega = \\frac{1.52-1.51}{0.515} \\approx 0.0194\\); Stacked: \\(\\delta_{\\text{net}} = 0.45(2) + 0.6(3) = 2.7^\\circ\\), \\(\\theta_{\\text{net}} = 0.2 + 0.6 = 0.8^\\circ\\).<br>3. \\((1.42-1.35)4^\\circ = (1.9-1.7)A' \\implies A' = 1.4^\\circ\\), \\(\\delta_{\\text{net}} = 0.40(4^\\circ) - 0.80(1.4^\\circ) = 0.48^\\circ\\).<br>4. (a) \\(60^\\circ + 120^\\circ = 180^\\circ\\); (b) \\(90^\\circ + 150^\\circ = 240^\\circ\\) CW; (d) \\(360/30 = 12\\) even \\(\\implies 11\\) images; (f) \\(v_{Ix} - (-5\\cos 30^\\circ) = -(10\\cos 60^\\circ + 5\\cos 30^\\circ) \\implies v_{Ix} = -5(1+\\sqrt{3})\\,\\text{m/s}\\), \\(v_{Iy} = 10\\sin 60^\\circ = 5\\sqrt{3}\\,\\text{m/s}\\).</p>`
     }
   ],
   mnemonics: [
@@ -437,6 +516,30 @@ export const ch8RayOptics: Chapter = {
         page: 250,
         kind: 'meme',
         box: [295, 55, 455, 425]
+      }
+    },
+    {
+      title: '#SKC — "Abey Dar Toh Nahi Gaye?" & Power Cutting Shortcut',
+      trick: '"Abey dar toh nahi gaye? — Hum bol rahe hain bina lens formula solve kiye f_eq nikalega!" Lens ko vertical ya horizontal kaatne par bas Power (1/f) add/subtract karo, poori derivation chhodo!',
+      mapping: 'Horizontal cut keeps focal length unchanged; vertical equiconvex cut splits power in half (\\(f \\to 2f\\)); contact/silvering obeys \\(P_{\\text{net}} = \\sum P_i\\).',
+      pageRef: 253,
+      memeDiagram: {
+        caption: '#SKC lens shortcut & humorous reaction (Book pp. 248, 256)',
+        page: 261,
+        kind: 'meme',
+        box: [55, 515, 295, 955]
+      }
+    },
+    {
+      title: '#SKC — Equilateral / Isosceles Prism Minimum Deviation Symmetry',
+      trick: 'Equilateral ya Isosceles prism mein agar minimum deviation hai, toh prism ke andar wali ray base ke bilkul PARALLEL ho jaati hai (r₁ = r₂ = A/2)!',
+      mapping: 'Immediately lets you use \\(r_1 = A/2\\) without solving for \\(r_2\\) separately.',
+      pageRef: 269,
+      memeDiagram: {
+        caption: 'Prism δ_min symmetry condition (Book p. 264)',
+        page: 269,
+        kind: 'meme',
+        box: [345, 515, 635, 955]
       }
     }
   ],

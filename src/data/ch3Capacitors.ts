@@ -275,8 +275,8 @@ export const ch3Capacitors: Chapter = {
       questionHtml: `<p><strong>Switch Closing Charge Flow (Book p. 122 right):</strong> Capacitor \\(C = 3\\,\\text{F}\\) (top-left switch to \\(10\\,\\text{V}\\)) and \\(C = 6\\,\\text{F}\\) are initially connected in series with a \\(20\\,\\text{V}\\) battery on the right. Find charge flowing through the switch when it is closed.</p>`,
       answer: '30 C',
       solutionHtml: `
-        <p>Before switch closes: \\(3\\,\\text{F}\\) and \\(6\\,\\text{F}\\) in series across \\(20\\,\\text{V}\\) hold \\(q_i = 2\\times 20 = 40\\,\\text{C}\\).</p>
-        <p>After switch closes (bottom wire \\(0\\,\\text{V}\\)): \\(3\\,\\text{F}\\) sits at \\(10\\,\\text{V}\\) (\\(30\\,\\text{C}\\)) and \\(6\\,\\text{F}\\) bridges \\(10\\,\\text{V}\\) to \\(20\\,\\text{V}\\) (\\(60\\,\\text{C}\\) with left plate \\(-60\\,\\text{C}\\)). Charge at the central upper junction changes from \\(0\\) to \\((-30\\text{? wait: } +30 - 60 = -30\\,\\text{C})\\), so \\(30\\,\\text{C}\\) flows through the switch.</p>
+        <p>Before switch closes: \\(3\\,\\text{F}\\) and \\(6\\,\\text{F}\\) in series across \\(20\\,\\text{V}\\) hold \\(40\\,\\text{C}\\) each, so total charge at the central upper junction is \\(+40 - 40 = 0\\,\\text{C}\\).</p>
+        <p>After switch closes (bottom wire \\(0\\,\\text{V}\\)): left and central upper nodes sit at \\(10\\,\\text{V}\\), so \\(3\\,\\text{F}\\) holds \\(+30\\,\\text{C}\\) on top while \\(6\\,\\text{F}\\) (bridging \\(10\\,\\text{V}\\) to \\(20\\,\\text{V}\\)) holds \\(-60\\,\\text{C}\\) on its left plate. Net charge on that junction becomes \\(+30 - 60 = -30\\,\\text{C}\\), so \\(30\\,\\text{C}\\) flows through the switch.</p>
       `
     },
     {
@@ -448,6 +448,105 @@ export const ch3Capacitors: Chapter = {
       solutionHtml: `
         <p>Short all batteries to plain wires and compute \\(R_{\\text{eq}}\\) across capacitor terminals: \\((6\\parallel 3) = 2\\,\\Omega\\) in series with \\(2\\,\\Omega\\) gives \\(R_{\\text{eq}} = 4\\,\\Omega\\), hence \\(\\tau = 4 \\times 2 = 8\\,\\text{s}\\).</p>
       `
+    },
+    {
+      qNo: 25,
+      tag: 'Circuit',
+      questionHtml: `<p><strong>Multi-Branch Capacitor Potential Drill (Book p. 102):</strong> Find charge on every capacitor in all four circuits on p. 102: (1) \\(C=2, 3\\) with \\(20\\,\\text{V}, 10\\,\\text{V}\\); (2) \\(C=2,3,4\\) with \\(10\\,\\text{V}, 20\\,\\text{V}\\); (3) Triangle \\(2\\,\\text{F}, 2\\,\\text{F}\\) with \\(10\\,\\text{V}, 20\\,\\text{V}, 50\\,\\text{V}\\); (4) 4-branch \\(2\\,\\text{F}\\) with \\(80\\,\\text{V}\\) and \\((20, 30, 40, 50\\,\\text{V})\\).</p>`,
+      diagram: {
+        caption: 'Book p. 102 — All 4 multi-branch capacitor circuits',
+        page: 109,
+        box: [195, 25, 920, 975]
+      },
+      answer: '(1) 40C, 30C; (2) 60C, 60C, 80C; (3) 120C, 100C; (4) 120C, 100C, 80C, 60C',
+      solutionHtml: `
+        <p>Assign \\(0\\,\\text{V}\\) at the bottom wire and propagate potentials across all batteries. Compute \\(Q = C\\Delta V\\) across each branch with \\(+Q\\) facing the higher-potential terminal.</p>
+      `
+    },
+    {
+      qNo: 26,
+      tag: 'Circuit',
+      questionHtml: `<p><strong>Nodal Junction Law Set — One & Two Variables (Book pp. 103–104):</strong> Find node potential \\(x\\) (and \\(y\\)) and capacitor charges for: (a) p. 103 top 4-branch \\(2\\,\\text{F}\\) & triangle \\((1\\,\\text{F}, 2\\,\\text{F}, 3\\,\\text{F})\\); (b) p. 103 bottom 3-branch \\(1\\,\\text{F}, 2\\,\\text{F}, 3\\,\\text{F}\\) with \\(10, 20, 30\\,\\text{V}\\); (c) p. 104 top two-node \\((x, y)\\) network \\(1\\dots 5\\,\\text{F}\\).</p>`,
+      diagram: {
+        caption: 'Book p. 103 — Multi-branch nodal & triangle capacitor circuits',
+        page: 110,
+        box: [65, 25, 360, 965]
+      },
+      answer: '(a) q₁=60, q₂=120, q₃=100, q₄=20; triangle 0, 4, 21 C; (b) x = 70/3 V; (c) 6x−3y=40, −3x+12y=470',
+      solutionHtml: `
+        <p>Write charge conservation \\(\\sum C_i(x - V_i) = 0\\) at each isolated junction node \\(x\\) (and \\(y\\)).</p>
+      `
+    },
+    {
+      qNo: 27,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Charge Redistribution Complete Set (Book pp. 107–109):</strong> (a) \\(C_1=2\\,\\text{F}\\,(10\\,\\text{V})\\) connected to \\(C_2=8\\,\\text{F}\\,(20\\,\\text{V})\\) same polarity; (b) \\(C=2\\,(+20\\,\\text{C})\\) & \\(C=4\\,(+100\\,\\text{C})\\); (c) \\(4\\,\\text{F}\\,(10\\,\\text{V})\\) connected to uncharged \\(4\\,\\text{F}\\); (d) \\(C\\,(V)\\) connected to uncharged \\(2C\\).</p>`,
+      diagram: {
+        caption: 'Book p. 108 — Charge redistribution 4-problem set',
+        page: 115,
+        box: [65, 25, 920, 975]
+      },
+      answer: '(a) V_c = 18 V, Heat = 80 J; (b) q₁ = 80 C, q₂ = 40 C, Heat = 150 J; (c) V_c = 5 V, Heat = 100 J; (d) V/3, ΔU = CV²/3',
+      solutionHtml: `
+        <p>Conserve isolated loop charge \\(q_1 + q_2 = Q_{\\text{initial}}\\) to obtain common potential \\(V_c = \\frac{C_1 V_1 \\pm C_2 V_2}{C_1 + C_2}\\) and heat loss \\(\\frac{1}{2}\\frac{C_1 C_2}{C_1+C_2}(V_1 \\mp V_2)^2\\).</p>
+      `
+    },
+    {
+      qNo: 28,
+      tag: 'Circuit',
+      questionHtml: `<p><strong>Equivalent Capacitance Mixed Ladders & Asymmetric 5-Plate Stack (Book pp. 109–111):</strong> Find \\(C_{AB}\\) for: (a) p. 109 bridge \\((C,C)\\parallel(C/2,C/2)\\); (b) p. 110 top-left \\((2, 3\\parallel 6, 4\\dots)\\) & \\((2,4,1,3,6)\\); (c) p. 110 bottom-right crossed \\(C\\); (d) p. 111 bottom-right asymmetric gaps \\((d, d/2, d/3, d/4)\\) with plates \\((A, x, B, A, B)\\).</p>`,
+      diagram: {
+        caption: 'Book p. 110 — C_eq ladders, bridges & nodal redraws',
+        page: 117,
+        box: [65, 25, 920, 975]
+      },
+      answer: '(a) 3C/4; (b) 9/11 F & 10/3 F; (c) 3C/4; (d) Series via floating plate x: C_eq = (2C/3) + 3C + 4C = 23C/3',
+      solutionHtml: `
+        <p>For the bottom-right 5-plate stack on p. 111 (plates 1=A, 2=x, 3=B, 4=A, 5=B): gaps 1–2 (\\(C\\)) and 2–3 (\\(2C\\)) are in series via floating plate \\(x\\) giving \\(2C/3\\), in parallel with gap 3–4 (\\(3C\\)) and gap 4–5 (\\(4C\\)), giving \\(2C/3 + 3C + 4C = \\frac{23C}{3}\\).</p>
+      `
+    },
+    {
+      qNo: 29,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Mixed Capacitor–Resistor Branch KVL & Parallel RC Branches (Book pp. 115–117):</strong> (a) Find \\(V_A - V_B\\) in the two open mixed KVL branches on p. 115 (top-left). (b) Find battery current \\(i(t)\\) in the 3-branch circuit \\(60\\,\\text{V}\\) feeding \\((10\\,\\Omega+20\\,\\text{F}) \\parallel (20\\,\\Omega+60\\,\\text{F}) \\parallel 30\\,\\Omega\\) (p. 117 top-left).</p>`,
+      diagram: {
+        caption: 'Book p. 115 & 117 — Open KVL branches & 3-branch RC transient',
+        page: 122,
+        box: [130, 25, 395, 455]
+      },
+      answer: '(a) Case 1: 116 V; Case 2: 80 V; (b) i(t) = 2 + 3e^(−t/1200) + 6e^(−t/200) A',
+      solutionHtml: `
+        <p>(a) Track drops/rises carefully from \\(A\\) to \\(B\\): in Case 2, \\(V_A - 15 - 10 - \\frac{30}{6} - 70 + 20 = V_B \\implies V_A - V_B = 80\\,\\text{V}\\).</p>
+        <p>(b) Since all three branches sit independently across \\(60\\,\\text{V}\\), sum individual branch currents directly: \\(2 + 3e^{-t/1200} + 6e^{-t/200}\\).</p>
+      `
+    },
+    {
+      qNo: 30,
+      tag: 'Q.',
+      questionHtml: `<p><strong>Varying Dielectric Parallel Strips & Charged Particle Motion (Book pp. 120–122):</strong> (a) Square plates (side \\(L\\), gap \\(d\\)) filled with dielectric \\(K = A + By\\) parallel to the electric field lines (along plate height \\(y\\)); find \\(C_{AB}\\). (b) A particle \\((+q, m)\\) is projected at speed \\(u\\) at angle \\(\\theta\\) between capacitor plates (Book p. 122 top-left); find range \\(x\\) on the plate under electric field acceleration \\(a_x\\).</p>`,
+      diagram: {
+        caption: 'Book p. 120 — K = A + By parallel strips integration',
+        page: 127,
+        box: [240, 510, 560, 960]
+      },
+      answer: '(a) C_eq = (ε₀L/d)(AL + BL²/2); (b) R = (u cosθ)T + (1/2)(qE/m)T²',
+      solutionHtml: `
+        <p>(a) Horizontal strips of height \\(dy\\) sit in parallel across the same PD: \\(dC = \\frac{L\\,dy\\,\\varepsilon_0(A + By)}{d} \\implies C = \\frac{\\varepsilon_0 L}{d}\\left(AL + \\frac{BL^2}{2}\\right)\\).</p>
+      `
+    },
+    {
+      qNo: 31,
+      tag: 'Q.',
+      questionHtml: `<p><strong>3 μF – 6 μF Switch-to-2×10 V Battery Work & Heat Loss (Book p. 122 Bottom-Left):</strong> Capacitors \\(3\\,\\mu\\text{F}\\) and \\(6\\,\\mu\\text{F}\\) initially carry \\(\\pm 40\\,\\mu\\text{C}\\) in series. Switch in the central vertical branch connects to the junction between two \\(10\\,\\text{V}\\) cells. Find final charges, work done by each battery, and heat loss.</p>`,
+      diagram: {
+        caption: 'Book p. 122 — 3μF / 6μF two-battery switch problem',
+        page: 129,
+        box: [515, 45, 920, 495]
+      },
+      answer: 'Final charges 30 μC & 60 μC; WD_left = −100 μJ, WD_right = +200 μJ; Heat loss = 50 μJ',
+      solutionHtml: `
+        <p>Before switch: \\(40\\,\\mu\\text{C}\\) on each (\\(U_i = \\frac{40^2}{2(3)} + \\frac{40^2}{2(6)} = 400\\,\\mu\\text{J}\\)). After closing switch, \\(3\\,\\mu\\text{F}\\) gets \\(10\\,\\text{V}\\) (\\(30\\,\\mu\\text{C}\\)) and \\(6\\,\\mu\\text{F}\\) gets \\(10\\,\\text{V}\\) (\\(60\\,\\mu\\text{C}\\)), giving \\(U_f = 450\\,\\mu\\text{J}\\). Since \\(10\\,\\mu\\text{C}\\) enters \\(+\\) of left cell and \\(20\\,\\mu\\text{C}\\) leaves \\(+\\) of right cell, \\(W_{\\text{bat}} = -100 + 200 = +100\\,\\mu\\text{J}\\), so Heat \\(= 400 + 100 - 450 = 50\\,\\mu\\text{J}\\).</p>
+      `
     }
   ],
   mnemonics: [
@@ -557,6 +656,30 @@ export const ch3Capacitors: Chapter = {
         page: 130,
         kind: 'meme',
         box: [275, 508, 395, 708]
+      }
+    },
+    {
+      title: 'Chapter 3 Prerequisite & Equivalent Capacitance Strategy (Book pp. 99, 102, 109–110)',
+      trick: '“Is chapter ko padhne se pehle Electrostatics mein conductor plates aur Current Electricity revise karo! C_eq bilkul CE ke R_eq jaisa nikalta hai — bas series-parallel results ulte hain. Aur jahaan phanso wahaan x ko yaad karke uski darawani surat sudhar lo (naya clean diagram banao)!”',
+      mapping: 'Redraw tangled capacitor networks around labelled nodal potentials x, y before applying series/parallel reduction.',
+      pageRef: 110,
+      memeDiagram: {
+        caption: 'Book p. 110 — Nodal redraw meme ("Naya circuit diagram banao")',
+        page: 117,
+        kind: 'meme',
+        box: [410, 565, 495, 955]
+      }
+    },
+    {
+      title: 'HCV Practice Cue & Final Set Alert (Book pp. 116, 119)',
+      trick: '“Abe aur kitna sub-part loge, ab HCV ke question try kar sakte ho! Aur aakhiri ke saare attached RC aur dielectric questions bilkul end tak solve karke jaana!”',
+      mapping: 'Once you master the 13 RC charging quantities (a)–(m) and dielectric slab mechanics, solve full mixed switch-and-dielectric problems.',
+      pageRef: 119,
+      memeDiagram: {
+        caption: 'Book p. 119 — "Achhe se laga lena till the last" Saleem Sir box',
+        page: 126,
+        kind: 'meme',
+        box: [55, 480, 175, 915]
       }
     }
   ],
