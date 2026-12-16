@@ -1,0 +1,6 @@
+{
+  "name": "Digital Book Studio",
+  "description": "A digital book studio for reading and managing PDF books.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
