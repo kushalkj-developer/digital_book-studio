@@ -22,7 +22,6 @@ export const INITIAL_BOOKS: Book[] = [
     subtitle: 'All 11 Chapters · Complete Theory, SSSQ & #SKC Boxes',
     totalPages: 346,
     pdfAssetKey: 'skc-physics-12',
-    bundledPdfUrl: '/assets/aistudio/Skc_12_compressed_750359a2.pdf',
     bundledPdfManifestUrl: '/assets/pdf-chunks/skc-physics-12/manifest.json',
     chapters: [
       ch1Electrostatics,
