@@ -64,6 +64,17 @@ export interface Chapter {
   importantPoints: ImportantPointItem[];
 }
 
+export interface PdfVolumeSource {
+  assetKey: string;
+  url: string;
+  manifestUrl?: string;
+  bundledPdfUrl?: string;
+  bundledPdfManifestUrl?: string;
+  numPages: number;
+  pageOffset: number;
+  label?: string;
+}
+
 export interface Book {
   id: string;
   title: string;
@@ -76,5 +87,7 @@ export interface Book {
   pdfAssetKey?: string;
   bundledPdfUrl?: string;
   bundledPdfManifestUrl?: string;
+  bundledVolumes?: PdfVolumeSource[];
   chapters: Chapter[];
 }
+

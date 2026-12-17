@@ -64,7 +64,7 @@ function hydrateStoredBooks(): Book[] {
     };
   });
 
-  const userAddedBooks = stored.filter((b) => !builtInIds.has(b.id));
+  const userAddedBooks = stored.filter((b) => !builtInIds.has(b.id) && b.id !== 'skc-physics-11-part2');
   return [...upgradedBuiltIns, ...userAddedBooks];
 }
 

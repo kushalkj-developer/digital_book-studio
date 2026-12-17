@@ -25,7 +25,7 @@ export default defineConfig(() => {
           name: 'JEE Digital Book Studio',
           short_name: 'JEE Studio',
           description:
-            'Offline-ready JEE/NEET Digital Book Studio featuring SKC Physics Crush Class 12 with KaTeX math and live PDF diagram crops.',
+            'Offline-ready JEE/NEET Digital Book Studio featuring SKC Physics Crush Class 11 & Class 12 with KaTeX math and live PDF diagram crops.',
           theme_color: '#1d4ed8',
           background_color: '#fbf9f5',
           display: 'standalone',

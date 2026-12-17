@@ -1,0 +1,27 @@
+{
+  "fileName": "SKC Physics Crush Class 11.pdf",
+  "totalBytes": 46055724,
+  "sha256": "b0e036964d66ef05c3e74f80f10dbec514a2b84564f6bc487cd4dd48b8c67a50",
+  "parts": [
+    {
+      "file": "part-0.bin",
+      "bytes": 10485760
+    },
+    {
+      "file": "part-1.bin",
+      "bytes": 10485760
+    },
+    {
+      "file": "part-2.bin",
+      "bytes": 10485760
+    },
+    {
+      "file": "part-3.bin",
+      "bytes": 10485760
+    },
+    {
+      "file": "part-4.bin",
+      "bytes": 4112684
+    }
+  ]
+}

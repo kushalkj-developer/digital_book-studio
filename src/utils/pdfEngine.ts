@@ -1,5 +1,6 @@
 import * as pdfjsLib from 'pdfjs-dist';
 import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
+import { PdfVolumeSource } from '../types/book';
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
@@ -100,6 +101,9 @@ async function idbDeletePdf(key: string): Promise<void> {
 class PdfEngineManager {
   private doc: pdfjsLib.PDFDocumentProxy | null = null;
   private loadingTask: pdfjsLib.PDFDocumentLoadingTask | null = null;
+  private activeVolumes: PdfVolumeSource[] | null = null;
+  private volumeDocs = new Map<string, pdfjsLib.PDFDocumentProxy>();
+  private volumeTasks = new Map<string, Promise<pdfjsLib.PDFDocumentProxy>>();
   private docKey = 0;
   private activeAssetKey = '';
   private inflightEnsure: Promise<void> | null = null;
@@ -135,7 +139,7 @@ class PdfEngineManager {
     }
   }
 
-  private async fetchPdfViaManifest(manifestUrl: string): Promise<ArrayBuffer> {
+  private async fetchPdfViaManifest(manifestUrl: string, labelPrefix = ''): Promise<ArrayBuffer> {
     const res = await fetch(manifestUrl);
     if (!res.ok) {
       throw new Error(`PDF manifest fetch failed (${res.status})`);
@@ -147,7 +151,9 @@ class PdfEngineManager {
 
     for (let i = 0; i < manifest.parts.length; i++) {
       const part = manifest.parts[i];
-      this.emit({ loadProgress: `Downloading offline PDF part ${i + 1} of ${manifest.parts.length}...` });
+      this.emit({
+        loadProgress: `Downloading ${labelPrefix ? `${labelPrefix} ` : ''}offline PDF part ${i + 1} of ${manifest.parts.length}...`,
+      });
       const partRes = await fetch(`${baseDir}${part.file}`);
       if (!partRes.ok) {
         throw new Error(`PDF chunk ${i + 1} fetch failed (${partRes.status})`);
@@ -166,7 +172,6 @@ class PdfEngineManager {
       return res.arrayBuffer();
     }
 
-    // If proxy rejected large single GET (e.g. 500/413 >32 MiB), probe HEAD/Range and fetch in 8 MiB slices
     const headRes = await fetch(url, { method: 'HEAD' });
     const totalLen = Number(headRes.headers.get('content-length') || 0);
     if (!headRes.ok || !totalLen) {
@@ -189,23 +194,152 @@ class PdfEngineManager {
     return assembled.buffer;
   }
 
+  private async cleanupMultiVolumeDocs() {
+    for (const d of this.volumeDocs.values()) {
+      try {
+        await d.cleanup();
+      } catch {
+        // ignore
+      }
+    }
+    this.volumeDocs.clear();
+    this.volumeTasks.clear();
+  }
+
+  private async ensureVolumeDoc(vol: PdfVolumeSource): Promise<pdfjsLib.PDFDocumentProxy> {
+    const existing = this.volumeDocs.get(vol.assetKey);
+    if (existing) return existing;
+
+    const inflight = this.volumeTasks.get(vol.assetKey);
+    if (inflight) return inflight;
+
+    const task = (async () => {
+      const cached = await idbGetPdf(vol.assetKey);
+      let bytes: Uint8Array;
+      if (cached && cached.data.byteLength > 0) {
+        bytes = new Uint8Array(cached.data.slice(0));
+      } else {
+        const buffer = vol.bundledPdfManifestUrl
+          ? await this.fetchPdfViaManifest(vol.bundledPdfManifestUrl, vol.label || '')
+          : await this.fetchPdfSingleOrRange(vol.bundledPdfUrl!);
+        await idbPutPdf({
+          key: vol.assetKey,
+          fileName: vol.label || `${vol.assetKey}.pdf`,
+          data: buffer,
+          updatedAt: Date.now(),
+        });
+        bytes = new Uint8Array(buffer.slice(0));
+      }
+
+      const loadingTask = pdfjsLib.getDocument({ data: bytes });
+      const pdfDoc = await loadingTask.promise;
+      this.volumeDocs.set(vol.assetKey, pdfDoc);
+      return pdfDoc;
+    })();
+
+    this.volumeTasks.set(vol.assetKey, task);
+    try {
+      return await task;
+    } finally {
+      this.volumeTasks.delete(vol.assetKey);
+    }
+  }
+
   /**
-   * Ensures the requested book's PDF is loaded (IndexedDB first -> chunk manifest / bundledUrl -> cache).
+   * Ensures the requested book's PDF is loaded (supports both single PDF and multi-volume combined PDFs).
    */
   async ensureBookPdf(
     assetKey: string,
     bundledUrl?: string,
     label = 'Book.pdf',
-    bundledManifestUrl?: string
+    bundledManifestUrl?: string,
+    bundledVolumes?: PdfVolumeSource[],
+    preferredPage = 1
   ): Promise<void> {
     if (!assetKey) return;
-    if (this.status.loaded && this.activeAssetKey === assetKey) {
+
+    if (bundledVolumes && bundledVolumes.length > 0) {
+      const totalPages = bundledVolumes.reduce((sum, v) => sum + v.numPages, 0);
+      const targetVol =
+        bundledVolumes.find(
+          (v) => preferredPage > v.pageOffset && preferredPage <= v.pageOffset + v.numPages
+        ) || bundledVolumes[0];
+
+      if (
+        this.status.loaded &&
+        this.activeAssetKey === assetKey &&
+        this.activeVolumes &&
+        this.volumeDocs.has(targetVol.assetKey)
+      ) {
+        return;
+      }
+
+      if (this.inflightEnsure && this.activeAssetKey === assetKey && this.volumeDocs.has(targetVol.assetKey)) {
+        return this.inflightEnsure;
+      }
+
+      if (this.activeAssetKey !== assetKey) {
+        if (this.doc) {
+          await this.doc.cleanup();
+          this.doc = null;
+        }
+        await this.cleanupMultiVolumeDocs();
+        this.pageCache.clear();
+        this.docKey += 1;
+      }
+
+      this.activeAssetKey = assetKey;
+      this.activeVolumes = bundledVolumes;
+
+      const task = (async () => {
+        this.emit({
+          assetKey,
+          loading: true,
+          loadProgress: `Checking offline cache (${targetVol.label || 'PDF'})...`,
+          error: null,
+        });
+        try {
+          await this.ensureVolumeDoc(targetVol);
+          this.emit({
+            assetKey,
+            loaded: true,
+            loading: false,
+            loadProgress: undefined,
+            fileName: label,
+            numPages: totalPages,
+            cachedOffline: true,
+            error: null,
+          });
+        } catch (err) {
+          const message = err instanceof Error ? err.message : 'Unable to auto-load PDF.';
+          this.emit({
+            assetKey,
+            loading: false,
+            loadProgress: undefined,
+            loaded: false,
+            cachedOffline: false,
+            error: message,
+          });
+        }
+      })();
+
+      this.inflightEnsure = task.finally(() => {
+        if (this.inflightEnsure === task) {
+          this.inflightEnsure = null;
+        }
+      });
+      return this.inflightEnsure;
+    }
+
+    if (this.status.loaded && this.activeAssetKey === assetKey && !this.activeVolumes) {
       return;
     }
     if (this.inflightEnsure && this.activeAssetKey === assetKey) {
       return this.inflightEnsure;
     }
 
+    this.activeVolumes = null;
+    await this.cleanupMultiVolumeDocs();
     this.activeAssetKey = assetKey;
     const task = (async () => {
       this.emit({ assetKey, loading: true, loadProgress: 'Checking offline cache...', error: null });
@@ -266,6 +400,8 @@ class PdfEngineManager {
   }
 
   async loadFromFile(file: File, assetKey = 'custom-pdf'): Promise<number> {
+    this.activeVolumes = null;
+    await this.cleanupMultiVolumeDocs();
     this.activeAssetKey = assetKey;
     this.emit({ assetKey, loading: true, loadProgress: 'Reading PDF file...', error: null });
     try {
@@ -296,8 +432,14 @@ class PdfEngineManager {
     url: string,
     label = 'SKC Physics Crush Class 12.pdf',
     assetKey = 'skc-physics-12',
-    manifestUrl?: string
+    manifestUrl?: string,
+    bundledVolumes?: PdfVolumeSource[]
   ): Promise<void> {
+    if (bundledVolumes && bundledVolumes.length > 0) {
+      return this.ensureBookPdf(assetKey, url, label, manifestUrl, bundledVolumes, 1);
+    }
+    this.activeVolumes = null;
+    await this.cleanupMultiVolumeDocs();
     this.activeAssetKey = assetKey;
     this.emit({ assetKey, loading: true, loadProgress: 'Downloading PDF...', error: null });
     try {
@@ -351,6 +493,7 @@ class PdfEngineManager {
       assetKey,
       loaded: true,
       loading: false,
+      loadProgress: undefined,
       fileName,
       numPages: pdfDoc.numPages,
       cachedOffline,
@@ -360,6 +503,7 @@ class PdfEngineManager {
 
   async clear(removeFromOfflineCache = false): Promise<void> {
     const keyToRemove = this.activeAssetKey;
+    const volumesToRemove = this.activeVolumes;
     if (this.doc) {
       await this.doc.cleanup();
       this.doc = null;
@@ -368,9 +512,16 @@ class PdfEngineManager {
       await this.loadingTask.destroy();
       this.loadingTask = null;
     }
-    if (removeFromOfflineCache && keyToRemove) {
-      await idbDeletePdf(keyToRemove);
+    await this.cleanupMultiVolumeDocs();
+    if (removeFromOfflineCache) {
+      if (keyToRemove) await idbDeletePdf(keyToRemove);
+      if (volumesToRemove) {
+        for (const v of volumesToRemove) {
+          await idbDeletePdf(v.assetKey);
+        }
+      }
     }
+    this.activeVolumes = null;
     this.pageCache.clear();
     this.docKey += 1;
     this.activeAssetKey = '';
@@ -378,6 +529,7 @@ class PdfEngineManager {
       assetKey: '',
       loaded: false,
       loading: false,
+      loadProgress: undefined,
       fileName: '',
       numPages: 0,
       cachedOffline: false,
@@ -386,6 +538,40 @@ class PdfEngineManager {
   }
 
   private async renderFullPage(pageNumber: number, renderScale = 2.0): Promise<HTMLCanvasElement> {
+    if (this.activeVolumes && this.activeVolumes.length > 0) {
+      const vol = this.activeVolumes.find(
+        (v) => pageNumber > v.pageOffset && pageNumber <= v.pageOffset + v.numPages
+      );
+      if (!vol) {
+        throw new Error(`Page ${pageNumber} out of combined PDF range.`);
+      }
+      const localPage = pageNumber - vol.pageOffset;
+      const cacheKey = `${this.docKey}:${vol.assetKey}:${localPage}:${renderScale}`;
+      const cached = this.pageCache.get(cacheKey);
+      if (cached) return cached;
+
+      const task = (async () => {
+        const volDoc = await this.ensureVolumeDoc(vol);
+        const page = await volDoc.getPage(localPage);
+        const viewport = page.getViewport({ scale: renderScale });
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.floor(viewport.width);
+        canvas.height = Math.floor(viewport.height);
+        const ctx = canvas.getContext('2d');
+        if (!ctx) throw new Error('Canvas 2D context unavailable');
+        await page.render({ canvasContext: ctx, viewport, canvas }).promise;
+        return canvas;
+      })();
+
+      if (this.pageCache.size > 24) {
+        const oldestKey = this.pageCache.keys().next().value;
+        if (oldestKey) this.pageCache.delete(oldestKey);
+      }
+
+      this.pageCache.set(cacheKey, task);
+      return task;
+    }
+
     if (!this.doc) {
       throw new Error('No PDF linked.');
     }
@@ -409,7 +595,6 @@ class PdfEngineManager {
       return canvas;
     })();
 
-    // Cap cache at 24 rendered pages to protect mobile memory
     if (this.pageCache.size > 24) {
       const oldestKey = this.pageCache.keys().next().value;
       if (oldestKey) this.pageCache.delete(oldestKey);
